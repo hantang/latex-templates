@@ -162,7 +162,7 @@
           "https://github.com/CheckBoxStudio/BUAAThesis",
           "https://github.com/JunyiHua/latex-mould-for-BUAA-bachelor-thesis-2021",
           "https://github.com/Kelmory/BUAA-Thesis-BWE",
-          "https://github.com/Lord-Turmoil/BUAA-Thesis-Template",
+          "https://github.com/lantasmatic/BUAA-Thesis-Template",
           "https://github.com/yzd-v/BUAA_thesis_overleaf",
           "https://github.com/ZhuGongpu/BUAA-Graduate-Dissertation-Template"
         ]
@@ -353,7 +353,7 @@
       "en": "Beijing Normal University",
       "raw": ""
     },
-    "total": 7,
+    "total": 6,
     "repositories": [
       {
         "genre": "thesis",
@@ -372,14 +372,6 @@
         "count": 1,
         "links": [
           "https://github.com/MosRat/modern-bnu-thesis"
-        ]
-      },
-      {
-        "genre": "thesis",
-        "language": "markdown",
-        "count": 1,
-        "links": [
-          "https://github.com/94wgfk/BNUThesisPandoc"
         ]
       },
       {
@@ -1034,12 +1026,12 @@
       "en": "Fudan University",
       "raw": ""
     },
-    "total": 11,
+    "total": 10,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 9,
+        "count": 8,
         "links": [
           "https://github.com/eurekayuan/fduthesis2022",
           "https://github.com/fduxiao/format_for_fdu_math",
@@ -1048,7 +1040,6 @@
           "https://github.com/Pandoxie/FDU-Thesis-Latex",
           "https://github.com/ShupeiLi/fudan-thesis-template",
           "https://github.com/stone-zeng/fduthesis",
-          "https://github.com/yhyi15/FDU_PhD_Thesis_Template",
           "https://github.com/yzbrlan/fudan-thesis-latex-template"
         ]
       },
@@ -2127,9 +2118,9 @@
         "count": 4,
         "links": [
           "https://github.com/NTrabbit5/UJS-thesis",
-          "https://github.com/TYZQ/ujsthesis",
           "https://github.com/xtc-chen/UJS_Masterthesis",
-          "https://github.com/xtc-chen/UJS_Phdthesis"
+          "https://github.com/xtc-chen/UJS_Phdthesis",
+          "https://github.com/ZoeyTwo/ujsthesis"
         ]
       },
       {
@@ -3411,7 +3402,7 @@
         "language": "tex",
         "count": 1,
         "links": [
-          "https://github.com/SZTU-ACM/SZTU-Thesis-Latex-Template"
+          "https://github.com/SZTU-ACM/SZTU-Thesis"
         ]
       }
     ]
@@ -3985,7 +3976,7 @@
           "https://github.com/leekunhwee/XJTU_Thesis_LaTeX_2021",
           "https://github.com/Ming-Zhang-XJTU/XJTU-Thesis-Template",
           "https://github.com/obster-y/XJTU-thesis",
-          "https://github.com/Radiance-nt/XJTU_BachelorThesis_DagRank",
+          "https://github.com/radiancelin/XJTU_BachelorThesis_DagRank",
           "https://github.com/smartsrh/xjtubachelor",
           "https://github.com/Tedxz/xjtuthesis-x",
           "https://github.com/zzjjzzgggg/xjtuthesis"
