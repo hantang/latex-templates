@@ -4921,14 +4921,13 @@
       "en": "University of Chinese Academy of Sciences",
       "raw": ""
     },
-    "total": 17,
+    "total": 16,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 10,
+        "count": 9,
         "links": [
-          "https://github.com/FirstPotato/IUE-Thesis",
           "https://github.com/guoxiaowhu/UCAS_Thesis",
           "https://github.com/huyongfeng/-",
           "https://github.com/iphyer/UCASThesisTemplete",

@@ -5,7 +5,7 @@
       "en": "Résumé/CV Templates",
       "raw": ""
     },
-    "total": 213,
+    "total": 212,
     "repositories": [
       {
         "genre": "resume",
@@ -78,7 +78,7 @@
       {
         "genre": "resume",
         "language": "typst",
-        "count": 105,
+        "count": 104,
         "links": [
           "https://github.com/AbdullahHendy/clickworthy-resume",
           "https://github.com/aldrick-t/typst-resume-ofa",
@@ -145,7 +145,6 @@
           "https://github.com/milanm/Milanovic-Resume",
           "https://github.com/mizlan/typst-resume-sans",
           "https://github.com/MrBogomips/mrbogo-cv",
-          "https://github.com/NanamiNakano/typst-mahou-cv",
           "https://github.com/NicolaiSchmid/clean-ats-cv",
           "https://github.com/Nikudanngo/typst-ja-resume-template",
           "https://github.com/NorthSecond/Auto_Typst_Resume_Template",
