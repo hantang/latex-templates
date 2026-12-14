@@ -5,13 +5,14 @@
       "en": "Anhui University",
       "raw": ""
     },
-    "total": 1,
+    "total": 2,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 1,
+        "count": 2,
         "links": [
+          "https://github.com/Monoceros393/AHUThesis",
           "https://github.com/qxx/AHU_Thesis"
         ]
       }
@@ -122,15 +123,16 @@
       "en": "Beijing University of Technology",
       "raw": ""
     },
-    "total": 4,
+    "total": 5,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 3,
+        "count": 4,
         "links": [
           "https://github.com/bjut-swift/BJUTLATEX",
           "https://github.com/fisherxt/bjutthesis",
+          "https://github.com/FisherXT/bjutthesis",
           "https://github.com/xiaoyaoE/bjutThesis"
         ]
       },
@@ -238,13 +240,14 @@
       "en": "Beijing Jiaotong University",
       "raw": ""
     },
-    "total": 7,
+    "total": 8,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 5,
+        "count": 6,
         "links": [
+          "https://github.com/billhu0228/BJTUThesisTemplete",
           "https://github.com/chenzewei01/bjtuThesis",
           "https://github.com/GhostCai/bjtu-thesis-dlc",
           "https://github.com/labusi/bjtu-thesis",
@@ -322,7 +325,7 @@
       "en": "Beijing Forestry University",
       "raw": ""
     },
-    "total": 7,
+    "total": 8,
     "repositories": [
       {
         "genre": "thesis",
@@ -340,9 +343,10 @@
       {
         "genre": "report",
         "language": "tex",
-        "count": 1,
+        "count": 2,
         "links": [
-          "https://github.com/Bloomberg2000/BJFUThesis-outstanding"
+          "https://github.com/Bloomberg2000/BJFUThesis-outstanding",
+          "https://github.com/DeeDive/BJFULabReport"
         ]
       }
     ]
@@ -528,6 +532,24 @@
   },
   {
     "name": {
+      "zh": "成都信息工程大学",
+      "en": "Chengdu University of Information Technology",
+      "raw": ""
+    },
+    "total": 1,
+    "repositories": [
+      {
+        "genre": "thesis",
+        "language": "tex",
+        "count": 1,
+        "links": [
+          "https://github.com/pqiaohaoq/thesis-cuit"
+        ]
+      }
+    ]
+  },
+  {
+    "name": {
       "zh": "重庆大学",
       "en": "Chongqing University",
       "raw": ""
@@ -654,12 +676,12 @@
       "en": "Dalian University of Technology",
       "raw": ""
     },
-    "total": 16,
+    "total": 17,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 13,
+        "count": 14,
         "links": [
           "https://github.com/01xz/dlut-thesis",
           "https://github.com/dutLQG/DUT-LyX",
@@ -670,6 +692,7 @@
           "https://github.com/Khaos/DLUTThesis",
           "https://github.com/li-xin-yi/DLUTLaTeXTemplate",
           "https://github.com/QuYue/The-XeLaTex-Template-of-Master-Degree-Thesis-of-DUT",
+          "https://github.com/raymond-zhao/DUT_LaTex_Template",
           "https://github.com/Saltsmart/DUT-master-thesis",
           "https://github.com/stevewongv/DLUT_XeLaTeX_Template_For_Bachelor",
           "https://github.com/whufanwei/DLUT_XeLaTeX_Template_for_Doctor",
@@ -1078,15 +1101,16 @@
       "en": "Guangdong University of Technology",
       "raw": ""
     },
-    "total": 6,
+    "total": 7,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 3,
+        "count": 4,
         "links": [
           "https://github.com/Gnomeek/GDUT-UndergraduateThesis",
           "https://github.com/jokerdawn/GDUTThesis",
+          "https://github.com/Nick-Hopps/gdutart",
           "https://github.com/sikouhjw/gdutthesis"
         ]
       },
@@ -1392,6 +1416,24 @@
   },
   {
     "name": {
+      "zh": "杭州师范大学",
+      "en": "Hangzhou Normal University",
+      "raw": ""
+    },
+    "total": 1,
+    "repositories": [
+      {
+        "genre": "thesis",
+        "language": "tex",
+        "count": 1,
+        "links": [
+          "https://github.com/EdmengDeXu/hznuthesis-master"
+        ]
+      }
+    ]
+  },
+  {
+    "name": {
       "zh": "河北大学",
       "en": "Hebei University",
       "raw": ""
@@ -1685,14 +1727,15 @@
       "en": "North China Electric Power University",
       "raw": ""
     },
-    "total": 2,
+    "total": 3,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 1,
+        "count": 2,
         "links": [
-          "https://github.com/obster-y/NCEPU-thesis"
+          "https://github.com/obster-y/NCEPU-thesis",
+          "https://github.com/Seafood-SIMIT/North-China-Electric-Power-University-Graduate-Paper-By-LaTex"
         ]
       },
       {
@@ -1874,13 +1917,14 @@
       "en": "South China Normal University",
       "raw": ""
     },
-    "total": 2,
+    "total": 3,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 1,
+        "count": 2,
         "links": [
+          "https://github.com/claviering/latex-scnu",
           "https://github.com/scnu/scnuthesis"
         ]
       },
@@ -1900,14 +1944,15 @@
       "en": "Huazhong University of Science",
       "raw": ""
     },
-    "total": 9,
+    "total": 10,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 5,
+        "count": 6,
         "links": [
           "https://github.com/hust-latex/hustthesis",
+          "https://github.com/Lianghao93/HUST-PhD-Thesis-Latex-v3.1",
           "https://github.com/Qinnn/LaTeX-ThesisTemplatesForHUSTer",
           "https://github.com/skinaze/HUSTPaperTemp",
           "https://github.com/XinzeZhang/HUST-PhD-Thesis-Latex",
@@ -2297,13 +2342,14 @@
       "en": "Southern University of Science and Technology",
       "raw": ""
     },
-    "total": 19,
+    "total": 20,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 6,
+        "count": 7,
         "links": [
+          "https://github.com/Iydon/sustechthesis",
           "https://github.com/iydon/sustechthesis",
           "https://github.com/Peng-YM/SUSTech-Thesis",
           "https://github.com/Spacebody/sustcthesis",
@@ -2475,14 +2521,15 @@
       "en": "Nanjing University of Science and Technology",
       "raw": ""
     },
-    "total": 5,
+    "total": 6,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 4,
+        "count": 5,
         "links": [
           "https://github.com/Freed-Wu/njustthesis",
+          "https://github.com/kb1000fx/NJUST-Bachelor-Thesis",
           "https://github.com/packyan/NJUST_Master_Thesis_Latex_Template",
           "https://github.com/pasteller/njusttt",
           "https://github.com/StillKeepTry/NJUST-PHD-Thesis"
@@ -3202,7 +3249,7 @@
       "en": "Shanghai Jiaotong University",
       "raw": ""
     },
-    "total": 19,
+    "total": 20,
     "repositories": [
       {
         "genre": "thesis",
@@ -3262,6 +3309,14 @@
           "https://github.com/zh1-z/SJTU-Doctoral-Annual-Progress-Typst-Template",
           "https://github.com/zh1-z/SJTU-Graduate-Thesis-Proposal-Typst-Template",
           "https://github.com/zh1-z/SJTU-Master-Midterm-Typst-Template"
+        ]
+      },
+      {
+        "genre": "presentation",
+        "language": "tex",
+        "count": 1,
+        "links": [
+          "https://github.com/LogCreative/SJTUBeamermin"
         ]
       },
       {
@@ -3435,18 +3490,37 @@
   },
   {
     "name": {
-      "zh": "首都师范大学",
-      "en": "Capital Normal University",
+      "zh": "石家庄铁道大学",
+      "en": "Shijiazhuang Tiedao University",
       "raw": ""
     },
-    "total": 2,
+    "total": 1,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
         "count": 1,
         "links": [
-          "https://github.com/huwan/cnuthesis"
+          "https://github.com/dancvv/stdthesis"
+        ]
+      }
+    ]
+  },
+  {
+    "name": {
+      "zh": "首都师范大学",
+      "en": "Capital Normal University",
+      "raw": ""
+    },
+    "total": 3,
+    "repositories": [
+      {
+        "genre": "thesis",
+        "language": "tex",
+        "count": 2,
+        "links": [
+          "https://github.com/huwan/cnuthesis",
+          "https://github.com/huwan/cnuthesis-master-2017"
         ]
       },
       {
@@ -3711,13 +3785,14 @@
       "en": "Wenzhou University",
       "raw": ""
     },
-    "total": 1,
+    "total": 2,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 1,
+        "count": 2,
         "links": [
+          "https://github.com/iuang0305/WZUThesis",
           "https://github.com/WaltYoung/WZU_ReportAndThesis"
         ]
       }
@@ -4136,7 +4211,7 @@
       "en": "Northwest A&F University",
       "raw": ""
     },
-    "total": 4,
+    "total": 6,
     "repositories": [
       {
         "genre": "thesis",
@@ -4146,6 +4221,15 @@
           "https://github.com/Jeromezp/NorthWestThesis",
           "https://github.com/latexstudio/nwafuthesis",
           "https://github.com/latexstudio/nwsuaf_thesis_template"
+        ]
+      },
+      {
+        "genre": "report",
+        "language": "tex",
+        "count": 2,
+        "links": [
+          "https://github.com/registor/nwafuExam",
+          "https://github.com/registor/nwafuTeachingPlan"
         ]
       },
       {
@@ -4473,8 +4557,16 @@
       "en": "Yanshan University",
       "raw": ""
     },
-    "total": 2,
+    "total": 3,
     "repositories": [
+      {
+        "genre": "thesis",
+        "language": "tex",
+        "count": 1,
+        "links": [
+          "https://github.com/yinguobing/YSUthesis"
+        ]
+      },
       {
         "genre": "thesis",
         "language": "typst",
@@ -4489,6 +4581,24 @@
         "count": 1,
         "links": [
           "https://github.com/bahayonghang/simply-ysu-touying"
+        ]
+      }
+    ]
+  },
+  {
+    "name": {
+      "zh": "延安大学",
+      "en": "Yan'an University",
+      "raw": ""
+    },
+    "total": 1,
+    "repositories": [
+      {
+        "genre": "thesis",
+        "language": "tex",
+        "count": 1,
+        "links": [
+          "https://github.com/vectorsss/YAUthesis"
         ]
       }
     ]
@@ -4644,13 +4754,14 @@
       "en": "Zhejiang Gongshang University",
       "raw": ""
     },
-    "total": 2,
+    "total": 3,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 1,
+        "count": 2,
         "links": [
+          "https://github.com/richardgu26zh/Latex-Templates-for-International-Students",
           "https://github.com/zewei-Zhang/zjgsuthesis"
         ]
       },
@@ -5287,13 +5398,14 @@
       "en": "Central University of Finance and Economics",
       "raw": ""
     },
-    "total": 1,
+    "total": 2,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 1,
+        "count": 2,
         "links": [
+          "https://github.com/DoniaHakurei/CUFE_thesis_LaTeX_template",
           "https://github.com/Nanqiang01/CUFE_Graduate_Thesis_Template"
         ]
       }
@@ -5536,16 +5648,17 @@
       "en": "National Yang Ming Chiao Tung University (NYCU)",
       "raw": "國立陽明交通大學"
     },
-    "total": 7,
+    "total": 8,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 6,
+        "count": 7,
         "links": [
           "https://github.com/alex81527/latex-nctu-thesis",
           "https://github.com/borting/nctu-thesis",
           "https://github.com/chiehmin/nctu-thesis",
+          "https://github.com/davidyslu/NCTU-Thesis-Template",
           "https://github.com/hungys/nctu-thesis-latex",
           "https://github.com/JingWangTW/NYCU-Thesis-Template",
           "https://github.com/Po-haoHuang/nctu-thesis"
@@ -5676,7 +5789,7 @@
       "en": "Hong Kong University Of Science And Technology (HUST)",
       "raw": "香港科技大學"
     },
-    "total": 4,
+    "total": 5,
     "repositories": [
       {
         "genre": "thesis",
@@ -5687,6 +5800,14 @@
           "https://github.com/fcyu/HKUST_PhD_MPhil_thesis_Latex",
           "https://github.com/onlytailei/HKUST_latex_thesis_2019",
           "https://github.com/wenbinf/hkust-mphil-thesis"
+        ]
+      },
+      {
+        "genre": "presentation",
+        "language": "tex",
+        "count": 1,
+        "links": [
+          "https://github.com/ArthurHowardMorris/HKUST_Beamer_Template"
         ]
       }
     ]

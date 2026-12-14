@@ -8,7 +8,7 @@
 
 ## 说明
 
-最近更新: <!-- START-DATE -->*2026-12-09*<!-- END-DATE -->
+最近更新: <!-- START-DATE -->*2026-12-14*<!-- END-DATE -->
 
 主要收录LaTeX学位论文模板、演示文稿（Beamer），也包括Microsoft Word、Typst和Markdown等格式的期刊会议论文、演示文稿（幻灯片）和简历模板等。
 
@@ -177,6 +177,7 @@
 | **（希腊）雅典国家技术大学**<br>*Εθνικό Μετσόβιο Πολυτεχνείο* | [estamos/NTUA-ECE-Thesis-Template] | ![102][estamos/NTUA-ECE-Thesis-Template/stars]<br>![10][estamos/NTUA-ECE-Thesis-Template/forks]<br>![2025-07-29][estamos/NTUA-ECE-Thesis-Template/last-commit] | 📑 LaTeX Thesis Template for School of Electrical and Computer Engineering \| National Technical University of Athens |
 | **（俄罗斯）塞瓦斯托波尔国立技术大学**<br>*Севастопольський національний технічний університет* | [Amet13/overfull] | ![101][Amet13/overfull/stars]<br>![28][Amet13/overfull/forks]<br>![2026-12-09][Amet13/overfull/last-commit] | Preflight for LaTeX papers and theses, for AI agents and by hand |
 | **华东师范大学** | [ECNU-ICA/ECNU_graduation_thesis_template] | ![101][ECNU-ICA/ECNU_graduation_thesis_template/stars]<br>![21][ECNU-ICA/ECNU_graduation_thesis_template/forks]<br>![2022-03-22][ECNU-ICA/ECNU_graduation_thesis_template/last-commit] | 华东师范大学研究生毕业论文 Latex 模板 |
+| **北京交通大学** | [billhu0228/BJTUThesisTemplete] | ![100][billhu0228/BJTUThesisTemplete/stars]<br>![18][billhu0228/BJTUThesisTemplete/forks]<br>![2023-08-07][billhu0228/BJTUThesisTemplete/last-commit] | 北京交通大学毕业论文Latex模板 |
 | **华中科技大学** | [zfengg/HUSTtex] | ![98][zfengg/HUSTtex/stars]<br>![12][zfengg/HUSTtex/forks]<br>![2024-09-24][zfengg/HUSTtex/last-commit] | A series of TeX templates for undergraduate thesis at HUST. |
 | **东南大学** | [zhimengfan1990/seuthesix] | ![97][zhimengfan1990/seuthesix/stars]<br>![51][zhimengfan1990/seuthesix/forks]<br>![2023-03-19][zhimengfan1990/seuthesix/last-commit] | seuthesix: A LaTeX document class for typesetting thesis/dissertation of Southeast University. |
 | **北京邮电大学** | [QQKdeGit/bupt-typst] | ![97][QQKdeGit/bupt-typst/stars]<br>![9][QQKdeGit/bupt-typst/forks]<br>![2024-01-13][QQKdeGit/bupt-typst/last-commit] | 北京邮电大学本科生毕设论文 Typst 模板。Typst template for dissertations in Beijing University of Posts and Telecommunications (BUPT). |
@@ -775,6 +776,10 @@
 [ECNU-ICA/ECNU_graduation_thesis_template/stars]: https://img.shields.io/github/stars/ECNU-ICA/ECNU_graduation_thesis_template?style=flat-square
 [ECNU-ICA/ECNU_graduation_thesis_template/forks]: https://img.shields.io/github/forks/ECNU-ICA/ECNU_graduation_thesis_template?style=flat-square
 [ECNU-ICA/ECNU_graduation_thesis_template/last-commit]: https://img.shields.io/github/last-commit/ECNU-ICA/ECNU_graduation_thesis_template?style=flat-square
+[billhu0228/BJTUThesisTemplete]: https://github.com/billhu0228/BJTUThesisTemplete
+[billhu0228/BJTUThesisTemplete/stars]: https://img.shields.io/github/stars/billhu0228/BJTUThesisTemplete?style=flat-square
+[billhu0228/BJTUThesisTemplete/forks]: https://img.shields.io/github/forks/billhu0228/BJTUThesisTemplete?style=flat-square
+[billhu0228/BJTUThesisTemplete/last-commit]: https://img.shields.io/github/last-commit/billhu0228/BJTUThesisTemplete?style=flat-square
 [zfengg/HUSTtex]: https://github.com/zfengg/HUSTtex
 [zfengg/HUSTtex/stars]: https://img.shields.io/github/stars/zfengg/HUSTtex?style=flat-square
 [zfengg/HUSTtex/forks]: https://img.shields.io/github/forks/zfengg/HUSTtex?style=flat-square

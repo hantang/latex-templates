@@ -209,6 +209,7 @@
 （希腊）雅典国家技术大学	National Technical University of Athens (NTUA)	thesis	tex	https://github.com/estamos/NTUA-ECE-Thesis-Template	False	102	10
 （俄罗斯）塞瓦斯托波尔国立技术大学	Sevastopol National Technical University	thesis	tex	https://github.com/Amet13/overfull	False	101	28
 华东师范大学	East China Normal University	thesis	tex	https://github.com/ECNU-ICA/ECNU_graduation_thesis_template	False	101	21
+北京交通大学	Beijing Jiaotong University	thesis	tex	https://github.com/billhu0228/BJTUThesisTemplete	False	100	18
 【通用模板】	[Common Templates]	presentation	tex	https://github.com/pm25/SimpleDarkBlue-BeamerTheme	False	100	16
 【通用模板】	[Common Templates]	paper	tex	https://github.com/ruohoruotsi/latex-template-arxiv-preprint	False	99	24
 华中科技大学	Huazhong University of Science	thesis	tex	https://github.com/zfengg/HUSTtex	False	98	12
@@ -340,6 +341,7 @@
 重庆邮电大学	Chongqing University of Posts and Telecommunications	thesis	tex	https://github.com/coding-tan/CQUPTtex	False	60	8
 【通用模板】	[Common Templates]	paper	tex	https://github.com/monetjoe/latex_paper_templates	False	59	117
 （美国）威斯康星大学麦迪逊分校	University of Wisconsin-Madison	thesis	tex	https://github.com/willb/wi-thesis-template	False	59	39
+上海交通大学	Shanghai Jiaotong University	presentation	tex	https://github.com/LogCreative/SJTUBeamermin	True	59	8
 武汉大学	Wuhan University	thesis	tex	https://github.com/AaronComo/WHU-Bachelor-Thesis-Template	False	59	7
 哈尔滨工业大学	Harbin Institute of Technology	thesis	tex	https://github.com/dustincys/PlutoThesis	False	58	28
 （英国）爱丁堡大学	University of Edinburgh	thesis	tex	https://github.com/james-d-h/quarto-phd-thesis	False	58	17
@@ -366,6 +368,7 @@
 台湾阳明交通大学	National Yang Ming Chiao Tung University (NYCU)	thesis	tex	https://github.com/Po-haoHuang/nctu-thesis	False	53	20
 华南理工大学	South China University of Technology	thesis	tex	https://github.com/OChicken/SCUT-Bachelor-Thesis-Template	False	53	11
 西南财经大学	Southwestern University of Finance and Economics	thesis	tex	https://github.com/sierxue/ThesisSWUFE	False	53	11
+华南师范大学	South China Normal University	thesis	tex	https://github.com/claviering/latex-scnu	False	53	11
 【通用模板】	[Common Templates]	presentation	tex	https://github.com/klb2/beamer-presentation-template	False	53	10
 西交利物浦大学	Xi'an Jiaotong-Liverpool University	presentation	tex	https://github.com/yaoshanliang/XJTLU-Beamer-Template	False	53	10
 （美国）明尼苏达大学	University of Minnesota	thesis	markdown	https://github.com/agude/UMN-PhD-Thesis-Template	False	52	45
@@ -407,6 +410,7 @@
 （奥地利）约翰内斯·开普勒大学	Johannes Kepler University Linz (JKU)	presentation	tex	https://github.com/michaelroland/jku-templates-presentation-latex	False	47	14
 台湾中正大学	National Chung Cheng University (CCU)	thesis	tex	https://github.com/anlit75/CCU-Thesis-LaTeX-Template	False	47	13
 北京工业大学	Beijing University of Technology	thesis	tex	https://github.com/bjut-swift/BJUTLATEX	False	47	7
+安徽大学	Anhui University	thesis	tex	https://github.com/Monoceros393/AHUThesis	False	47	6
 武汉理工大学	Wuhan University of Technology	thesis	tex	https://github.com/mengyuqianxun/WHUT--LaTeX-bachelor-thesis	False	47	6
 西安电子科技大学	Xidian University	thesis	tex	https://github.com/Ronchy2000/Xidian-LaTeX-Template-for-macOS	False	47	5
 西安交通大学	Xi'an Jiaotong University	thesis	ms-word	https://github.com/obster-y/XJTU-thesis-Office	False	47	2
@@ -461,6 +465,7 @@
 【通用模板】	[Common Templates]	report	tex	https://github.com/Chen-Jialin/Assignment-Template	False	40	5
 【通用模板】	[Common Templates]	report	tex	https://github.com/MBerkayHamurcu/VSCTeX	False	40	4
 北京航空航天大学	Beihang University (Beijing University of Aeronautics and Astronautics, BUAA)	presentation	tex	https://github.com/Thysrael/GreenParkBeamerTheme	False	40	4
+广东工业大学	Guangdong University of Technology	thesis	tex	https://github.com/Nick-Hopps/gdutart	False	40	4
 西南交通大学	Southwest Jiaotong University	thesis	tex	https://github.com/Studio513/swjtuThesis	False	39	17
 （德国）柏林工业大学	Technical University of Berlin	thesis	tex	https://github.com/holgern/TUB_PhDThesisTemplate	False	39	14
 【通用模板】	[Common Templates]	book	tex	https://github.com/andy123t/zhbook	False	39	8
@@ -501,6 +506,7 @@
 台湾大学	National Taiwan University (NTU)	thesis	tex	https://github.com/NTU-NCS-lab/NTU-Thesis-Writing-Template	False	35	10
 西南石油大学	Southwest Petroleum University	thesis	tex	https://github.com/jinggqu/swputhesis	False	35	6
 中山大学	Sun Yat-sen University	thesis	tex	https://github.com/guanyingc/SYSU-LaTex-Thesis	False	35	6
+华中科技大学	Huazhong University of Science	thesis	tex	https://github.com/Lianghao93/HUST-PhD-Thesis-Latex-v3.1	False	35	5
 吉林大学	Jilin University	thesis	tex	https://github.com/jlshen025/JLUThesis	False	35	2
 南京信息工程大学	Nanjing University of Information Engineering	thesis	tex	https://github.com/hy5468/NUIST-LaTeX	False	35	2
 （瑞士）瑞士西部应用科学与艺术大学	University of Applied Sciences and Arts of Western Switzerland	thesis	tex	https://github.com/mdemierre/hesso-latextemplate-thesis	False	34	8
@@ -550,6 +556,7 @@
 【通用模板】	[Common Templates]	thesis	tex	https://github.com/pddg/latex-template-ja	True	30	5
 浙江大学	Zhejiang University	thesis	tex	https://github.com/Wangqsooooo/Latex_template	False	30	4
 【通用模板】	[Common Templates]	paper	tex	https://github.com/Htallone/AAAS	False	30	4
+南京理工大学	Nanjing University of Science and Technology	thesis	tex	https://github.com/kb1000fx/NJUST-Bachelor-Thesis	True	30	3
 （美国）南加州大学	University of Southern California	thesis	tex	https://github.com/cardi/USCthesis	False	29	29
 北京大学	Peking University	thesis	tex	https://github.com/qu-tan-um/PKU_EECS_UGR_THSS	False	29	24
 （美国）乔治·华盛顿大学	George Washington University (GWU)	thesis	tex	https://github.com/skulumani/thesis-gwu	False	29	17
@@ -652,6 +659,7 @@
 （埃及）艾因夏姆斯大学	Ain Shams University	thesis	tex	https://github.com/MohamedAliRashad/Graduation-Project-Book-Template	False	23	5
 杭州电子科技大学	Hangzhou University of Electronic Science and Technology	thesis	tex	https://github.com/wennboo/HDU-latex-template-for-master	False	23	4
 合肥工业大学	HeFei University of Technology	presentation	tex	https://github.com/sxhfut/Beamer-HFUT	False	23	4
+成都信息工程大学	Chengdu University of Information Technology	thesis	tex	https://github.com/pqiaohaoq/thesis-cuit	True	23	3
 国防科技大学	National Defense University of Science and Technology	presentation	tex	https://github.com/yangjingo/nudtbeamer	False	23	2
 天津大学	Tianjin University	presentation	tex	https://github.com/JiangChengrun/TJU-LaTeX-Beamer-Template	False	23	2
 西安电子科技大学	Xidian University	report	typst	https://github.com/BenderBlog/xdu-journal-alike-typst	False	23	1
@@ -669,6 +677,7 @@
 （智利）智利大学	University of Chile	report	typst	https://github.com/PuntitOwO/template-informe-practica-fcfm	False	22	4
 云南大学	Yunnan University	thesis	tex	https://github.com/Astro-Lee/YNUthesis	False	22	4
 （波兰）什切青西波美拉尼亚理工大学	Zachodniopomorski Uniwersytet Technologiczny w Szczecinie (ZUT)	presentation	tex	https://github.com/karlosos/zut-fibeamer	False	22	4
+华北电力大学	North China Electric Power University	thesis	tex	https://github.com/Seafood-SIMIT/North-China-Electric-Power-University-Graduate-Paper-By-LaTex	False	22	4
 中国地质大学（武汉）	China University of Geosciences	thesis	tex	https://github.com/benmyb/CUGThesis	False	22	4
 上海大学	Shanghai University	thesis	tex	https://github.com/bowenthefeng/SHU-Bachelor-Thesis-Template	False	22	4
 西安交通大学	Xi'an Jiaotong University	presentation	tex	https://github.com/qyxf/beamerthemeXJTU	False	22	3
@@ -824,6 +833,7 @@
 （意大利）萨莱诺大学	University of Salerno	report	typst	https://github.com/angelonazzaro/typxidian	False	15	6
 兰州理工大学	Lanzhou University of Technology	thesis	tex	https://github.com/estivalinp/LuThesis	False	15	6
 桂林电子科技大学	Guilin University of Electronic Science and Technology	presentation	tex	https://github.com/wrm244/GUETBeamer	False	15	6
+石家庄铁道大学	Shijiazhuang Tiedao University	thesis	tex	https://github.com/dancvv/stdthesis	False	15	5
 华南师范大学	South China Normal University	presentation	tex	https://github.com/Elitedj/SCNU_BeamerTemplate	False	15	5
 中国科学院大学	University of Chinese Academy of Sciences	thesis	typst	https://github.com/Vncntvx/modern-ucas-thesis	False	15	4
 天津大学	Tianjin University	thesis	tex	https://github.com/6gbluewind/Tjuthesis_phd_1.2-	False	15	4
@@ -936,14 +946,18 @@
 陕西师范大学	Shaanxi Normal University	thesis	tex	https://github.com/yykphy/yk-snnu-thesis	False	12	0
 （奥地利）格拉茨技术大学	Graz University of Technology	thesis	typst	https://github.com/ecomaikgolf/typst-isec-thesis-template	False	12	0
 河海大学	Hohai University	presentation	tex	https://github.com/Mizera-Mondo/HHU-Slides-Template	False	12	0
+台湾阳明交通大学	National Yang Ming Chiao Tung University (NYCU)	thesis	tex	https://github.com/davidyslu/NCTU-Thesis-Template	False	11	19
 （意大利）都灵大学	University of Turin	thesis	tex	https://github.com/esenes/Unito-thesis-template	False	11	16
 （新加坡）新加坡国立大学	National University of Singapore (NUS)	thesis	tex	https://github.com/ramananbalakrishnan/nus-thesis-latex-template	False	11	13
+燕山大学	Yanshan University	thesis	tex	https://github.com/yinguobing/YSUthesis	False	11	8
 【通用模板】	[Common Templates]	paper	tex	https://github.com/devinberg/ASEE-Conferences-Latex-Template	False	11	6
 【通用模板】	[Common Templates]	presentation	tex	https://github.com/uwabami/beamerthemeKansaiDebianMeeting	False	11	5
+中央财经大学	Central University of Finance and Economics	thesis	tex	https://github.com/DoniaHakurei/CUFE_thesis_LaTeX_template	False	11	4
 北京交通大学	Beijing Jiaotong University	thesis	tex	https://github.com/labusi/bjtu-thesis	False	11	4
 （韩国）首尔大学	Seoul National University (SNU)	thesis	tex	https://github.com/Zeta611/snu-cse-bsc-thesis	False	11	3
 （匈牙利）罗兰大学	Eötvös Loránd University	thesis	tex	https://github.com/mcserep/elteiktdk	False	11	3
 兰州大学	Lanzhou University	thesis	tex	https://github.com/szsdk/LZUthesis	False	11	3
+延安大学	Yan'an University	thesis	tex	https://github.com/vectorsss/YAUthesis	False	11	3
 （美国）匹兹堡大学	University of Pittsburgh	presentation	tex	https://github.com/zacyu/pitt-beamer	False	11	3
 四川大学	Sichuan University	thesis	tex	https://github.com/MrGodfrey/SCU-Thesis-LaTeX-Template	False	11	2
 武汉大学	Wuhan University	thesis	tex	https://github.com/jwwangchn/WHU-Thesis-LaTeX	False	11	2
@@ -995,6 +1009,7 @@
 （法国）贡比涅技术大学	University of Technology of Compiègne	thesis	tex	https://github.com/milouse/utclatex	False	10	1
 南京信息工程大学	Nanjing University of Information Engineering	thesis	tex	https://github.com/jtzhpf/NUIST-Bachelor-Thesis-LaTeX-Template-v2022.4	False	10	1
 上海大学	Shanghai University	presentation	tex	https://github.com/kaleidoscope257-git/SHUbeamer	False	10	1
+杭州师范大学	Hangzhou Normal University	thesis	tex	https://github.com/EdmengDeXu/hznuthesis-master	False	10	1
 厦门大学	Xiamen University	thesis	typst	https://github.com/HPCesia/modern-xmu-thesis	False	10	0
 【通用模板】	[Common Templates]	report	typst	https://github.com/kdkasad/typst-homework-template	False	10	0
 仲恺农业工程学院	Zhongkai University of Agriculture and Engineering	thesis	tex	https://github.com/Jin-Cheng-Ming/ZHKU_Thesis	False	10	0
@@ -1024,6 +1039,7 @@
 【通用模板】	[Common Templates]	paper	typst	https://github.com/sxdl/MCM-Typst-template	False	9	2
 广东工业大学	Guangdong University of Technology	presentation	tex	https://github.com/jiahaoli57/GDUT-Beamer-Template	False	9	2
 深圳大学	Shenzhen University	thesis	tex	https://github.com/Yulv-git/Master-Thesis-LaTeX-Template-of-SZU	False	9	2
+首都师范大学	Capital Normal University	thesis	tex	https://github.com/huwan/cnuthesis-master-2017	False	9	2
 复旦大学	Fudan University	thesis	tex	https://github.com/fduxiao/format_for_fdu_math	False	9	2
 （印度）德里理工大学	Delhi Technological University (DTU)	thesis	tex	https://github.com/gandalfsaxe/laursens-xelatex-thesis-template	False	9	2
 （美国）爱荷华大学	University of Iowa	thesis	tex	https://github.com/uiowa-mgb/uiowa-thesis	False	9	1
@@ -1049,6 +1065,7 @@
 西安交通大学	Xi'an Jiaotong University	presentation	tex	https://github.com/swjtuhub/SWJTU_Beamer_Template	False	8	3
 （西班牙）马德里理工大学	Technical University of Madrid	thesis	tex	https://github.com/eduayme/UPM-thesis-template-latex	False	8	3
 上海工程技术大学	Shanghai University of Engineering and Technology	thesis	tex	https://github.com/AndyYangjd/SUES-Paper	False	8	3
+西北农林科技大学	Northwest A&F University	report	tex	https://github.com/registor/nwafuExam	False	8	3
 （奥地利）上奥地利应用科技大学	University of Applied Sciences Upper Austria	thesis	typst	https://github.com/TimerErTim/hagenberg-thesis-typst	False	8	2
 （意大利）米兰理工大学	Polytechnic University of Milan	thesis	typst	https://github.com/VictuarVi/PoliMi-PhD-Thesis	False	8	2
 青海大学	Qinghai University	thesis	tex	https://github.com/coffeelize/QHUthesis	False	8	2
@@ -1109,6 +1126,7 @@
 重庆交通大学	Chongqing Jiaotong University	thesis	tex	https://github.com/cyanray/ThesisCQJTU	False	7	1
 西南石油大学	Southwest Petroleum University	thesis	tex	https://github.com/qingbyin/swputhesis	False	7	1
 【通用模板】	[Common Templates]	thesis	markdown	https://github.com/dfolio/pandoc-df-thesis-template	False	7	1
+温州大学	Wenzhou University	thesis	tex	https://github.com/iuang0305/WZUThesis	False	7	1
 厦门大学	Xiamen University	thesis	tex	https://github.com/DiggerWang/-Latex-	False	7	1
 【通用模板】	[Common Templates]	report	typst	https://github.com/gabdumal/quati_abnt	False	7	0
 （奥地利）维也纳 TGM 技术学院	TGM Technical Secondary School	thesis	typst	https://github.com/TGM-HIT/typst-diploma-thesis	False	7	0
@@ -1186,6 +1204,7 @@
 北京邮电大学	Beijing University of Posts and Telecommunications	thesis	tex	https://github.com/wugh/bupt-thesis-bachelor	False	5	9
 （墨西哥）墨西哥国立自治大学	National Autonomous University of Mexico	thesis	tex	https://github.com/jafPrudente/Tesis	False	5	5
 东南大学	Southeast University	thesis	tex	https://github.com/SouthEastUniversityofChina/seuthesis	False	5	5
+香港科技大学	Hong Kong University Of Science And Technology (HUST)	presentation	tex	https://github.com/ArthurHowardMorris/HKUST_Beamer_Template	False	5	4
 西南民族大学	Southwest University for Nationalities	thesis	tex	https://github.com/changkun/SWUNThesis	False	5	4
 吉林大学	Jilin University	thesis	tex	https://github.com/dartall/jluthesis	False	5	4
 西安电子科技大学	Xidian University	presentation	tex	https://github.com/StickCui/BeamerForXidian	True	5	4
@@ -1207,6 +1226,7 @@
 （美国）科罗拉多矿业学院	Colorado School of Mines	thesis	tex	https://github.com/miligithub/MinesThesisTemplate	False	5	2
 东北大学	Northeastern University	thesis	tex	https://github.com/w-mj/neu_cse_bachelor_thesis	False	5	2
 （法国）巴黎第八大学「万塞讷-圣但尼大学」	Paris 8 University Vincennes-Saint-Denis	thesis	tex	https://github.com/yzrobot/LIASD_LaTeX_Thesis_Template	False	5	2
+西北农林科技大学	Northwest A&F University	report	tex	https://github.com/registor/nwafuTeachingPlan	False	5	2
 澳门大学	University of Macau (UM)	thesis	tex	https://github.com/williamwuzeyi/UM-FST-MSc-Thesis-LaTeX-TMPL	False	5	2
 （澳大利亚）詹姆斯·库克大学	James Cook University	thesis	tex	https://github.com/davidjb/JCU-Thesis-LyX-Layout	False	5	2
 （瑞士）苏黎世联邦理工学院	ETH Zurich	thesis	typst	https://github.com/pulp-platform/iis-typst	False	5	1
@@ -1319,6 +1339,7 @@
 【通用模板】	[Common Templates]	paper	tex	https://github.com/yishilin14/paper-template	False	4	0
 北京邮电大学	Beijing University of Posts and Telecommunications	thesis	tex	https://github.com/latexstudio/PhD-Thesis--LaTeX-Template-for-BUPT	False	3	10
 （美国）南佛罗里达大学	University of South Florida	presentation	tex	https://github.com/STOM-Group/USF-Beamer-Template	False	3	8
+浙江工商大学	Zhejiang Gongshang University	thesis	tex	https://github.com/richardgu26zh/Latex-Templates-for-International-Students	False	3	4
 （美国）内布拉斯加大学林肯分校	University of Nebraska–Lincoln (UNL)	presentation	tex	https://github.com/cbourke/beamer-unl	False	3	3
 【通用模板】	[Common Templates]	paper	tex	https://github.com/latextemplates/acm-enhanced	False	3	2
 （荷兰）拉德堡德大学	Radboud University (RU)	thesis	typst	https://github.com/Jorritboer/radboud-thesis-typst	False	3	2
@@ -1430,6 +1451,7 @@
 （立陶宛）维尔纽斯大学	Vilnius University	thesis	typst	https://github.com/ramojus/typst-template-VU-thesis	False	2	1
 北京林业大学	Beijing Forestry University	report	tex	https://github.com/Bloomberg2000/BJFUThesis-outstanding	False	2	1
 南开大学	Nankai University	thesis	tex	https://github.com/JerryMouseZ/NKUOverleafTemplate2021	False	2	1
+大连理工大学	Dalian University of Technology	thesis	tex	https://github.com/raymond-zhao/DUT_LaTex_Template	False	2	1
 哈尔滨工业大学	Harbin Institute of Technology	presentation	tex	https://github.com/Sakuranetin/LaTeX-Beamer	False	2	1
 电子科技大学	University of Electronic Science and Technology of China	thesis	tex	https://github.com/Alan5279/UESTC_Doc_Thesis	False	2	1
 （土耳其）伊斯坦布尔科技大学	Istanbul Technical University	thesis	tex	https://github.com/ituast/itutezLyX	False	2	1
@@ -1717,6 +1739,7 @@
 天津大学	Tianjin University	thesis	tex	https://github.com/pingyuer/TJUThesis	False	0	0
 湖南大学	Hunan University	thesis	tex	https://github.com/AaronDavis2020/HNU-thesis	False	0	0
 【通用模板】	[Common Templates]	paper	tex	https://github.com/Techassi/paper-template	False	0	0
+北京林业大学	Beijing Forestry University	report	tex	https://github.com/DeeDive/BJFULabReport	False	0	0
 哈尔滨工业大学	Harbin Institute of Technology	presentation	tex	https://github.com/RongquanHE/a-simple-unofficial-HIT-Latex-beamer-template	False	0	0
 石河子大学	Shihezi University	thesis	ms-word	https://github.com/swcyo/2021shzuthesis	False	0	0
 北京林业大学	Beijing Forestry University	thesis	tex	https://github.com/Bloomberg2000/BJFUThesis	False	0	0
