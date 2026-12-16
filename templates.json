@@ -131,8 +131,8 @@
         "count": 4,
         "links": [
           "https://github.com/bjut-swift/BJUTLATEX",
-          "https://github.com/fisherxt/bjutthesis",
           "https://github.com/FisherXT/bjutthesis",
+          "https://github.com/fisherxt/bjutthesis",
           "https://github.com/xiaoyaoE/bjutThesis"
         ]
       },
@@ -2342,14 +2342,13 @@
       "en": "Southern University of Science and Technology",
       "raw": ""
     },
-    "total": 20,
+    "total": 19,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 7,
+        "count": 6,
         "links": [
-          "https://github.com/Iydon/sustechthesis",
           "https://github.com/iydon/sustechthesis",
           "https://github.com/Peng-YM/SUSTech-Thesis",
           "https://github.com/Spacebody/sustcthesis",
@@ -3468,7 +3467,7 @@
       "en": "Shihezi University",
       "raw": ""
     },
-    "total": 2,
+    "total": 1,
     "repositories": [
       {
         "genre": "thesis",
@@ -3476,14 +3475,6 @@
         "count": 1,
         "links": [
           "https://github.com/swcyo/2021shzuthesis"
-        ]
-      },
-      {
-        "genre": "presentation",
-        "language": "tex",
-        "count": 1,
-        "links": [
-          "https://github.com/xunyoyo/SHZU-Beamer-Theme"
         ]
       }
     ]
@@ -4166,7 +4157,7 @@
         "language": "typst",
         "count": 1,
         "links": [
-          "https://github.com/1195343015/modern-npu-thesis"
+          "https://github.com/JiayiYan2001/modern-npu-thesis"
         ]
       },
       {
@@ -4273,7 +4264,7 @@
         "language": "tex",
         "count": 1,
         "links": [
-          "https://github.com/Westlake-TUG/westlakethesis"
+          "https://github.com/westlaketug/westlakethesis"
         ]
       },
       {
