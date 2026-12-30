@@ -123,16 +123,15 @@
       "en": "Beijing University of Technology",
       "raw": ""
     },
-    "total": 5,
+    "total": 4,
     "repositories": [
       {
         "genre": "thesis",
         "language": "tex",
-        "count": 4,
+        "count": 3,
         "links": [
           "https://github.com/bjut-swift/BJUTLATEX",
           "https://github.com/fisherxt/bjutthesis",
-          "https://github.com/FisherXT/bjutthesis",
           "https://github.com/xiaoyaoE/bjutThesis"
         ]
       },
@@ -1027,7 +1026,7 @@
         "language": "tex",
         "count": 4,
         "links": [
-          "https://github.com/chenzl23/FZUThesis",
+          "https://github.com/adsfweafcvsa/FZUThesis",
           "https://github.com/FzuerStudio/fzu-thesis-template",
           "https://github.com/HuangTM23/FZU_Thesis",
           "https://github.com/siaimes/ThesisFZU"
@@ -3830,7 +3829,7 @@
       "en": "Wuhan University",
       "raw": ""
     },
-    "total": 27,
+    "total": 26,
     "repositories": [
       {
         "genre": "thesis",
@@ -3885,10 +3884,9 @@
       {
         "genre": "presentation",
         "language": "tex",
-        "count": 5,
+        "count": 4,
         "links": [
           "https://github.com/FlorianTseng/WHU-Beamer",
-          "https://github.com/fyqqyf/WHU-Beamer-Theme",
           "https://github.com/hamsterwk/whucs-beamer",
           "https://github.com/hrtan99/WHU-Beamer",
           "https://github.com/xkwxdyy/whu-beamer"

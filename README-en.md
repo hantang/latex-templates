@@ -8,7 +8,7 @@
 
 ## Introduction
 
-Update at: <!-- START-DATE -->*2026-12-23*<!-- END-DATE -->
+Update at: <!-- START-DATE -->*2026-12-30*<!-- END-DATE -->
 
 An awesome list to collect all kinds of Latex thesis/dissertation, representation(beamer/slides), resume etc.,
 as well as other format, include  Microsoft Word, Typst, Markdown ...
@@ -52,182 +52,181 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 
 | University (College) | GitHub Repo | Statistics | Comment |
 | --- | --- | --- | --- |
-| **Tsinghua University**<br>*清华大学* | [tuna/thuthesis] | ![5518][tuna/thuthesis/stars]<br>![1170][tuna/thuthesis/forks]<br>![2026-08-18][tuna/thuthesis/last-commit] | LaTeX Thesis Template for Tsinghua University |
-| **University of Chinese Academy of Sciences**<br>*中国科学院大学* | [mohuangrui/ucasthesis] | ![3938][mohuangrui/ucasthesis/stars]<br>![939][mohuangrui/ucasthesis/forks]<br>![2024-02-29][mohuangrui/ucasthesis/last-commit] | LaTeX Thesis Template for the University of Chinese Academy of Sciences |
-| **Shanghai Jiaotong University**<br>*上海交通大学* | [sjtug/SJTUThesis] | ![3930][sjtug/SJTUThesis/stars]<br>![792][sjtug/SJTUThesis/forks]<br>![2026-05-20][sjtug/SJTUThesis/last-commit] | 上海交通大学 LaTeX 论文模板 \| Shanghai Jiao Tong University LaTeX Thesis Template |
-| **Zhejiang University**<br>*浙江大学* | [TheNetAdmin/zjuthesis] | ![3874][TheNetAdmin/zjuthesis/stars]<br>![755][TheNetAdmin/zjuthesis/forks]<br>![2025-12-08][TheNetAdmin/zjuthesis/last-commit] | Zhejiang University Graduation Thesis LaTeX Template |
-| **Harbin Institute of Technology**<br>*哈尔滨工业大学* | [hithesis/hithesis] | ![2509][hithesis/hithesis/stars]<br>![406][hithesis/hithesis/forks]<br>![2026-12-22][hithesis/hithesis/last-commit] | 嗨！thesis！哈尔滨工业大学毕业论文LaTeX模板 |
-| **University of Science and Technology of China**<br>*中国科学技术大学* | [ustctug/ustcthesis] | ![2145][ustctug/ustcthesis/stars]<br>![449][ustctug/ustcthesis/forks]<br>![2026-12-20][ustctug/ustcthesis/last-commit] | LaTeX template for USTC thesis |
-| **University of Electronic Science and Technology of China**<br>*电子科技大学* | [bdebye/thesisuestc] | ![1718][bdebye/thesisuestc/stars]<br>![351][bdebye/thesisuestc/forks]<br>![2026-12-11][bdebye/thesisuestc/last-commit] | ThesisUESTC-电子科技大学毕业论文模板 |
-| **\[Common Templates\]**<br>*【通用模板】* | [AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template] | ![1560][AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/stars]<br>![761][AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/forks]<br>![2026-03-11][AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/last-commit] | LaTeX-template for russian Phd thesis |
-| **Wuhan University**<br>*武汉大学* | [whutug/whu-thesis] | ![1366][whutug/whu-thesis/stars]<br>![222][whutug/whu-thesis/forks]<br>![2025-05-27][whutug/whu-thesis/last-commit] | 武汉大学毕业论文 LaTeX 模版 2025 |
-| **Beihang University (Beijing University of Aeronautics and Astronautics, BUAA)**<br>*北京航空航天大学* | [BHOSC/BUAAthesis] | ![1291][BHOSC/BUAAthesis/stars]<br>![304][BHOSC/BUAAthesis/forks]<br>![2025-01-12][BHOSC/BUAAthesis/last-commit] | 北航毕设论文LaTeX模板 |
-| **University College London (UCL)** | [tompollard/phd_thesis_markdown] | ![1279][tompollard/phd_thesis_markdown/stars]<br>![551][tompollard/phd_thesis_markdown/forks]<br>![2023-05-23][tompollard/phd_thesis_markdown/last-commit] | Template for writing a PhD thesis in Markdown |
+| **Tsinghua University**<br>*清华大学* | [tuna/thuthesis] | ![5523][tuna/thuthesis/stars]<br>![1170][tuna/thuthesis/forks]<br>![2026-08-18][tuna/thuthesis/last-commit] | LaTeX Thesis Template for Tsinghua University |
+| **University of Chinese Academy of Sciences**<br>*中国科学院大学* | [mohuangrui/ucasthesis] | ![3940][mohuangrui/ucasthesis/stars]<br>![938][mohuangrui/ucasthesis/forks]<br>![2024-02-29][mohuangrui/ucasthesis/last-commit] | LaTeX Thesis Template for the University of Chinese Academy of Sciences |
+| **Shanghai Jiaotong University**<br>*上海交通大学* | [sjtug/SJTUThesis] | ![3940][sjtug/SJTUThesis/stars]<br>![793][sjtug/SJTUThesis/forks]<br>![2026-12-28][sjtug/SJTUThesis/last-commit] | 上海交通大学 LaTeX 论文模板 \| Shanghai Jiao Tong University LaTeX Thesis Template |
+| **Zhejiang University**<br>*浙江大学* | [TheNetAdmin/zjuthesis] | ![3892][TheNetAdmin/zjuthesis/stars]<br>![752][TheNetAdmin/zjuthesis/forks]<br>![2025-12-08][TheNetAdmin/zjuthesis/last-commit] | Zhejiang University Graduation Thesis LaTeX Template |
+| **Harbin Institute of Technology**<br>*哈尔滨工业大学* | [hithesis/hithesis] | ![2518][hithesis/hithesis/stars]<br>![407][hithesis/hithesis/forks]<br>![2026-12-25][hithesis/hithesis/last-commit] | 嗨！thesis！哈尔滨工业大学毕业论文LaTeX模板 |
+| **University of Science and Technology of China**<br>*中国科学技术大学* | [ustctug/ustcthesis] | ![2148][ustctug/ustcthesis/stars]<br>![449][ustctug/ustcthesis/forks]<br>![2026-12-20][ustctug/ustcthesis/last-commit] | LaTeX template for USTC thesis |
+| **University of Electronic Science and Technology of China**<br>*电子科技大学* | [bdebye/thesisuestc] | ![1722][bdebye/thesisuestc/stars]<br>![351][bdebye/thesisuestc/forks]<br>![2026-12-11][bdebye/thesisuestc/last-commit] | ThesisUESTC-电子科技大学毕业论文模板 |
+| **\[Common Templates\]**<br>*【通用模板】* | [AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template] | ![1561][AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/stars]<br>![761][AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/forks]<br>![2026-03-11][AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/last-commit] | LaTeX-template for russian Phd thesis |
+| **Wuhan University**<br>*武汉大学* | [whutug/whu-thesis] | ![1370][whutug/whu-thesis/stars]<br>![220][whutug/whu-thesis/forks]<br>![2025-05-27][whutug/whu-thesis/last-commit] | 武汉大学毕业论文 LaTeX 模版 2025 |
+| **Beihang University (Beijing University of Aeronautics and Astronautics, BUAA)**<br>*北京航空航天大学* | [BHOSC/BUAAthesis] | ![1289][BHOSC/BUAAthesis/stars]<br>![304][BHOSC/BUAAthesis/forks]<br>![2025-01-12][BHOSC/BUAAthesis/last-commit] | 北航毕设论文LaTeX模板 |
+| **University College London (UCL)** | [tompollard/phd_thesis_markdown] | ![1280][tompollard/phd_thesis_markdown/stars]<br>![551][tompollard/phd_thesis_markdown/forks]<br>![2023-05-23][tompollard/phd_thesis_markdown/last-commit] | Template for writing a PhD thesis in Markdown |
 | **\[Common Templates\]**<br>*【通用模板】* | [Pseudomanifold/latex-mimosis] | ![1243][Pseudomanifold/latex-mimosis/stars]<br>![135][Pseudomanifold/latex-mimosis/forks]<br>![2026-05-18][Pseudomanifold/latex-mimosis/last-commit] | A minimal & modern LaTeX template for your (bachelor's \| master's \| doctoral) thesis |
-| **Beijing Institute of Technology**<br>*北京理工大学* | [BITNP/BIThesis] | ![1212][BITNP/BIThesis/stars]<br>![122][BITNP/BIThesis/forks]<br>![2026-12-20][BITNP/BIThesis/last-commit] | 📖 北京理工大学非官方 LaTeX 模板集合，包含本科、研究生毕业设计模板及更多。🎉 （更多文档请访问 wiki 和 release 中的手册） |
-| **Xidian University**<br>*西安电子科技大学* | [note286/xduts] | ![1167][note286/xduts/stars]<br>![104][note286/xduts/forks]<br>![2025-05-04][note286/xduts/last-commit] | Xidian University TeX Suite 西安电子科技大学LaTeX套装 |
-| **Fudan University**<br>*复旦大学* | [stone-zeng/fduthesis] | ![1065][stone-zeng/fduthesis/stars]<br>![237][stone-zeng/fduthesis/forks]<br>![2024-12-08][stone-zeng/fduthesis/last-commit] | LaTeX thesis template for Fudan University |
-| **\[Common Templates\]**<br>*【通用模板】* | [joaomlourenco/novathesis] | ![1011][joaomlourenco/novathesis/stars]<br>![183][joaomlourenco/novathesis/forks]<br>![2026-11-27][joaomlourenco/novathesis/last-commit] | A LaTeX template for academic monographs (e.g., dissertations and thesis). This template serves both beginners and proficient LaTeX users. |
-| **Sun Yat-sen University**<br>*中山大学* | [SYSU-SCC/sysu-thesis] | ![1002][SYSU-SCC/sysu-thesis/stars]<br>![96][SYSU-SCC/sysu-thesis/forks]<br>![2026-09-04][SYSU-SCC/sysu-thesis/last-commit] | 中山大学 LaTeX 毕业论文项目模板 |
-| **\[Common Templates\]**<br>*【通用模板】* | [derric/cleanthesis] | ![923][derric/cleanthesis/stars]<br>![113][derric/cleanthesis/forks]<br>![2024-02-15][derric/cleanthesis/last-commit] | Clean Thesis is a clean, simple, and elegant LaTeX style (or template) for thesis documents. |
-| **University of Cambridge** | [kks32/phd-thesis-template] | ![909][kks32/phd-thesis-template/stars]<br>![434][kks32/phd-thesis-template/forks]<br>![2026-04-28][kks32/phd-thesis-template/last-commit] | A LaTeX / XeLaTeX / LuaLaTeX PhD thesis template for Cambridge University Engineering Department (CUED) |
-| **\[Common Templates\]**<br>*【通用模板】* | [ismayc/thesisdown] | ![820][ismayc/thesisdown/stars]<br>![353][ismayc/thesisdown/forks]<br>![2026-08-16][ismayc/thesisdown/last-commit] | ![archived]<br>An updated R Markdown thesis template using the bookdown package |
+| **Beijing Institute of Technology**<br>*北京理工大学* | [BITNP/BIThesis] | ![1216][BITNP/BIThesis/stars]<br>![122][BITNP/BIThesis/forks]<br>![2026-12-20][BITNP/BIThesis/last-commit] | 📖 北京理工大学非官方 LaTeX 模板集合，包含本科、研究生毕业设计模板及更多。🎉 （更多文档请访问 wiki 和 release 中的手册） |
+| **Xidian University**<br>*西安电子科技大学* | [note286/xduts] | ![1172][note286/xduts/stars]<br>![104][note286/xduts/forks]<br>![2025-05-04][note286/xduts/last-commit] | Xidian University TeX Suite 西安电子科技大学LaTeX套装 |
+| **Fudan University**<br>*复旦大学* | [stone-zeng/fduthesis] | ![1068][stone-zeng/fduthesis/stars]<br>![237][stone-zeng/fduthesis/forks]<br>![2024-12-08][stone-zeng/fduthesis/last-commit] | LaTeX thesis template for Fudan University |
+| **\[Common Templates\]**<br>*【通用模板】* | [joaomlourenco/novathesis] | ![1015][joaomlourenco/novathesis/stars]<br>![183][joaomlourenco/novathesis/forks]<br>![2026-11-27][joaomlourenco/novathesis/last-commit] | A LaTeX template for academic monographs (e.g., dissertations and thesis). This template serves both beginners and proficient LaTeX users. |
+| **Sun Yat-sen University**<br>*中山大学* | [SYSU-SCC/sysu-thesis] | ![1006][SYSU-SCC/sysu-thesis/stars]<br>![96][SYSU-SCC/sysu-thesis/forks]<br>![2026-09-04][SYSU-SCC/sysu-thesis/last-commit] | 中山大学 LaTeX 毕业论文项目模板 |
+| **\[Common Templates\]**<br>*【通用模板】* | [derric/cleanthesis] | ![924][derric/cleanthesis/stars]<br>![113][derric/cleanthesis/forks]<br>![2024-02-15][derric/cleanthesis/last-commit] | Clean Thesis is a clean, simple, and elegant LaTeX style (or template) for thesis documents. |
+| **University of Cambridge** | [kks32/phd-thesis-template] | ![909][kks32/phd-thesis-template/stars]<br>![433][kks32/phd-thesis-template/forks]<br>![2026-04-28][kks32/phd-thesis-template/last-commit] | A LaTeX / XeLaTeX / LuaLaTeX PhD thesis template for Cambridge University Engineering Department (CUED) |
+| **\[Common Templates\]**<br>*【通用模板】* | [ismayc/thesisdown] | ![820][ismayc/thesisdown/stars]<br>![352][ismayc/thesisdown/forks]<br>![2026-08-16][ismayc/thesisdown/last-commit] | ![archived]<br>An updated R Markdown thesis template using the bookdown package |
 | **\[Common Templates\]**<br>*【通用模板】* | [suchow/Dissertate] | ![758][suchow/Dissertate/stars]<br>![170][suchow/Dissertate/forks]<br>![2026-11-30][suchow/Dissertate/last-commit] | Beautiful LaTeX dissertation templates. |
-| **Nanjing University**<br>*南京大学* | [nju-lug/NJUThesis] | ![724][nju-lug/NJUThesis/stars]<br>![114][nju-lug/NJUThesis/forks]<br>![2026-06-11][nju-lug/NJUThesis/last-commit] | 南京大学学位论文模板 |
-| **University of Electronic Science and Technology of China**<br>*电子科技大学* | [shifujun/UESTCthesis] | ![652][shifujun/UESTCthesis/stars]<br>![165][shifujun/UESTCthesis/forks]<br>![2023-04-24][shifujun/UESTCthesis/last-commit] | ![archived]<br>电子科技大学毕设设计论文LaTeX模板 |
-| **Northwestern Polytechnical University**<br>*西北工业大学* | [NWPUMetaphysicsOffice/Yet-Another-LaTeX-Template-for-NPU-Thesis] | ![639][NWPUMetaphysicsOffice/Yet-Another-LaTeX-Template-for-NPU-Thesis/stars]<br>![151][NWPUMetaphysicsOffice/Yet-Another-LaTeX-Template-for-NPU-Thesis/forks]<br>![2026-03-18][NWPUMetaphysicsOffice/Yet-Another-LaTeX-Template-for-NPU-Thesis/last-commit] | 西北工业大学硕博学位论文模版 \| Yet Another Thesis Template for Northwestern Polytechnical University |
-| **Peking University**<br>*北京大学* | [CasperVector/pkuthss] | ![635][CasperVector/pkuthss/stars]<br>![198][CasperVector/pkuthss/forks]<br>![2024-04-25][CasperVector/pkuthss/last-commit] | LaTeX template for dissertations in Peking University |
-| **Beihang University (Beijing University of Aeronautics and Astronautics, BUAA)**<br>*北京航空航天大学* | [CheckBoxStudio/BUAAThesis] | ![612][CheckBoxStudio/BUAAThesis/stars]<br>![105][CheckBoxStudio/BUAAThesis/forks]<br>![2024-02-01][CheckBoxStudio/BUAAThesis/last-commit] | 北航研究生学位论文模板（Word+LaTeX）. |
-| **South China University of Technology**<br>*华南理工大学* | [mengchaoheng/SCUT_thesis] | ![606][mengchaoheng/SCUT_thesis/stars]<br>![98][mengchaoheng/SCUT_thesis/forks]<br>![2026-12-18][mengchaoheng/SCUT_thesis/last-commit] | 华南理工大学硕博士学位论文模板(LaTeX)。Latex templates for the thesis of South China University of Technology |
-| **National Defense University of Science and Technology**<br>*国防科技大学* | [liubenyuan/nudtpaper] | ![584][liubenyuan/nudtpaper/stars]<br>![178][liubenyuan/nudtpaper/forks]<br>![2026-10-13][liubenyuan/nudtpaper/last-commit] | A LaTeX template for Master/PhD Thesis of NUDT |
+| **Nanjing University**<br>*南京大学* | [nju-lug/NJUThesis] | ![725][nju-lug/NJUThesis/stars]<br>![112][nju-lug/NJUThesis/forks]<br>![2026-06-11][nju-lug/NJUThesis/last-commit] | 南京大学学位论文模板 |
+| **University of Electronic Science and Technology of China**<br>*电子科技大学* | [shifujun/UESTCthesis] | ![653][shifujun/UESTCthesis/stars]<br>![165][shifujun/UESTCthesis/forks]<br>![2023-04-24][shifujun/UESTCthesis/last-commit] | ![archived]<br>电子科技大学毕设设计论文LaTeX模板 |
+| **Northwestern Polytechnical University**<br>*西北工业大学* | [NWPUMetaphysicsOffice/Yet-Another-LaTeX-Template-for-NPU-Thesis] | ![640][NWPUMetaphysicsOffice/Yet-Another-LaTeX-Template-for-NPU-Thesis/stars]<br>![150][NWPUMetaphysicsOffice/Yet-Another-LaTeX-Template-for-NPU-Thesis/forks]<br>![2026-03-18][NWPUMetaphysicsOffice/Yet-Another-LaTeX-Template-for-NPU-Thesis/last-commit] | 西北工业大学硕博学位论文模版 \| Yet Another Thesis Template for Northwestern Polytechnical University |
+| **Peking University**<br>*北京大学* | [CasperVector/pkuthss] | ![635][CasperVector/pkuthss/stars]<br>![197][CasperVector/pkuthss/forks]<br>![2024-04-25][CasperVector/pkuthss/last-commit] | LaTeX template for dissertations in Peking University |
+| **South China University of Technology**<br>*华南理工大学* | [mengchaoheng/SCUT_thesis] | ![615][mengchaoheng/SCUT_thesis/stars]<br>![98][mengchaoheng/SCUT_thesis/forks]<br>![2026-12-23][mengchaoheng/SCUT_thesis/last-commit] | 华南理工大学硕博士学位论文模板(LaTeX)。Latex templates for the thesis of South China University of Technology |
+| **Beihang University (Beijing University of Aeronautics and Astronautics, BUAA)**<br>*北京航空航天大学* | [CheckBoxStudio/BUAAThesis] | ![612][CheckBoxStudio/BUAAThesis/stars]<br>![104][CheckBoxStudio/BUAAThesis/forks]<br>![2024-02-01][CheckBoxStudio/BUAAThesis/last-commit] | 北航研究生学位论文模板（Word+LaTeX）. |
+| **National Defense University of Science and Technology**<br>*国防科技大学* | [liubenyuan/nudtpaper] | ![586][liubenyuan/nudtpaper/stars]<br>![178][liubenyuan/nudtpaper/forks]<br>![2026-10-13][liubenyuan/nudtpaper/last-commit] | A LaTeX template for Master/PhD Thesis of NUDT |
 | **Beijing University of Posts and Telecommunications**<br>*北京邮电大学* | [sheng-qiang/BUPTBachelorThesis] | ![554][sheng-qiang/BUPTBachelorThesis/stars]<br>![126][sheng-qiang/BUPTBachelorThesis/forks]<br>![2022-06-02][sheng-qiang/BUPTBachelorThesis/last-commit] | A LaTeX Template for BUPT Bachelor Thesis (updated in 2018) 北京邮电大学学士学位论文LaTeX模板 |
-| **Tongji University**<br>*同济大学* | [TJ-CSCCG/TongjiThesis] | ![489][TJ-CSCCG/TongjiThesis/stars]<br>![56][TJ-CSCCG/TongjiThesis/forks]<br>![2026-12-09][TJ-CSCCG/TongjiThesis/last-commit] | 同济大学本科、硕士、博士学位论文 LaTeX 模板，支持中英文与盲审版本 \| LaTeX thesis template for Tongji University: bachelor's, master's and doctoral theses, in Chinese or English |
+| **Tongji University**<br>*同济大学* | [TJ-CSCCG/TongjiThesis] | ![492][TJ-CSCCG/TongjiThesis/stars]<br>![56][TJ-CSCCG/TongjiThesis/forks]<br>![2026-12-09][TJ-CSCCG/TongjiThesis/last-commit] | 同济大学本科、硕士、博士学位论文 LaTeX 模板，支持中英文与盲审版本 \| LaTeX thesis template for Tongji University: bachelor's, master's and doctoral theses, in Chinese or English |
 | **Technical University of Munich**<br>*Technische Universität München* | [fwalch/tum-thesis-latex] | ![464][fwalch/tum-thesis-latex/stars]<br>![291][fwalch/tum-thesis-latex/forks]<br>![2022-12-20][fwalch/tum-thesis-latex/last-commit] | ![archived]<br>:notebook_with_decorative_cover: A LaTeX template for TUM Bachelor/Master theses. |
 | **Tianjin University**<br>*天津大学* | [a171232886/TJUThesis_master_2021] | ![459][a171232886/TJUThesis_master_2021/stars]<br>![71][a171232886/TJUThesis_master_2021/forks]<br>![2022-08-26][a171232886/TJUThesis_master_2021/last-commit] | 天大博士/硕士学位论文Latex模板，根据2021年版要求修改，可直接在Overleaf上运行。:star:所写的论文成功提交天津大学图书馆存档！（2021.12.24） |
-| **University of Electronic Science and Technology of China**<br>*电子科技大学* | [tinoryj/UESTC-Thesis-Latex-Template] | ![455][tinoryj/UESTC-Thesis-Latex-Template/stars]<br>![85][tinoryj/UESTC-Thesis-Latex-Template/forks]<br>![2026-03-14][tinoryj/UESTC-Thesis-Latex-Template/last-commit] | UESTC Thesis Latex Template. It fully supports the latest format specification since 2023, supports independent symbol table, abbreviation table, and complete and fully customizable Academic/Professional-Master/PhD covers. |
+| **University of Electronic Science and Technology of China**<br>*电子科技大学* | [tinoryj/UESTC-Thesis-Latex-Template] | ![456][tinoryj/UESTC-Thesis-Latex-Template/stars]<br>![85][tinoryj/UESTC-Thesis-Latex-Template/forks]<br>![2026-03-14][tinoryj/UESTC-Thesis-Latex-Template/last-commit] | UESTC Thesis Latex Template. It fully supports the latest format specification since 2023, supports independent symbol table, abbreviation table, and complete and fully customizable Academic/Professional-Master/PhD covers. |
 | **Beijing University of Posts and Telecommunications**<br>*北京邮电大学* | [rioxwang/BUPTGraduateThesis] | ![427][rioxwang/BUPTGraduateThesis/stars]<br>![113][rioxwang/BUPTGraduateThesis/forks]<br>![2024-03-05][rioxwang/BUPTGraduateThesis/last-commit] |  |
-| **Nanjing University of Aeronautics and Astronautics**<br>*南京航空航天大学* | [nuaatug/nuaathesis] | ![427][nuaatug/nuaathesis/stars]<br>![81][nuaatug/nuaathesis/forks]<br>![2026-12-08][nuaatug/nuaathesis/last-commit] | LaTeX document class for NUAA, supporting bachelor/master/PH.D thesis in Chinese/English/Japanese. 南航本科、硕士、博士学位论文 LaTeX 模板 |
-| **Xi'an Jiaotong University**<br>*西安交通大学* | [obster-y/XJTU-thesis] | ![426][obster-y/XJTU-thesis/stars]<br>![71][obster-y/XJTU-thesis/forks]<br>![2026-02-03][obster-y/XJTU-thesis/last-commit] | 西安交通大学学位论文模板（LaTeX）（适用硕士、博士学位）An official LaTeX template for Xi'an Jiaotong University degree thesis (Chinese and English) |
-| **Beijing Institute of Technology**<br>*北京理工大学* | [BIT-thesis/LaTeX-template] | ![401][BIT-thesis/LaTeX-template/stars]<br>![91][BIT-thesis/LaTeX-template/forks]<br>![2024-03-21][BIT-thesis/LaTeX-template/last-commit] | LaTeX template for BIT thesis |
+| **Nanjing University of Aeronautics and Astronautics**<br>*南京航空航天大学* | [nuaatug/nuaathesis] | ![427][nuaatug/nuaathesis/stars]<br>![82][nuaatug/nuaathesis/forks]<br>![2026-12-08][nuaatug/nuaathesis/last-commit] | LaTeX document class for NUAA, supporting bachelor/master/PH.D thesis in Chinese/English/Japanese. 南航本科、硕士、博士学位论文 LaTeX 模板 |
+| **Xi'an Jiaotong University**<br>*西安交通大学* | [obster-y/XJTU-thesis] | ![427][obster-y/XJTU-thesis/stars]<br>![71][obster-y/XJTU-thesis/forks]<br>![2026-02-03][obster-y/XJTU-thesis/last-commit] | 西安交通大学学位论文模板（LaTeX）（适用硕士、博士学位）An official LaTeX template for Xi'an Jiaotong University degree thesis (Chinese and English) |
 | **\[Common Templates\]**<br>*【通用模板】* | [latextemplates/scientific-thesis-template] | ![400][latextemplates/scientific-thesis-template/stars]<br>![133][latextemplates/scientific-thesis-template/forks]<br>![2026-12-21][latextemplates/scientific-thesis-template/last-commit] | LaTeX template for Master, Bachelor, Diploma, and Student Theses |
-| **Nanjing University**<br>*南京大学* | [njuhan/njuthesis-nju-thesis-template] | ![373][njuhan/njuthesis-nju-thesis-template/stars]<br>![117][njuhan/njuthesis-nju-thesis-template/forks]<br>![2026-01-14][njuhan/njuthesis-nju-thesis-template/last-commit] | 南京大学学位论文(本科/硕士/博士)，毕业论文LaTeX模板 |
+| **Beijing Institute of Technology**<br>*北京理工大学* | [BIT-thesis/LaTeX-template] | ![400][BIT-thesis/LaTeX-template/stars]<br>![90][BIT-thesis/LaTeX-template/forks]<br>![2024-03-21][BIT-thesis/LaTeX-template/last-commit] | LaTeX template for BIT thesis |
+| **Nanjing University**<br>*南京大学* | [njuhan/njuthesis-nju-thesis-template] | ![374][njuhan/njuthesis-nju-thesis-template/stars]<br>![117][njuhan/njuthesis-nju-thesis-template/forks]<br>![2026-01-14][njuhan/njuthesis-nju-thesis-template/last-commit] | 南京大学学位论文(本科/硕士/博士)，毕业论文LaTeX模板 |
 | **Harbin Institute of Technology**<br>*哈尔滨工业大学* | [YangLaTeX/hitszthesis] | ![371][YangLaTeX/hitszthesis/stars]<br>![50][YangLaTeX/hitszthesis/forks]<br>![2025-03-10][YangLaTeX/hitszthesis/last-commit] | A dissertation template for Harbin Institute of Technology, ShenZhen (HITSZ), including bachelor, master and doctor dissertations. |
-| **Chongqing University**<br>*重庆大学* | [nanmu42/CQUThesis] | ![355][nanmu42/CQUThesis/stars]<br>![70][nanmu42/CQUThesis/forks]<br>![2026-06-22][nanmu42/CQUThesis/last-commit] | :pencil: 重庆大学毕业论文LaTeX模板---LaTeX Thesis Template for Chongqing University |
-| **Southern University of Science and Technology**<br>*南方科技大学* | [iydon/sustechthesis] | ![350][iydon/sustechthesis/stars]<br>![81][iydon/sustechthesis/forks]<br>![2026-08-15][iydon/sustechthesis/last-commit] | 南方科技大学本科生毕业论文 LaTeX 模板 |
-| **Southern University of Science and Technology**<br>*南方科技大学* | [SUSTech-CRA/sustech-master-thesis] | ![343][SUSTech-CRA/sustech-master-thesis/stars]<br>![63][SUSTech-CRA/sustech-master-thesis/forks]<br>![2026-12-13][SUSTech-CRA/sustech-master-thesis/last-commit] | 南方科技大学研究生学位论文LaTeX模板 |
+| **Chongqing University**<br>*重庆大学* | [nanmu42/CQUThesis] | ![357][nanmu42/CQUThesis/stars]<br>![71][nanmu42/CQUThesis/forks]<br>![2026-06-22][nanmu42/CQUThesis/last-commit] | :pencil: 重庆大学毕业论文LaTeX模板---LaTeX Thesis Template for Chongqing University |
+| **Southern University of Science and Technology**<br>*南方科技大学* | [iydon/sustechthesis] | ![350][iydon/sustechthesis/stars]<br>![80][iydon/sustechthesis/forks]<br>![2026-08-15][iydon/sustechthesis/last-commit] | 南方科技大学本科生毕业论文 LaTeX 模板 |
+| **Southern University of Science and Technology**<br>*南方科技大学* | [SUSTech-CRA/sustech-master-thesis] | ![345][SUSTech-CRA/sustech-master-thesis/stars]<br>![63][SUSTech-CRA/sustech-master-thesis/forks]<br>![2026-12-13][SUSTech-CRA/sustech-master-thesis/last-commit] | 南方科技大学研究生学位论文LaTeX模板 |
 | **Xidian University**<br>*西安电子科技大学* | [note286/xdupgthesis] | ![342][note286/xdupgthesis/stars]<br>![53][note286/xdupgthesis/forks]<br>![2024-04-18][note286/xdupgthesis/last-commit] | \[停止维护 请使用note286/xduts\]西安电子科技大学研究生学位论文XeLaTeX模板 |
 | **Huazhong University of Science**<br>*华中科技大学* | [skinaze/HUSTPaperTemp] | ![333][skinaze/HUSTPaperTemp/stars]<br>![50][skinaze/HUSTPaperTemp/forks]<br>![2022-04-12][skinaze/HUSTPaperTemp/last-commit] | 华中科技大学本科毕业论文LaTeX模板 2017 |
 | **Guangdong University of Technology**<br>*广东工业大学* | [sikouhjw/gdutthesis] | ![327][sikouhjw/gdutthesis/stars]<br>![47][sikouhjw/gdutthesis/forks]<br>![2024-03-26][sikouhjw/gdutthesis/last-commit] | 广东工业大学 LaTeX 论文模板 |
-| **Central South University**<br>*中南大学* | [CSUcse/CSUthesis] | ![322][CSUcse/CSUthesis/stars]<br>![59][CSUcse/CSUthesis/forks]<br>![2025-04-02][CSUcse/CSUthesis/last-commit] | 中南大学研究生学位论文LaTex模版（博士和硕士） |
-| **Northwestern Polytechnical University**<br>*西北工业大学* | [polossk/LaTeX-Template-For-NPU-Thesis] | ![292][polossk/LaTeX-Template-For-NPU-Thesis/stars]<br>![45][polossk/LaTeX-Template-For-NPU-Thesis/forks]<br>![2023-05-17][polossk/LaTeX-Template-For-NPU-Thesis/last-commit] | 西北工业大学本科毕业设计论文模版 \| Thesis Template for Northwestern Polytechnical University |
-| **Huazhong University of Science**<br>*华中科技大学* | [XinzeZhang/HUST-PhD-Thesis-Latex] | ![291][XinzeZhang/HUST-PhD-Thesis-Latex/stars]<br>![57][XinzeZhang/HUST-PhD-Thesis-Latex/forks]<br>![2026-09-06][XinzeZhang/HUST-PhD-Thesis-Latex/last-commit] | 华中科技大学博士毕业论文Latex模板 |
-| **Southeast University**<br>*东南大学* | [Reanon/SEUThesisLatexTemplate] | ![286][Reanon/SEUThesisLatexTemplate/stars]<br>![38][Reanon/SEUThesisLatexTemplate/forks]<br>![2024-04-18][Reanon/SEUThesisLatexTemplate/last-commit] | 东南大学 硕士毕业论文 Latex 模版 网络空间安全学院 |
+| **Central South University**<br>*中南大学* | [CSUcse/CSUthesis] | ![326][CSUcse/CSUthesis/stars]<br>![59][CSUcse/CSUthesis/forks]<br>![2025-04-02][CSUcse/CSUthesis/last-commit] | 中南大学研究生学位论文LaTex模版（博士和硕士） |
+| **Northwestern Polytechnical University**<br>*西北工业大学* | [polossk/LaTeX-Template-For-NPU-Thesis] | ![293][polossk/LaTeX-Template-For-NPU-Thesis/stars]<br>![46][polossk/LaTeX-Template-For-NPU-Thesis/forks]<br>![2023-05-17][polossk/LaTeX-Template-For-NPU-Thesis/last-commit] | 西北工业大学本科毕业设计论文模版 \| Thesis Template for Northwestern Polytechnical University |
+| **Huazhong University of Science**<br>*华中科技大学* | [XinzeZhang/HUST-PhD-Thesis-Latex] | ![292][XinzeZhang/HUST-PhD-Thesis-Latex/stars]<br>![57][XinzeZhang/HUST-PhD-Thesis-Latex/forks]<br>![2026-09-06][XinzeZhang/HUST-PhD-Thesis-Latex/last-commit] | 华中科技大学博士毕业论文Latex模板 |
+| **Southeast University**<br>*东南大学* | [Reanon/SEUThesisLatexTemplate] | ![286][Reanon/SEUThesisLatexTemplate/stars]<br>![39][Reanon/SEUThesisLatexTemplate/forks]<br>![2024-04-18][Reanon/SEUThesisLatexTemplate/last-commit] | 东南大学 硕士毕业论文 Latex 模版 网络空间安全学院 |
 | **Xi'an Jiaotong University**<br>*西安交通大学* | [Aetf/xjtuthesis] | ![278][Aetf/xjtuthesis/stars]<br>![48][Aetf/xjtuthesis/forks]<br>![2024-07-09][Aetf/xjtuthesis/last-commit] | 使用 LaTeX 排版学位论文！适用于西安交通大学学生 |
 | **South China Normal University**<br>*华南师范大学* | [scnu/scnuthesis] | ![268][scnu/scnuthesis/stars]<br>![69][scnu/scnuthesis/forks]<br>![2024-12-30][scnu/scnuthesis/last-commit] | 符合华南师范大学硕士/博士学位论文格式要求的LaTeX模板。 |
-| **Technical University of Munich**<br>*Technische Universität München* | [TUM-Dev/tum-thesis-latex] | ![266][TUM-Dev/tum-thesis-latex/stars]<br>![88][TUM-Dev/tum-thesis-latex/forks]<br>![2026-11-19][TUM-Dev/tum-thesis-latex/last-commit] | ![fork]<br>:notebook_with_decorative_cover: A LaTeX template for TUM Bachelor/Master theses. |
-| **Xiamen University**<br>*厦门大学* | [zoam/xmu-thesis-grd] | ![261][zoam/xmu-thesis-grd/stars]<br>![47][zoam/xmu-thesis-grd/forks]<br>![2025-06-28][zoam/xmu-thesis-grd/last-commit] | 厦门大学研究生学位论文 LaTeX 模板 |
-| **Sichuan University**<br>*四川大学* | [kevinleeex/scu_thesis_2020] | ![258][kevinleeex/scu_thesis_2020/stars]<br>![44][kevinleeex/scu_thesis_2020/forks]<br>![2022-06-08][kevinleeex/scu_thesis_2020/last-commit] | 四川大学研究生学位论文模板LaTex(复刻官方word模板)Here you go! |
-| **FOM University of Applied Sciences for Economics and Management**<br>*FOM Hochschule für Oekonomie & Management gemeinnützige Gesellschaft mbH* | [andygrunwald/FOM-LaTeX-Template] | ![254][andygrunwald/FOM-LaTeX-Template/stars]<br>![247][andygrunwald/FOM-LaTeX-Template/forks]<br>![2026-12-19][andygrunwald/FOM-LaTeX-Template/last-commit] | A LaTeX template for term paper, bachelor or master thesis for "FOM University of Applied Sciences" |
+| **Technical University of Munich**<br>*Technische Universität München* | [TUM-Dev/tum-thesis-latex] | ![267][TUM-Dev/tum-thesis-latex/stars]<br>![88][TUM-Dev/tum-thesis-latex/forks]<br>![2026-12-26][TUM-Dev/tum-thesis-latex/last-commit] | ![fork]<br>:notebook_with_decorative_cover: A LaTeX template for TUM Bachelor/Master theses. |
+| **Xiamen University**<br>*厦门大学* | [zoam/xmu-thesis-grd] | ![264][zoam/xmu-thesis-grd/stars]<br>![48][zoam/xmu-thesis-grd/forks]<br>![2025-06-28][zoam/xmu-thesis-grd/last-commit] | 厦门大学研究生学位论文 LaTeX 模板 |
+| **Sichuan University**<br>*四川大学* | [kevinleeex/scu_thesis_2020] | ![260][kevinleeex/scu_thesis_2020/stars]<br>![44][kevinleeex/scu_thesis_2020/forks]<br>![2022-06-08][kevinleeex/scu_thesis_2020/last-commit] | 四川大学研究生学位论文模板LaTex(复刻官方word模板)Here you go! |
+| **FOM University of Applied Sciences for Economics and Management**<br>*FOM Hochschule für Oekonomie & Management gemeinnützige Gesellschaft mbH* | [andygrunwald/FOM-LaTeX-Template] | ![254][andygrunwald/FOM-LaTeX-Template/stars]<br>![247][andygrunwald/FOM-LaTeX-Template/forks]<br>![2026-12-25][andygrunwald/FOM-LaTeX-Template/last-commit] | A LaTeX template for term paper, bachelor or master thesis for "FOM University of Applied Sciences" |
 | **National Taiwan University (NTU)**<br>*國立臺灣大學* | [tzhuan/ntu-thesis] | ![254][tzhuan/ntu-thesis/stars]<br>![129][tzhuan/ntu-thesis/forks]<br>![2022-04-06][tzhuan/ntu-thesis/last-commit] | NTU thesis template for XeLaTeX |
 | **Industrial University of Darmstadt**<br>*Technische Universität Darmstadt (TU Darmstadt)* | [tudace/tuda_latex_templates] | ![254][tudace/tuda_latex_templates/stars]<br>![78][tudace/tuda_latex_templates/forks]<br>![2026-08-20][tudace/tuda_latex_templates/last-commit] | LaTeX Templates for TU Darmstadt |
-| **South China University of Technology**<br>*华南理工大学* | [alwintsui/scutthesis] | ![250][alwintsui/scutthesis/stars]<br>![54][alwintsui/scutthesis/forks]<br>![2025-03-12][alwintsui/scutthesis/last-commit] | Latex/Lyx templates for the thesis specifications of South China University of Technology (SCUT,华南理工大学) |
+| **South China University of Technology**<br>*华南理工大学* | [alwintsui/scutthesis] | ![252][alwintsui/scutthesis/stars]<br>![54][alwintsui/scutthesis/forks]<br>![2025-03-12][alwintsui/scutthesis/last-commit] | Latex/Lyx templates for the thesis specifications of South China University of Technology (SCUT,华南理工大学) |
 | **Central South University**<br>*中南大学* | [disc0ver-csu/csu-thesis] | ![249][disc0ver-csu/csu-thesis/stars]<br>![41][disc0ver-csu/csu-thesis/forks]<br>![2023-10-04][disc0ver-csu/csu-thesis/last-commit] | 中南大学学术论文LaTex模板。Central South University Thesis LaTeX Template. |
-| **Nanjing University**<br>*南京大学* | [nju-lug/modern-nju-thesis] | ![247][nju-lug/modern-nju-thesis/stars]<br>![44][nju-lug/modern-nju-thesis/forks]<br>![2026-12-09][nju-lug/modern-nju-thesis/last-commit] | 南京大学学位论文 Typst 模板 modern-nju-thesis |
-| **Southeast University**<br>*东南大学* | [TouchFishPioneer/SEU-master-thesis] | ![245][TouchFishPioneer/SEU-master-thesis/stars]<br>![54][TouchFishPioneer/SEU-master-thesis/forks]<br>![2024-04-22][TouchFishPioneer/SEU-master-thesis/last-commit] | 东南大学硕士研究生学位论文LaTeX模板 |
-| **Warsaw University of Technology**<br>*Politechnika Warszawska* | [ArturB/WUT-Thesis] | ![243][ArturB/WUT-Thesis/stars]<br>![26][ArturB/WUT-Thesis/forks]<br>![2023-01-27][ArturB/WUT-Thesis/last-commit] | LaTeX template for engineer and master thesis for Warsaw University of Technology. |
-| **\[Common Templates\]**<br>*【通用模板】* | [Digital-Media/HagenbergThesis] | ![237][Digital-Media/HagenbergThesis/stars]<br>![51][Digital-Media/HagenbergThesis/forks]<br>![2026-10-23][Digital-Media/HagenbergThesis/last-commit] | Hagenberg LaTeX Thesis Template |
+| **Nanjing University**<br>*南京大学* | [nju-lug/modern-nju-thesis] | ![247][nju-lug/modern-nju-thesis/stars]<br>![45][nju-lug/modern-nju-thesis/forks]<br>![2026-12-09][nju-lug/modern-nju-thesis/last-commit] | 南京大学学位论文 Typst 模板 modern-nju-thesis |
+| **Southeast University**<br>*东南大学* | [TouchFishPioneer/SEU-master-thesis] | ![246][TouchFishPioneer/SEU-master-thesis/stars]<br>![54][TouchFishPioneer/SEU-master-thesis/forks]<br>![2024-04-22][TouchFishPioneer/SEU-master-thesis/last-commit] | 东南大学硕士研究生学位论文LaTeX模板 |
+| **Warsaw University of Technology**<br>*Politechnika Warszawska* | [ArturB/WUT-Thesis] | ![244][ArturB/WUT-Thesis/stars]<br>![26][ArturB/WUT-Thesis/forks]<br>![2023-01-27][ArturB/WUT-Thesis/last-commit] | LaTeX template for engineer and master thesis for Warsaw University of Technology. |
+| **\[Common Templates\]**<br>*【通用模板】* | [Digital-Media/HagenbergThesis] | ![238][Digital-Media/HagenbergThesis/stars]<br>![51][Digital-Media/HagenbergThesis/forks]<br>![2026-10-23][Digital-Media/HagenbergThesis/last-commit] | Hagenberg LaTeX Thesis Template |
+| **Tsinghua University**<br>*清华大学* | [fatalerror-i/ThuWordThesis] | ![233][fatalerror-i/ThuWordThesis/stars]<br>![16][fatalerror-i/ThuWordThesis/forks]<br>![2026-11-18][fatalerror-i/ThuWordThesis/last-commit] | 清华大学毕业论文Word模板。A Word thesis template for Tsinghua University. |
 | **University of Cambridge** | [cambridge/thesis] | ![232][cambridge/thesis/stars]<br>![96][cambridge/thesis/forks]<br>![2026-08-16][cambridge/thesis/last-commit] | A LaTeX document class that conforms to the Computer Laboratory's PhD thesis formatting guidelines. |
-| **Tsinghua University**<br>*清华大学* | [fatalerror-i/ThuWordThesis] | ![232][fatalerror-i/ThuWordThesis/stars]<br>![16][fatalerror-i/ThuWordThesis/forks]<br>![2026-11-18][fatalerror-i/ThuWordThesis/last-commit] | 清华大学毕业论文Word模板。A Word thesis template for Tsinghua University. |
 | **Tongji University**<br>*同济大学* | [wyqy/TongjiThesis_Proto] | ![229][wyqy/TongjiThesis_Proto/stars]<br>![34][wyqy/TongjiThesis_Proto/forks]<br>![2025-03-05][wyqy/TongjiThesis_Proto/last-commit] | 同济大学硕博士论文 LaTeX 模板 Tongji-Thesis - 2025 修订 |
-| **HeFei University of Technology**<br>*合肥工业大学* | [HFUTTUG/HFUT_Thesis] | ![226][HFUTTUG/HFUT_Thesis/stars]<br>![32][HFUTTUG/HFUT_Thesis/forks]<br>![2026-05-22][HFUTTUG/HFUT_Thesis/last-commit] | LaTeX Thesis Template for Hefei University of Technology |
+| **HeFei University of Technology**<br>*合肥工业大学* | [HFUTTUG/HFUT_Thesis] | ![228][HFUTTUG/HFUT_Thesis/stars]<br>![32][HFUTTUG/HFUT_Thesis/forks]<br>![2026-05-22][HFUTTUG/HFUT_Thesis/last-commit] | LaTeX Thesis Template for Hefei University of Technology |
 | **Beijing University of Posts and Telecommunications**<br>*北京邮电大学* | [sigmarising/BUPTMasterThesisWord] | ![226][sigmarising/BUPTMasterThesisWord/stars]<br>![27][sigmarising/BUPTMasterThesisWord/forks]<br>![2024-01-24][sigmarising/BUPTMasterThesisWord/last-commit] | ![archived]<br>The Microsoft Office Word template of BUPT Thesis for Master Degree. |
 | **University of Oxford** | [ulyngs/oxforddown] | ![225][ulyngs/oxforddown/stars]<br>![76][ulyngs/oxforddown/forks]<br>![2026-02-15][ulyngs/oxforddown/last-commit] | Template for writing an Oxford University thesis in R Markdown; uses the OxThesis LaTeX template and was inspired by thesisdown. |
+| **Shanghai University**<br>*上海大学* | [shuosc/SHU-Bachelor-Thesis-OSC] | ![223][shuosc/SHU-Bachelor-Thesis-OSC/stars]<br>![33][shuosc/SHU-Bachelor-Thesis-OSC/forks]<br>![2026-01-19][shuosc/SHU-Bachelor-Thesis-OSC/last-commit] | 上海大学本科生毕业论文 LaTeX 模板-开源社区版本。 |
 | **National Defense University of Science and Technology**<br>*国防科技大学* | [TomHeaven/nudt_thesis] | ![220][TomHeaven/nudt_thesis/stars]<br>![54][TomHeaven/nudt_thesis/forks]<br>![2023-02-02][TomHeaven/nudt_thesis/last-commit] | NUDT硕士博士毕业论文latex模板 |
-| **Shanghai University**<br>*上海大学* | [shuosc/SHU-Bachelor-Thesis-OSC] | ![220][shuosc/SHU-Bachelor-Thesis-OSC/stars]<br>![33][shuosc/SHU-Bachelor-Thesis-OSC/forks]<br>![2026-01-19][shuosc/SHU-Bachelor-Thesis-OSC/last-commit] | 上海大学本科生毕业论文 LaTeX 模板-开源社区版本。 |
-| **University of Oxford** | [mcmanigle/OxThesis] | ![216][mcmanigle/OxThesis/stars]<br>![132][mcmanigle/OxThesis/forks]<br>![2023-12-13][mcmanigle/OxThesis/last-commit] | LaTeX template for an Oxford University thesis |
-| **National Taiwan University (NTU)**<br>*國立臺灣大學* | [Hsins/NTU-Thesis-LaTeX-Template] | ![212][Hsins/NTU-Thesis-LaTeX-Template/stars]<br>![54][Hsins/NTU-Thesis-LaTeX-Template/forks]<br>![2024-08-13][Hsins/NTU-Thesis-LaTeX-Template/last-commit] | 🎓 Unofficial LaTeX templates for your graduate thesis (both master's theses and doctoral dissertations) at National Taiwan University. 國立臺灣大學碩博士學位論文 LaTeX 模板 |
+| **University of Oxford** | [mcmanigle/OxThesis] | ![216][mcmanigle/OxThesis/stars]<br>![133][mcmanigle/OxThesis/forks]<br>![2023-12-13][mcmanigle/OxThesis/last-commit] | LaTeX template for an Oxford University thesis |
+| **National Taiwan University (NTU)**<br>*國立臺灣大學* | [Hsins/NTU-Thesis-LaTeX-Template] | ![213][Hsins/NTU-Thesis-LaTeX-Template/stars]<br>![54][Hsins/NTU-Thesis-LaTeX-Template/forks]<br>![2024-08-13][Hsins/NTU-Thesis-LaTeX-Template/last-commit] | 🎓 Unofficial LaTeX templates for your graduate thesis (both master's theses and doctoral dissertations) at National Taiwan University. 國立臺灣大學碩博士學位論文 LaTeX 模板 |
 | **Nankai University**<br>*南开大学* | [NewFuture/NKThesis] | ![212][NewFuture/NKThesis/stars]<br>![52][NewFuture/NKThesis/forks]<br>![2026-04-27][NewFuture/NKThesis/last-commit] | 南开大学硕士毕业论文/博士论文模板 (Latex Template for Nankai University) |
 | **Lanzhou University**<br>*兰州大学* | [yuhldr/LZUThesis2020] | ![208][yuhldr/LZUThesis2020/stars]<br>![34][yuhldr/LZUThesis2020/forks]<br>![2026-03-10][yuhldr/LZUThesis2020/last-commit] | 兰州大学2025毕业论文LaTex模板：本科生、研究生两个模板 |
 | **Aalborg University**<br>*Aalborg Universitet (AAU)* | [jkjaer/aauLatexTemplates] | ![201][jkjaer/aauLatexTemplates/stars]<br>![151][jkjaer/aauLatexTemplates/forks]<br>![2026-09-10][jkjaer/aauLatexTemplates/last-commit] | A collection of Aalborg University LaTeX-templates |
-| **University of Tehran (UT)**<br>*دانشگاه تهران* | [sinamomken/tehran-thesis] | ![197][sinamomken/tehran-thesis/stars]<br>![46][sinamomken/tehran-thesis/forks]<br>![2025-09-10][sinamomken/tehran-thesis/last-commit] | LaTeX template for BSc/MSc/PhD theses of University of Tehran - قالب لاتک پایان‌نامه دانشگاه تهران |
+| **University of Tehran (UT)**<br>*دانشگاه تهران* | [sinamomken/tehran-thesis] | ![198][sinamomken/tehran-thesis/stars]<br>![46][sinamomken/tehran-thesis/forks]<br>![2025-09-10][sinamomken/tehran-thesis/last-commit] | LaTeX template for BSc/MSc/PhD theses of University of Tehran - قالب لاتک پایان‌نامه دانشگاه تهران |
 | **University College London (UCL)** | [UCL/ucl-latex-thesis-templates] | ![196][UCL/ucl-latex-thesis-templates/stars]<br>![135][UCL/ucl-latex-thesis-templates/forks]<br>![2022-07-06][UCL/ucl-latex-thesis-templates/last-commit] | UCL LaTeX thesis templates. |
-| **Southeast University**<br>*东南大学* | [wen-fei/seu-thesis-latex-template] | ![191][wen-fei/seu-thesis-latex-template/stars]<br>![41][wen-fei/seu-thesis-latex-template/forks]<br>![2023-12-04][wen-fei/seu-thesis-latex-template/last-commit] | 东南大学毕业论文latex模板 |
-| **Huazhong University of Science**<br>*华中科技大学* | [hust-latex/hustthesis] | ![191][hust-latex/hustthesis/stars]<br>![34][hust-latex/hustthesis/forks]<br>![2026-12-08][hust-latex/hustthesis/last-commit] | :notebook_with_decorative_cover: An Unofficial Thesis Template in LaTeX for Huazhong University of Science and Technology |
+| **Southeast University**<br>*东南大学* | [wen-fei/seu-thesis-latex-template] | ![193][wen-fei/seu-thesis-latex-template/stars]<br>![40][wen-fei/seu-thesis-latex-template/forks]<br>![2023-12-04][wen-fei/seu-thesis-latex-template/last-commit] | 东南大学毕业论文latex模板 |
+| **Huazhong University of Science**<br>*华中科技大学* | [hust-latex/hustthesis] | ![192][hust-latex/hustthesis/stars]<br>![34][hust-latex/hustthesis/forks]<br>![2026-12-08][hust-latex/hustthesis/last-commit] | :notebook_with_decorative_cover: An Unofficial Thesis Template in LaTeX for Huazhong University of Science and Technology |
 | **\[Common Templates\]**<br>*【通用模板】* | [sppmg/TW_Thesis_Template] | ![188][sppmg/TW_Thesis_Template/stars]<br>![43][sppmg/TW_Thesis_Template/forks]<br>![2023-08-07][sppmg/TW_Thesis_Template/last-commit] | The LaTeX Template for TW Thesis 台灣碩博士 LaTeX 論文樣板 |
 | **\[Common Templates\]**<br>*【通用模板】* | [jinhao-huang/SimplePaper] | ![186][jinhao-huang/SimplePaper/stars]<br>![20][jinhao-huang/SimplePaper/forks]<br>![2025-04-16][jinhao-huang/SimplePaper/last-commit] | 一个简单的 Typst 中文模板 |
 | **Xidian University**<br>*西安电子科技大学* | [StickCui/XDUthesis-personal] | ![176][StickCui/XDUthesis-personal/stars]<br>![70][StickCui/XDUthesis-personal/forks]<br>![2026-11-25][StickCui/XDUthesis-personal/last-commit] | XDUthesis 西安电子科技大学学位论文模板 Xidian University thesis template |
 | **Peking University**<br>*北京大学* | [pku-typst/pkuthss-typst] | ![168][pku-typst/pkuthss-typst/stars]<br>![41][pku-typst/pkuthss-typst/forks]<br>![2026-09-03][pku-typst/pkuthss-typst/last-commit] | Typst template for dissertations in Peking University (PKU). |
+| **Shenzhen University**<br>*深圳大学* | [Cao-Wuhui/SZU_Latex_Master_Template] | ![163][Cao-Wuhui/SZU_Latex_Master_Template/stars]<br>![22][Cao-Wuhui/SZU_Latex_Master_Template/forks]<br>![2026-06-22][Cao-Wuhui/SZU_Latex_Master_Template/last-commit] | 深圳大学硕士学位论文Latex参考模板（长期支持）。LaTeX Template for Master's Degree Theses at Shenzhen University (Long Time Support). |
 | **Tianjin University**<br>*天津大学* | [twtstudio/TJUThesisLatexTemplate] | ![159][twtstudio/TJUThesisLatexTemplate/stars]<br>![31][twtstudio/TJUThesisLatexTemplate/forks]<br>![2024-06-13][twtstudio/TJUThesisLatexTemplate/last-commit] | LaTeX templates for TJU graduate thesis. Originally forked from code.google.com/p/tjuthesis |
-| **Shenzhen University**<br>*深圳大学* | [Cao-Wuhui/SZU_Latex_Master_Template] | ![159][Cao-Wuhui/SZU_Latex_Master_Template/stars]<br>![22][Cao-Wuhui/SZU_Latex_Master_Template/forks]<br>![2026-06-22][Cao-Wuhui/SZU_Latex_Master_Template/last-commit] | 深圳大学硕士学位论文Latex参考模板（长期支持）。LaTeX Template for Master's Degree Theses at Shenzhen University (Long Time Support). |
-| **National Cheng Kung University (NCKU)**<br>*國立成功大學* | [wengan-li/ncku-thesis-template-latex] | ![154][wengan-li/ncku-thesis-template-latex/stars]<br>![50][wengan-li/ncku-thesis-template-latex/forks]<br>![2026-12-04][wengan-li/ncku-thesis-template-latex/last-commit] | NCKU Thesis/Dissertation Template in Latex \| 台灣國立成功大學碩博士用畢業論文LaTex模板 |
+| **National Cheng Kung University (NCKU)**<br>*國立成功大學* | [wengan-li/ncku-thesis-template-latex] | ![155][wengan-li/ncku-thesis-template-latex/stars]<br>![51][wengan-li/ncku-thesis-template-latex/forks]<br>![2026-12-04][wengan-li/ncku-thesis-template-latex/last-commit] | NCKU Thesis/Dissertation Template in Latex \| 台灣國立成功大學碩博士用畢業論文LaTex模板 |
 | **South China University of Technology**<br>*华南理工大学* | [ShevonKuan/SCUT-thesis] | ![154][ShevonKuan/SCUT-thesis/stars]<br>![11][ShevonKuan/SCUT-thesis/forks]<br>![2024-05-24][ShevonKuan/SCUT-thesis/last-commit] | ![archived]<br>(更新于2024年) 华南理工大学 LaTeX 论文模板项目，star一下嘛~(☆▽☆)，应该是最完善也是最容易使用的华工本科生论文模板了 |
+| **Soochow University**<br>*苏州大学* | [tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template] | ![152][tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template/stars]<br>![14][tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template/forks]<br>![2023-05-18][tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template/last-commit] | 苏州大学研究生毕业论文Latex模板 - Overleaf |
 | **Hunan University**<br>*湖南大学* | [hnuthesis/hnuthesis] | ![151][hnuthesis/hnuthesis/stars]<br>![33][hnuthesis/hnuthesis/forks]<br>![2026-10-16][hnuthesis/hnuthesis/last-commit] | 湖南大学硕士学位论文 LaTeX 模板 |
-| **Soochow University**<br>*苏州大学* | [tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template] | ![149][tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template/stars]<br>![14][tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template/forks]<br>![2023-05-18][tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template/last-commit] | 苏州大学研究生毕业论文Latex模板 - Overleaf |
-| **Xiamen University**<br>*厦门大学* | [F5Soft/xmu-template] | ![145][F5Soft/xmu-template/stars]<br>![21][F5Soft/xmu-template/forks]<br>![2025-05-07][F5Soft/xmu-template/last-commit] | 厦门大学本科毕业论文 LaTeX 模版和毕业答辩幻灯片 LaTeX 模版 |
-| **Shandong University**<br>*山东大学* | [cnDelbert/SDU_thesis_template_for_postgraduate] | ![144][cnDelbert/SDU_thesis_template_for_postgraduate/stars]<br>![43][cnDelbert/SDU_thesis_template_for_postgraduate/forks]<br>![2025-05-17][cnDelbert/SDU_thesis_template_for_postgraduate/last-commit] | 山东大学硕/博士研究生毕业论文模板 |
+| **Shandong University**<br>*山东大学* | [cnDelbert/SDU_thesis_template_for_postgraduate] | ![147][cnDelbert/SDU_thesis_template_for_postgraduate/stars]<br>![43][cnDelbert/SDU_thesis_template_for_postgraduate/forks]<br>![2025-05-17][cnDelbert/SDU_thesis_template_for_postgraduate/last-commit] | 山东大学硕/博士研究生毕业论文模板 |
+| **Xiamen University**<br>*厦门大学* | [F5Soft/xmu-template] | ![146][F5Soft/xmu-template/stars]<br>![21][F5Soft/xmu-template/forks]<br>![2025-05-07][F5Soft/xmu-template/last-commit] | 厦门大学本科毕业论文 LaTeX 模版和毕业答辩幻灯片 LaTeX 模版 |
+| **Southeast University**<br>*东南大学* | [seuthesis-word/seuthesis-word.github.io] | ![145][seuthesis-word/seuthesis-word.github.io/stars]<br>![7][seuthesis-word/seuthesis-word.github.io/forks]<br>![2026-10-04][seuthesis-word/seuthesis-word.github.io/last-commit] | 东南大学硕士学位论文Word模板 Southeast University Master's Thesis Word Template |
+| **Northwestern Polytechnical University**<br>*西北工业大学* | [JiayiYan2001/modern-npu-thesis] | ![144][JiayiYan2001/modern-npu-thesis/stars]<br>![128][JiayiYan2001/modern-npu-thesis/forks]<br>![2026-12-04][JiayiYan2001/modern-npu-thesis/last-commit] | 西北工业大学本科毕业设计/硕士博士学位论文 Typst 模板 |
+| **Guilin University of Electronic Science and Technology**<br>*桂林电子科技大学* | [YanMing-lxb/GUET_Thesis_LaTeX] | ![144][YanMing-lxb/GUET_Thesis_LaTeX/stars]<br>![23][YanMing-lxb/GUET_Thesis_LaTeX/forks]<br>![2026-04-15][YanMing-lxb/GUET_Thesis_LaTeX/last-commit] | 桂林电子科技大学硕博学位论文LATEX模板 |
 | **Renmin University of China**<br>*中国人民大学* | [ZebinWang/ructhesis] | ![142][ZebinWang/ructhesis/stars]<br>![68][ZebinWang/ructhesis/forks]<br>![2022-12-07][ZebinWang/ructhesis/last-commit] | 中国人民大学LaTeX论文模板 |
-| **Southeast University**<br>*东南大学* | [seuthesis-word/seuthesis-word.github.io] | ![142][seuthesis-word/seuthesis-word.github.io/stars]<br>![8][seuthesis-word/seuthesis-word.github.io/forks]<br>![2026-10-04][seuthesis-word/seuthesis-word.github.io/last-commit] | 东南大学硕士学位论文Word模板 Southeast University Master's Thesis Word Template |
 | **National Technical University of Ukraine "Igor Sikorsky Kyiv Polytechnic Institute" / Kyiv Polytechnic Institute (KPI)**<br>*Київський політехнічний інститут (КПІ)* | [sokolovgit/kpi-thesis] | ![142][sokolovgit/kpi-thesis/stars]<br>![1][sokolovgit/kpi-thesis/forks]<br>![2026-12-14][sokolovgit/kpi-thesis/last-commit] | LaTeX-клас, шаблони й плагін Claude Code для диплома та курсових КПІ ФІОТ (кафедра ІПІ, ДСТУ 3008:2015, джерела за ДСТУ 8302). На CTAN, у TeX Live і MiKTeX |
-| **Northwestern Polytechnical University**<br>*西北工业大学* | [JiayiYan2001/modern-npu-thesis] | ![141][JiayiYan2001/modern-npu-thesis/stars]<br>![124][JiayiYan2001/modern-npu-thesis/forks]<br>![2026-12-04][JiayiYan2001/modern-npu-thesis/last-commit] | 西北工业大学本科毕业设计/硕士博士学位论文 Typst 模板 |
-| **Guilin University of Electronic Science and Technology**<br>*桂林电子科技大学* | [YanMing-lxb/GUET_Thesis_LaTeX] | ![141][YanMing-lxb/GUET_Thesis_LaTeX/stars]<br>![22][YanMing-lxb/GUET_Thesis_LaTeX/forks]<br>![2026-04-15][YanMing-lxb/GUET_Thesis_LaTeX/last-commit] | 桂林电子科技大学硕博学位论文LATEX模板 |
-| **Shanghai University**<br>*上海大学* | [BlueFisher/shuthesis] | ![138][BlueFisher/shuthesis/stars]<br>![27][BlueFisher/shuthesis/forks]<br>![2026-05-12][BlueFisher/shuthesis/last-commit] | 上海大学硕博学位论文 LaTeX 模板 Thesis Template for Shanghai University |
+| **Shanghai University**<br>*上海大学* | [BlueFisher/shuthesis] | ![141][BlueFisher/shuthesis/stars]<br>![27][BlueFisher/shuthesis/forks]<br>![2026-05-12][BlueFisher/shuthesis/last-commit] | 上海大学硕博学位论文 LaTeX 模板 Thesis Template for Shanghai University |
+| **Northeastern University**<br>*东北大学* | [sci-m-wang/NEU-Thesis] | ![140][sci-m-wang/NEU-Thesis/stars]<br>![15][sci-m-wang/NEU-Thesis/forks]<br>![2026-11-16][sci-m-wang/NEU-Thesis/last-commit] | 东北大学学位论文LaTex版 (本硕博通用)，可直接导入Overleaf。LaTex version of Northeastern University's thesis, which can be imported directly into Overleaf. |
+| **Nankai University**<br>*南开大学* | [Tr0py/NKU-thesis-template-2020] | ![140][Tr0py/NKU-thesis-template-2020/stars]<br>![13][Tr0py/NKU-thesis-template-2020/forks]<br>![2024-06-01][Tr0py/NKU-thesis-template-2020/last-commit] | 南开大学毕业论文模板 Nankai University Thesis Template https://tr0py.github.io/NKU-thesis-template-2020/ |
 | **Shenzhen University**<br>*深圳大学* | [jonzhaocn/szu-thesis-master] | ![138][jonzhaocn/szu-thesis-master/stars]<br>![19][jonzhaocn/szu-thesis-master/forks]<br>![2023-11-16][jonzhaocn/szu-thesis-master/last-commit] | 深圳大学（深大）硕士学位论文latex模板 |
-| **Nankai University**<br>*南开大学* | [Tr0py/NKU-thesis-template-2020] | ![138][Tr0py/NKU-thesis-template-2020/stars]<br>![13][Tr0py/NKU-thesis-template-2020/forks]<br>![2024-06-01][Tr0py/NKU-thesis-template-2020/last-commit] | 南开大学毕业论文模板 Nankai University Thesis Template https://tr0py.github.io/NKU-thesis-template-2020/ |
 | **Technical University of Munich**<br>*Technische Universität München* | [ls1intum/thesis-template-typst] | ![136][ls1intum/thesis-template-typst/stars]<br>![41][ls1intum/thesis-template-typst/forks]<br>![2026-09-11][ls1intum/thesis-template-typst/last-commit] | TUM AET thesis typst template |
-| **National University of Singapore (NUS)** | [streamjoin/nusthesis] | ![135][streamjoin/nusthesis/stars]<br>![38][streamjoin/nusthesis/forks]<br>![2022-07-01][streamjoin/nusthesis/last-commit] | A LaTeX template for thesis of the National University of Singapore (NUS) |
-| **Northeastern University**<br>*东北大学* | [sci-m-wang/NEU-Thesis] | ![135][sci-m-wang/NEU-Thesis/stars]<br>![15][sci-m-wang/NEU-Thesis/forks]<br>![2026-11-16][sci-m-wang/NEU-Thesis/last-commit] | 东北大学学位论文LaTex版 (本硕博通用)，可直接导入Overleaf。LaTex version of Northeastern University's thesis, which can be imported directly into Overleaf. |
-| **ShanghaiTech University**<br>*上海科技大学* | [lirundong/shtthesis] | ![129][lirundong/shtthesis/stars]<br>![25][lirundong/shtthesis/forks]<br>![2024-01-24][lirundong/shtthesis/last-commit] | ![fork]<br>An unofficial LaTeX thesis template for ShanghaiTech University. |
+| **National University of Singapore (NUS)** | [streamjoin/nusthesis] | ![135][streamjoin/nusthesis/stars]<br>![37][streamjoin/nusthesis/forks]<br>![2022-07-01][streamjoin/nusthesis/last-commit] | A LaTeX template for thesis of the National University of Singapore (NUS) |
+| **ShanghaiTech University**<br>*上海科技大学* | [lirundong/shtthesis] | ![131][lirundong/shtthesis/stars]<br>![25][lirundong/shtthesis/forks]<br>![2024-01-24][lirundong/shtthesis/last-commit] | ![fork]<br>An unofficial LaTeX thesis template for ShanghaiTech University. |
 | **Technical University of Munich**<br>*Technische Universität München* | [TUM-LIS/tum-dissertation-latex] | ![125][TUM-LIS/tum-dissertation-latex/stars]<br>![56][TUM-LIS/tum-dissertation-latex/forks]<br>![2023-07-22][TUM-LIS/tum-dissertation-latex/last-commit] | Latex template for a TUM dissertation/PhD thesis |
 | **University of Aveiro**<br>*Universidade de Aveiro* | [detiuaveiro/ua-thesis-template] | ![124][detiuaveiro/ua-thesis-template/stars]<br>![52][detiuaveiro/ua-thesis-template/forks]<br>![2026-12-16][detiuaveiro/ua-thesis-template/last-commit] | 📖 A thesis LaTeX template that complies with the University of Aveiro's guidelines and provides a simple CLI workflow around make and compatibility with Overleaf. |
 | **Sichuan University**<br>*四川大学* | [fanmcgrady/SCU-Thesis-LaTeX-Template] | ![124][fanmcgrady/SCU-Thesis-LaTeX-Template/stars]<br>![27][fanmcgrady/SCU-Thesis-LaTeX-Template/forks]<br>![2026-05-09][fanmcgrady/SCU-Thesis-LaTeX-Template/last-commit] | ![fork]<br>四川大学本科、硕士、博士论文LaTeX模版 |
 | **Delft University of Technology**<br>*Technische Universiteit Delft (TU Delft)* | [Inventitech/phd-thesis-template] | ![122][Inventitech/phd-thesis-template/stars]<br>![64][Inventitech/phd-thesis-template/forks]<br>![2026-01-30][Inventitech/phd-thesis-template/last-commit] | A LaTeX template for creating beautiful PhD theses, originally created by TU Delft. |
-| **University of British Columbia** | [briandealwis/ubcdiss] | ![120][briandealwis/ubcdiss/stars]<br>![104][briandealwis/ubcdiss/forks]<br>![2022-12-15][briandealwis/ubcdiss/last-commit] | A LaTeX template for dissertations at the University of British Columbia |
-| **Shanghai University**<br>*上海大学* | [shuosc/SHU-Bachelor-Thesis-Typst] | ![120][shuosc/SHU-Bachelor-Thesis-Typst/stars]<br>![19][shuosc/SHU-Bachelor-Thesis-Typst/forks]<br>![2025-12-05][shuosc/SHU-Bachelor-Thesis-Typst/last-commit] | 上海大学本科生毕业论文Typst模板 |
-| **Ocean University of China**<br>*中国海洋大学* | [summitgao/OUC-LaTex-bachelor] | ![117][summitgao/OUC-LaTex-bachelor/stars]<br>![17][summitgao/OUC-LaTex-bachelor/forks]<br>![2024-07-01][summitgao/OUC-LaTex-bachelor/last-commit] | 中国海洋大学本科生毕业论文LaTeX模板（Overleaf版） |
+| **Shanghai University**<br>*上海大学* | [shuosc/SHU-Bachelor-Thesis-Typst] | ![121][shuosc/SHU-Bachelor-Thesis-Typst/stars]<br>![18][shuosc/SHU-Bachelor-Thesis-Typst/forks]<br>![2025-12-05][shuosc/SHU-Bachelor-Thesis-Typst/last-commit] | 上海大学本科生毕业论文Typst模板 |
+| **University of British Columbia** | [briandealwis/ubcdiss] | ![119][briandealwis/ubcdiss/stars]<br>![104][briandealwis/ubcdiss/forks]<br>![2022-12-15][briandealwis/ubcdiss/last-commit] | A LaTeX template for dissertations at the University of British Columbia |
+| **Ocean University of China**<br>*中国海洋大学* | [summitgao/OUC-LaTex-bachelor] | ![118][summitgao/OUC-LaTex-bachelor/stars]<br>![17][summitgao/OUC-LaTex-bachelor/forks]<br>![2024-07-01][summitgao/OUC-LaTex-bachelor/last-commit] | 中国海洋大学本科生毕业论文LaTeX模板（Overleaf版） |
 | **\[Common Templates\]**<br>*【通用模板】* | [zarrabi/thesis-template] | ![116][zarrabi/thesis-template/stars]<br>![42][zarrabi/thesis-template/forks]<br>![2025-11-15][zarrabi/thesis-template/last-commit] | A LaTeX template for typesetting theses in Persian |
 | **\[Common Templates\]**<br>*【通用模板】* | [mirea-ninja/Latex-Template-for-Report-Diploma-Thesis] | ![116][mirea-ninja/Latex-Template-for-Report-Diploma-Thesis/stars]<br>![17][mirea-ninja/Latex-Template-for-Report-Diploma-Thesis/forks]<br>![2023-04-13][mirea-ninja/Latex-Template-for-Report-Diploma-Thesis/last-commit] | LaTeX шаблоны для написания отчетов/дипломов/курсовых работ |
-| **Nagoya University**<br>*名古屋大学* | [akira-okumura/MasterThesisTemplate] | ![114][akira-okumura/MasterThesisTemplate/stars]<br>![27][akira-okumura/MasterThesisTemplate/forks]<br>![2026-12-09][akira-okumura/MasterThesisTemplate/last-commit] | 修士論文 LaTeX テンプレート｜名古屋大学宇宙地球環境研究所の理学系修士学生用 |
-| **Peking University**<br>*北京大学* | [xelmirage/pku_thesis_docx] | ![114][xelmirage/pku_thesis_docx/stars]<br>![18][xelmirage/pku_thesis_docx/forks]<br>![2025-01-09][xelmirage/pku_thesis_docx/last-commit] | docx版本的北京大学毕业论文模板 |
+| **Peking University**<br>*北京大学* | [xelmirage/pku_thesis_docx] | ![115][xelmirage/pku_thesis_docx/stars]<br>![18][xelmirage/pku_thesis_docx/forks]<br>![2025-01-09][xelmirage/pku_thesis_docx/last-commit] | docx版本的北京大学毕业论文模板 |
+| **Nagoya University**<br>*名古屋大学* | [akira-okumura/MasterThesisTemplate] | ![114][akira-okumura/MasterThesisTemplate/stars]<br>![27][akira-okumura/MasterThesisTemplate/forks]<br>![2026-12-27][akira-okumura/MasterThesisTemplate/last-commit] | 修士論文 LaTeX テンプレート｜名古屋大学宇宙地球環境研究所の理学系修士学生用 |
 | **Norwegian University of Science and Technology**<br>*Norges teknisk-naturvitenskapelige universitet (NTNU)* | [COPCSE-NTNU/thesis-NTNU] | ![110][COPCSE-NTNU/thesis-NTNU/stars]<br>![427][COPCSE-NTNU/thesis-NTNU/forks]<br>![2025-06-11][COPCSE-NTNU/thesis-NTNU/last-commit] | An NTNU thesis LaTeX document class for bachelor, master, and PhD theses |
-| **Vietnam National University (Hanoi)**<br>*Đại học Quốc gia Hà Nội* | [leduyquang753/uet-graduation-latex] | ![110][leduyquang753/uet-graduation-latex/stars]<br>![26][leduyquang753/uet-graduation-latex/forks]<br>![2024-12-31][leduyquang753/uet-graduation-latex/last-commit] | A document class for VNU-UET graduation documents using LaTeX. |
+| **Vietnam National University (Hanoi)**<br>*Đại học Quốc gia Hà Nội* | [leduyquang753/uet-graduation-latex] | ![109][leduyquang753/uet-graduation-latex/stars]<br>![26][leduyquang753/uet-graduation-latex/forks]<br>![2024-12-31][leduyquang753/uet-graduation-latex/last-commit] | A document class for VNU-UET graduation documents using LaTeX. |
 | **Beijing University of Posts and Telecommunications**<br>*北京邮电大学* | [Jimmy-L4/BUPTGraduateThesis] | ![108][Jimmy-L4/BUPTGraduateThesis/stars]<br>![6][Jimmy-L4/BUPTGraduateThesis/forks]<br>![2024-07-17][Jimmy-L4/BUPTGraduateThesis/last-commit] | BUPTGraduateThesis提供北京邮电大学研究生学位论文LaTeX文档类，其符合北邮研究生院2014年11月发布的《关于研究生学位论文格式的统一要求》，目前已根据2017年标准修正格式、添加英文扉页，已根据2023年标准修正格式、添加答辩小组名单页，已根据2024年标准修正格式 |
 | **Nanjing University**<br>*南京大学* | [FengChendian/NJUThesis2021] | ![106][FengChendian/NJUThesis2021/stars]<br>![27][FengChendian/NJUThesis2021/forks]<br>![2022-01-08][FengChendian/NJUThesis2021/last-commit] | ![archived] ![fork]<br>A LATEX template of NJU Thesis 2021 Version 南京大学本科生毕业论文LaTex模板 2021版 |
 | **Southeast University**<br>*东南大学* | [SuikaXhq/seu-bachelor-thesis-2022] | ![105][SuikaXhq/seu-bachelor-thesis-2022/stars]<br>![6][SuikaXhq/seu-bachelor-thesis-2022/forks]<br>![2024-03-09][SuikaXhq/seu-bachelor-thesis-2022/last-commit] | 东南大学本科毕业设计（论文）模版 |
 | **\[Common Templates\]**<br>*【通用模板】* | [cagix/pandoc-thesis] | ![104][cagix/pandoc-thesis/stars]<br>![26][cagix/pandoc-thesis/forks]<br>![2026-06-22][cagix/pandoc-thesis/last-commit] | Pandoc Thesis Template: A Template for Thesis Documents written in Markdown |
-| **Fuzhou University**<br>*福州大学* | [siaimes/ThesisFZU] | ![104][siaimes/ThesisFZU/stars]<br>![17][siaimes/ThesisFZU/forks]<br>![2024-01-23][siaimes/ThesisFZU/last-commit] | ![archived]<br>福州大学学位论文模板 全校全年段通用 |
-| **National Technical University of Athens (NTUA)**<br>*Εθνικό Μετσόβιο Πολυτεχνείο* | [estamos/NTUA-ECE-Thesis-Template] | ![102][estamos/NTUA-ECE-Thesis-Template/stars]<br>![10][estamos/NTUA-ECE-Thesis-Template/forks]<br>![2025-07-29][estamos/NTUA-ECE-Thesis-Template/last-commit] | 📑 LaTeX Thesis Template for School of Electrical and Computer Engineering \| National Technical University of Athens |
-| **Sevastopol National Technical University**<br>*Севастопольський національний технічний університет* | [Amet13/overfull] | ![101][Amet13/overfull/stars]<br>![28][Amet13/overfull/forks]<br>![2026-12-23][Amet13/overfull/last-commit] | Preflight for LaTeX papers and theses, for AI agents and by hand. Part of the paper pipeline. |
+| **Fuzhou University**<br>*福州大学* | [siaimes/ThesisFZU] | ![104][siaimes/ThesisFZU/stars]<br>![16][siaimes/ThesisFZU/forks]<br>![2024-01-23][siaimes/ThesisFZU/last-commit] | ![archived]<br>福州大学学位论文模板 全校全年段通用 |
+| **National Technical University of Athens (NTUA)**<br>*Εθνικό Μετσόβιο Πολυτεχνείο* | [estamos/NTUA-ECE-Thesis-Template] | ![103][estamos/NTUA-ECE-Thesis-Template/stars]<br>![11][estamos/NTUA-ECE-Thesis-Template/forks]<br>![2025-07-29][estamos/NTUA-ECE-Thesis-Template/last-commit] | 📑 LaTeX Thesis Template for School of Electrical and Computer Engineering \| National Technical University of Athens |
+| **Sevastopol National Technical University**<br>*Севастопольський національний технічний університет* | [Amet13/overfull] | ![101][Amet13/overfull/stars]<br>![28][Amet13/overfull/forks]<br>![2026-12-30][Amet13/overfull/last-commit] | Preflight for LaTeX papers and theses, for AI agents and by hand. Part of the paper pipeline. |
 | **East China Normal University**<br>*华东师范大学* | [ECNU-ICA/ECNU_graduation_thesis_template] | ![101][ECNU-ICA/ECNU_graduation_thesis_template/stars]<br>![21][ECNU-ICA/ECNU_graduation_thesis_template/forks]<br>![2022-03-22][ECNU-ICA/ECNU_graduation_thesis_template/last-commit] | 华东师范大学研究生毕业论文 Latex 模板 |
-| **Beijing Jiaotong University**<br>*北京交通大学* | [billhu0228/BJTUThesisTemplete] | ![100][billhu0228/BJTUThesisTemplete/stars]<br>![18][billhu0228/BJTUThesisTemplete/forks]<br>![2023-08-07][billhu0228/BJTUThesisTemplete/last-commit] | 北京交通大学毕业论文Latex模板 |
+| **Beijing Jiaotong University**<br>*北京交通大学* | [billhu0228/BJTUThesisTemplete] | ![101][billhu0228/BJTUThesisTemplete/stars]<br>![19][billhu0228/BJTUThesisTemplete/forks]<br>![2023-08-07][billhu0228/BJTUThesisTemplete/last-commit] | 北京交通大学毕业论文Latex模板 |
 | **Huazhong University of Science**<br>*华中科技大学* | [zfengg/HUSTtex] | ![99][zfengg/HUSTtex/stars]<br>![12][zfengg/HUSTtex/forks]<br>![2024-09-24][zfengg/HUSTtex/last-commit] | A series of TeX templates for undergraduate thesis at HUST. |
 | **Southeast University**<br>*东南大学* | [zhimengfan1990/seuthesix] | ![97][zhimengfan1990/seuthesix/stars]<br>![51][zhimengfan1990/seuthesix/forks]<br>![2023-03-19][zhimengfan1990/seuthesix/last-commit] | seuthesix: A LaTeX document class for typesetting thesis/dissertation of Southeast University. |
 | **Beijing University of Posts and Telecommunications**<br>*北京邮电大学* | [QQKdeGit/bupt-typst] | ![97][QQKdeGit/bupt-typst/stars]<br>![9][QQKdeGit/bupt-typst/forks]<br>![2024-01-13][QQKdeGit/bupt-typst/last-commit] | 北京邮电大学本科生毕设论文 Typst 模板。Typst template for dissertations in Beijing University of Posts and Telecommunications (BUPT). |
+| **Fudan University**<br>*复旦大学* | [yzbrlan/fudan-thesis-latex-template] | ![93][yzbrlan/fudan-thesis-latex-template/stars]<br>![20][yzbrlan/fudan-thesis-latex-template/forks]<br>![2023-03-30][yzbrlan/fudan-thesis-latex-template/last-commit] | 复旦论文latex模版，包括毕业论文模版，普通课程论文模版(带封皮) |
 | **Shenzhen University of Technology**<br>*深圳技术大学* | [SZTU-ACM/SZTU-Thesis] | ![93][SZTU-ACM/SZTU-Thesis/stars]<br>![17][SZTU-ACM/SZTU-Thesis/forks]<br>![2026-12-15][SZTU-ACM/SZTU-Thesis/last-commit] | 深圳技术大学学位论文与毕业设计全流程 LaTeX 模板库 |
 | **Guangdong University of Technology**<br>*广东工业大学* | [sikouhjw/gdutthesis-Word] | ![93][sikouhjw/gdutthesis-Word/stars]<br>![9][sikouhjw/gdutthesis-Word/forks]<br>![2024-04-07][sikouhjw/gdutthesis-Word/last-commit] | 广东工业大学 Word 论文模板 |
-| **Fudan University**<br>*复旦大学* | [yzbrlan/fudan-thesis-latex-template] | ![92][yzbrlan/fudan-thesis-latex-template/stars]<br>![20][yzbrlan/fudan-thesis-latex-template/forks]<br>![2023-03-30][yzbrlan/fudan-thesis-latex-template/last-commit] | 复旦论文latex模版，包括毕业论文模版，普通课程论文模版(带封皮) |
-| **Tianjin University**<br>*天津大学* | [haimingz/tjuthesis] | ![90][haimingz/tjuthesis/stars]<br>![17][haimingz/tjuthesis/forks]<br>![2026-11-26][haimingz/tjuthesis/last-commit] | LaTeX template for Tianjin University Master's and Doctoral Theses. 天津大学硕博学位论文 LaTeX 模板。 |
-| **Dalian Minzu University**<br>*大连民族大学* | [neumason/DLNU] | ![90][neumason/DLNU/stars]<br>![3][neumason/DLNU/forks]<br>![2024-03-10][neumason/DLNU/last-commit] | 大连民族大学研究生学位论文参考Latex和word模版，依据2023学校规范开发的相应Latex和word模板。 |
+| **Tianjin University**<br>*天津大学* | [haimingz/tjuthesis] | ![91][haimingz/tjuthesis/stars]<br>![17][haimingz/tjuthesis/forks]<br>![2026-11-26][haimingz/tjuthesis/last-commit] | LaTeX template for Tianjin University Master's and Doctoral Theses. 天津大学硕博学位论文 LaTeX 模板。 |
+| **Nankai University**<br>*南开大学* | [alumik/nkthesis] | ![91][alumik/nkthesis/stars]<br>![3][alumik/nkthesis/forks]<br>![2026-12-30][alumik/nkthesis/last-commit] | 南开大学硕士博士毕业论文模板（2026年9月修订版）Nankai University Master's and Doctoral Thesis LaTeX Template (Revised September 2026) |
+| **Dalian Minzu University**<br>*大连民族大学* | [neumason/DLNU] | ![91][neumason/DLNU/stars]<br>![3][neumason/DLNU/forks]<br>![2024-03-10][neumason/DLNU/last-commit] | 大连民族大学研究生学位论文参考Latex和word模版，依据2023学校规范开发的相应Latex和word模板。 |
 | **Shandong University**<br>*山东大学* | [Liam0205/sduthesis] | ![89][Liam0205/sduthesis/stars]<br>![33][Liam0205/sduthesis/forks]<br>![2026-05-04][Liam0205/sduthesis/last-commit] | 山东大学学位论文模板 (LaTeX thesis template for Shandong University) |
 | **China University of Geosciences**<br>*中国地质大学（武汉）* | [Timozer/CUGThesis] | ![89][Timozer/CUGThesis/stars]<br>![25][Timozer/CUGThesis/forks]<br>![2024-03-15][Timozer/CUGThesis/last-commit] | 中国地质大学（武汉）研究生学位论文 TeX 模板。目前仍然在开发和完善中，如果有下载并且使用的同学，请时常记得来这里更新模板。 |
 | **Moscow Institute of Physics and Technology (MIPT)**<br>*Московский Физико-Технический институт* | [yl3dy/mipt-thesis] | ![89][yl3dy/mipt-thesis/stars]<br>![24][yl3dy/mipt-thesis/forks]<br>![2022-05-25][yl3dy/mipt-thesis/last-commit] | Шаблон для дипломов в МФТИ |
-| **Shanghai Jiaotong University**<br>*上海交通大学* | [sjtug/modern-sjtu-thesis] | ![89][sjtug/modern-sjtu-thesis/stars]<br>![11][sjtug/modern-sjtu-thesis/forks]<br>![2026-10-15][sjtug/modern-sjtu-thesis/last-commit] | 上海交通大学学位论文 Typst 模板 (SJTU Thesis Typst Template) |
-| **East China Normal University**<br>*华东师范大学* | [Koyamin/ecnuthesis] | ![88][Koyamin/ecnuthesis/stars]<br>![22][Koyamin/ecnuthesis/forks]<br>![2026-12-20][Koyamin/ecnuthesis/last-commit] | 华东师范大学学位论文LaTeX模板 \| LaTeX Thesis Template for East China Normal University (ECNU) |
+| **East China Normal University**<br>*华东师范大学* | [Koyamin/ecnuthesis] | ![88][Koyamin/ecnuthesis/stars]<br>![22][Koyamin/ecnuthesis/forks]<br>![2026-12-29][Koyamin/ecnuthesis/last-commit] | 华东师范大学学位论文LaTeX模板 \| LaTeX Thesis Template for East China Normal University (ECNU) |
 | **Xidian University**<br>*西安电子科技大学* | [Hubert9982/typst_xdutemplate] | ![88][Hubert9982/typst_xdutemplate/stars]<br>![12][Hubert9982/typst_xdutemplate/forks]<br>![2026-05-17][Hubert9982/typst_xdutemplate/last-commit] | 西安电子科技大学本科毕业设计Typst非官方模板 |
+| **Shanghai Jiaotong University**<br>*上海交通大学* | [sjtug/modern-sjtu-thesis] | ![88][sjtug/modern-sjtu-thesis/stars]<br>![11][sjtug/modern-sjtu-thesis/forks]<br>![2026-10-15][sjtug/modern-sjtu-thesis/last-commit] | 上海交通大学学位论文 Typst 模板 (SJTU Thesis Typst Template) |
 | **Ocean University of China**<br>*中国海洋大学* | [summitgao/OUC-LaTex-master] | ![88][summitgao/OUC-LaTex-master/stars]<br>![11][summitgao/OUC-LaTex-master/forks]<br>![2024-07-01][summitgao/OUC-LaTex-master/last-commit] | 中国海洋大学硕士博士学位论文 LaTeX 模板（Overleaf版） |
-| **Nankai University**<br>*南开大学* | [alumik/nkthesis] | ![88][alumik/nkthesis/stars]<br>![3][alumik/nkthesis/forks]<br>![2026-12-23][alumik/nkthesis/last-commit] | 南开大学硕士博士毕业论文模板（2026年9月修订版）Nankai University Master's and Doctoral Thesis LaTeX Template (Revised September 2026) |
 | **University of Toronto** | [jessexknight/ut-thesis] | ![87][jessexknight/ut-thesis/stars]<br>![33][jessexknight/ut-thesis/forks]<br>![2024-07-26][jessexknight/ut-thesis/last-commit] | University of Toronto thesis class for LaTeX |
 | **Southeast University**<br>*东南大学* | [DansYU/SeuThesiY] | ![87][DansYU/SeuThesiY/stars]<br>![23][DansYU/SeuThesiY/forks]<br>![2024-11-10][DansYU/SeuThesiY/last-commit] | 用于排版东南大学硕博学位论文的LaTeX模板 |
 | **Eötvös Loránd University**<br>*Eötvös Loránd Tudományegyetem (ELTE)* | [mcserep/elteikthesis] | ![87][mcserep/elteikthesis/stars]<br>![23][mcserep/elteikthesis/forks]<br>![2024-04-26][mcserep/elteikthesis/last-commit] | ELTE FI bachelor and master thesis template. |
 | **\[Common Templates\]**<br>*【通用模板】* | [severinlandolt/latex-thesis-template] | ![87][severinlandolt/latex-thesis-template/stars]<br>![16][severinlandolt/latex-thesis-template/forks]<br>![2022-09-20][severinlandolt/latex-thesis-template/last-commit] | A LaTeX template for humans. |
 | **National Taipei University of Technology (NTUT)**<br>*國立臺北科技大學* | [c1ydehhx/NTUT-Thesis-Template] | ![85][c1ydehhx/NTUT-Thesis-Template/stars]<br>![28][c1ydehhx/NTUT-Thesis-Template/forks]<br>![2026-08-18][c1ydehhx/NTUT-Thesis-Template/last-commit] | A XeLaTeX thesis template for National Taipei University of Technology. |
-| **Hunan University**<br>*湖南大学* | [XayahSuSuSu/Latex-HNUThesisTemplate] | ![85][XayahSuSuSu/Latex-HNUThesisTemplate/stars]<br>![14][XayahSuSuSu/Latex-HNUThesisTemplate/forks]<br>![2024-05-05][XayahSuSuSu/Latex-HNUThesisTemplate/last-commit] | 湖南大学本科毕业论文LaTeX模板（大理类） |
+| **Hunan University**<br>*湖南大学* | [XayahSuSuSu/Latex-HNUThesisTemplate] | ![85][XayahSuSuSu/Latex-HNUThesisTemplate/stars]<br>![15][XayahSuSuSu/Latex-HNUThesisTemplate/forks]<br>![2024-05-05][XayahSuSuSu/Latex-HNUThesisTemplate/last-commit] | 湖南大学本科毕业论文LaTeX模板（大理类） |
+| **Southwest Jiaotong University**<br>*西南交通大学* | [Sophie10001b/swjtuThesisV3.0] | ![85][Sophie10001b/swjtuThesisV3.0/stars]<br>![14][Sophie10001b/swjtuThesisV3.0/forks]<br>![2026-05-27][Sophie10001b/swjtuThesisV3.0/last-commit] | V3.0 LaTeX Template for PhD/MA Thesis of Southwest Jiaotong University (SWJTU) / 西南交通大学研究生学位论文LaTeX模板(V3.0) |
 | **Jilin University**<br>*吉林大学* | [maxuewei2/JLUThesis2020] | ![84][maxuewei2/JLUThesis2020/stars]<br>![15][maxuewei2/JLUThesis2020/forks]<br>![2026-07-24][maxuewei2/JLUThesis2020/last-commit] | 吉林大学硕博学位论文 LaTeX 模板——jluthesis2020 |
-| **Southwest Jiaotong University**<br>*西南交通大学* | [Sophie10001b/swjtuThesisV3.0] | ![84][Sophie10001b/swjtuThesisV3.0/stars]<br>![14][Sophie10001b/swjtuThesisV3.0/forks]<br>![2026-05-27][Sophie10001b/swjtuThesisV3.0/last-commit] | V3.0 LaTeX Template for PhD/MA Thesis of Southwest Jiaotong University (SWJTU) / 西南交通大学研究生学位论文LaTeX模板(V3.0) |
 | **Tongji University**<br>*同济大学* | [TJ-CSCCG/Tongji-Beamer] | ![84][TJ-CSCCG/Tongji-Beamer/stars]<br>![10][TJ-CSCCG/Tongji-Beamer/forks]<br>![2023-11-22][TJ-CSCCG/Tongji-Beamer/last-commit] | :page_facing_up: 同济大学 Beamer / 幻灯片 模板，一个其他大学 Beamer 模板的本土化套壳，支持 Overleaf / Windows / Linux。 |
-| **University of Malta**<br>*L-Università ta' Malta* | [jp-um/university_of_malta_LaTeX_dissertation_template] | ![82][jp-um/university_of_malta_LaTeX_dissertation_template/stars]<br>![36][jp-um/university_of_malta_LaTeX_dissertation_template/forks]<br>![2026-10-26][jp-um/university_of_malta_LaTeX_dissertation_template/last-commit] | A modern, highly configurable assignment/project/fyp/dissertation/thesis template. |
-| **Hohai University**<br>*河海大学* | [caowenhan/hhuthesis] | ![82][caowenhan/hhuthesis/stars]<br>![17][caowenhan/hhuthesis/forks]<br>![2022-02-11][caowenhan/hhuthesis/last-commit] | Aiming at the dissertations nonstandard format problems such as chart format, writing format and formula format, a simple and easy-to-use LaTeX template for Hohai dissertations is provided. The template strictly follows the requirements of the academic committee of Hohai University on the format of the dissertations and the corresponding national standards and specifications. |
+| **Hohai University**<br>*河海大学* | [caowenhan/hhuthesis] | ![83][caowenhan/hhuthesis/stars]<br>![17][caowenhan/hhuthesis/forks]<br>![2022-02-11][caowenhan/hhuthesis/last-commit] | Aiming at the dissertations nonstandard format problems such as chart format, writing format and formula format, a simple and easy-to-use LaTeX template for Hohai dissertations is provided. The template strictly follows the requirements of the academic committee of Hohai University on the format of the dissertations and the corresponding national standards and specifications. |
 | **Sichuan University**<br>*四川大学* | [SunnyHaze/scu-thesis-template] | ![82][SunnyHaze/scu-thesis-template/stars]<br>![3][SunnyHaze/scu-thesis-template/forks]<br>![2026-07-04][SunnyHaze/scu-thesis-template/last-commit] | 四川大学本科毕业论文word模板及常见要求 |
+| **University of Malta**<br>*L-Università ta' Malta* | [jp-um/university_of_malta_LaTeX_dissertation_template] | ![81][jp-um/university_of_malta_LaTeX_dissertation_template/stars]<br>![36][jp-um/university_of_malta_LaTeX_dissertation_template/forks]<br>![2026-10-26][jp-um/university_of_malta_LaTeX_dissertation_template/last-commit] | A modern, highly configurable assignment/project/fyp/dissertation/thesis template. |
 | **Chongqing University**<br>*重庆大学* | [neardws/My-Doctoral-Dissertation] | ![80][neardws/My-Doctoral-Dissertation/stars]<br>![13][neardws/My-Doctoral-Dissertation/forks]<br>![2024-03-30][neardws/My-Doctoral-Dissertation/last-commit] | 重庆大学博士学位论文LaTex模版，支持2023年格式要求 |
+| **Nanjing University of Information Engineering**<br>*南京信息工程大学* | [sakronos/NUIST_Bachelor_Thesis_LaTeX_Template] | ![80][sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/stars]<br>![10][sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/forks]<br>![2022-05-14][sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/last-commit] | 南京信息工程大学本科生毕业论文 LaTeX 模板 |
 | **Jinan University**<br>*暨南大学* | [Latiyas/JNUThesis] | ![79][Latiyas/JNUThesis/stars]<br>![10][Latiyas/JNUThesis/forks]<br>![2026-09-03][Latiyas/JNUThesis/last-commit] | 暨南大学硕博士学位论文Overleaf模板 |
 | **University of California, Irvine (UCI)** | [lotten/uci-thesis-latex] | ![78][lotten/uci-thesis-latex/stars]<br>![59][lotten/uci-thesis-latex/forks]<br>![2025-09-06][lotten/uci-thesis-latex/last-commit] | LaTeX template for thesis and dissertation documents at UC Irvine |
-| **Central South University**<br>*中南大学* | [CSGrandeur/CSU-Thesis-LaTeX-Template] | ![78][CSGrandeur/CSU-Thesis-LaTeX-Template/stars]<br>![36][CSGrandeur/CSU-Thesis-LaTeX-Template/forks]<br>![2022-06-27][CSGrandeur/CSU-Thesis-LaTeX-Template/last-commit] | 中南大学学位论文LaTeX模板 |
+| **Central South University**<br>*中南大学* | [CSGrandeur/CSU-Thesis-LaTeX-Template] | ![78][CSGrandeur/CSU-Thesis-LaTeX-Template/stars]<br>![35][CSGrandeur/CSU-Thesis-LaTeX-Template/forks]<br>![2022-06-27][CSGrandeur/CSU-Thesis-LaTeX-Template/last-commit] | 中南大学学位论文LaTeX模板 |
 | **Nanjing University of Posts and Telecommunications**<br>*南京邮电大学* | [gzr-lgtm/NJUPThesis-Bachelor] | ![78][gzr-lgtm/NJUPThesis-Bachelor/stars]<br>![11][gzr-lgtm/NJUPThesis-Bachelor/forks]<br>![2022-05-02][gzr-lgtm/NJUPThesis-Bachelor/last-commit] | LaTeX template for NJUPT Undergraduate Thesis. 南京邮电大学本科毕业论文LaTeX模版。 |
 | **Northwestern Polytechnical University**<br>*西北工业大学* | [lihanshu/NWPU-Thesis-Template] | ![78][lihanshu/NWPU-Thesis-Template/stars]<br>![10][lihanshu/NWPU-Thesis-Template/forks]<br>![2025-12-10][lihanshu/NWPU-Thesis-Template/last-commit] | 西北工业大学 2025 本科毕业设计 LaTeX 模板 (中文) Northwestern Polytechnical University 2025 Undergraduate Graduation Design Thesis LaTeX Template |
-| **Nanjing University of Information Engineering**<br>*南京信息工程大学* | [sakronos/NUIST_Bachelor_Thesis_LaTeX_Template] | ![78][sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/stars]<br>![10][sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/forks]<br>![2022-05-14][sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/last-commit] | 南京信息工程大学本科生毕业论文 LaTeX 模板 |
 | **University of California, San Diego (UCSD)** | [ucsd-thesis/ucsd-thesis] | ![76][ucsd-thesis/ucsd-thesis/stars]<br>![61][ucsd-thesis/ucsd-thesis/forks]<br>![2022-06-27][ucsd-thesis/ucsd-thesis/last-commit] |  |
 | **Wuhan University of Technology**<br>*武汉理工大学* | [huangyxi/WHUT-Bachelor] | ![75][huangyxi/WHUT-Bachelor/stars]<br>![10][huangyxi/WHUT-Bachelor/forks]<br>![2026-03-09][huangyxi/WHUT-Bachelor/last-commit] | 武汉理工大学本科生毕业设计（论文） LaTeX 模板 LaTeX Template for Bachelor's Degree Thesis at Wuhan University of Technology (WHUT) |
 | **China University of Mining and Technology**<br>*中国矿业大学* | [OpenCUMT/thesis-latex] | ![75][OpenCUMT/thesis-latex/stars]<br>![9][OpenCUMT/thesis-latex/forks]<br>![2026-01-30][OpenCUMT/thesis-latex/last-commit] | 中国矿业大学学位论文 LaTeX 模板 (CUMT Thesis LaTeX Template)。支持本科、硕士、博士学位论文撰写。 |
 | **Zhengzhou University**<br>*郑州大学* | [tuxify/zzuthesis] | ![74][tuxify/zzuthesis/stars]<br>![24][tuxify/zzuthesis/forks]<br>![2023-05-31][tuxify/zzuthesis/last-commit] | 郑州大学本科毕业设计(论文)和研究生学位论文(含 硕士和博士) LaTex 模版。--Imported from code.google.com/p/zzuthesis |
 | **Guilin University of Electronic Science and Technology**<br>*桂林电子科技大学* | [wrm244/GUEThesis] | ![74][wrm244/GUEThesis/stars]<br>![8][wrm244/GUEThesis/forks]<br>![2024-05-23][wrm244/GUEThesis/last-commit] | 桂林电子科技大学本科毕业论文(毕业设计)LaTex模板 |
-| **Beihang University (Beijing University of Aeronautics and Astronautics, BUAA)**<br>*北京航空航天大学* | [ixzhao/BUAA_Dissertation_Template] | ![72][ixzhao/BUAA_Dissertation_Template/stars]<br>![11][ixzhao/BUAA_Dissertation_Template/forks]<br>![2025-02-15][ixzhao/BUAA_Dissertation_Template/last-commit] | ![archived]<br>北航硕博研究生毕业设计论文模板（Word） |
+| **Beihang University (Beijing University of Aeronautics and Astronautics, BUAA)**<br>*北京航空航天大学* | [ixzhao/BUAA_Dissertation_Template] | ![72][ixzhao/BUAA_Dissertation_Template/stars]<br>![12][ixzhao/BUAA_Dissertation_Template/forks]<br>![2025-02-15][ixzhao/BUAA_Dissertation_Template/last-commit] | ![archived]<br>北航硕博研究生毕业设计论文模板（Word） |
 | **Istanbul Technical University**<br>*istanbul Teknik Üniversitesi (ITU)* | [ondes/Template-Latex-ITU-Thesis] | ![71][ondes/Template-Latex-ITU-Thesis/stars]<br>![25][ondes/Template-Latex-ITU-Thesis/forks]<br>![2026-12-21][ondes/Template-Latex-ITU-Thesis/last-commit] | LaTeX Template of Istanbul Technical University thesis projects |
-| **Monash University** | [robjhyndman/MonashThesis] | ![70][robjhyndman/MonashThesis/stars]<br>![52][robjhyndman/MonashThesis/forks]<br>![2021-12-30][robjhyndman/MonashThesis/last-commit] | Monash PhD thesis template |
-| **IU International University of Applied Sciences**<br>*IU Internationale Hochschule* | [markushaug/iu-latex-template] | ![69][markushaug/iu-latex-template/stars]<br>![17][markushaug/iu-latex-template/forks]<br>![2026-01-21][markushaug/iu-latex-template/last-commit] | LaTex Template for academic papers at the IU International University (2026) |
+| **IU International University of Applied Sciences**<br>*IU Internationale Hochschule* | [markushaug/iu-latex-template] | ![70][markushaug/iu-latex-template/stars]<br>![17][markushaug/iu-latex-template/forks]<br>![2026-01-21][markushaug/iu-latex-template/last-commit] | LaTex Template for academic papers at the IU International University (2026) |
 | **Pontifical Catholic University of Chile**<br>*Pontificia Universidad Católica de Chile* | [open-source-uc/latex-templates] | ![68][open-source-uc/latex-templates/stars]<br>![14][open-source-uc/latex-templates/forks]<br>![2026-09-18][open-source-uc/latex-templates/last-commit] | Repositorio donde se recopilan los templates creados por la comunidad OSUC |
 | **Hohai University**<br>*河海大学* | [davyxx3/hhu-thesis-bachelor] | ![68][davyxx3/hhu-thesis-bachelor/stars]<br>![2][davyxx3/hhu-thesis-bachelor/forks]<br>![2024-06-21][davyxx3/hhu-thesis-bachelor/last-commit] | 河海大学本科毕业论文LaTeX模板（理工科）【2024年更新】 |
 | **University of Massachusetts (UMass)** | [umasscs/umassthesis] | ![67][umasscs/umassthesis/stars]<br>![52][umasscs/umassthesis/forks]<br>![2023-10-18][umasscs/umassthesis/last-commit] | Unofficial UMass thesis style files for use with LaTeX |
 | **National Yang Ming Chiao Tung University (NYCU)**<br>*國立陽明交通大學* | [JingWangTW/NYCU-Thesis-Template] | ![67][JingWangTW/NYCU-Thesis-Template/stars]<br>![15][JingWangTW/NYCU-Thesis-Template/forks]<br>![2025-02-23][JingWangTW/NYCU-Thesis-Template/last-commit] | ![fork]<br>LaTeX Template of Thesis for National Yang Ming Chiao Tung University (NYCU) |
-| **Sevastopol National Technical University**<br>*Севастопольський національний технічний університет* | [Amet13/proofback] | ![65][Amet13/proofback/stars]<br>![15][Amet13/proofback/forks]<br>![2026-12-23][Amet13/proofback/last-commit] | Every margin note, back in your source. Part of the paper pipeline. |
+| **Sevastopol National Technical University**<br>*Севастопольський національний технічний університет* | [Amet13/proofback] | ![65][Amet13/proofback/stars]<br>![15][Amet13/proofback/forks]<br>![2026-12-29][Amet13/proofback/last-commit] | Every margin note, back in your source. Part of the paper pipeline. |
 | **Southeast University**<br>*东南大学* | [Teddy-van-Jerry/seuthesis2024b] | ![65][Teddy-van-Jerry/seuthesis2024b/stars]<br>![5][Teddy-van-Jerry/seuthesis2024b/forks]<br>![2024-08-28][Teddy-van-Jerry/seuthesis2024b/last-commit] | LaTeX Template of Southeast University Thesis for Class of 2024 Bachelors (东南大学 2024 届本科毕设 LaTeX 模板) |
 | **Nanchang University**<br>*南昌大学* | [Jin-bao/NCU-thesis] | ![65][Jin-bao/NCU-thesis/stars]<br>![3][Jin-bao/NCU-thesis/forks]<br>![2026-03-19][Jin-bao/NCU-thesis/last-commit] | 南昌大学学位（毕业）论文 LaTeX 模板 |
 | **\[Common Templates\]**<br>*【通用模板】* | [being24/latex-template-ja] | ![64][being24/latex-template-ja/stars]<br>![64][being24/latex-template-ja/forks]<br>![2026-12-02][being24/latex-template-ja/last-commit] | できるだけ簡単にLaTeX環境を構築できるようにするテンプレート |
@@ -236,10 +235,10 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 | **Massachusetts Institute of Technology (MIT)** | [kljensen/mit-phd-thesis] | ![63][kljensen/mit-phd-thesis/stars]<br>![31][kljensen/mit-phd-thesis/forks]<br>![2024-02-26][kljensen/mit-phd-thesis/last-commit] | ![archived]<br>MIT Ph.D. Thesis in LaTeX |
 | **Warsaw University of Technology**<br>*Politechnika Warszawska* | [SP5LMA/EE-dyplom] | ![63][SP5LMA/EE-dyplom/stars]<br>![14][SP5LMA/EE-dyplom/forks]<br>![2026-06-08][SP5LMA/EE-dyplom/last-commit] | Szablon prac dyplomowych na Wydziale Elektrycznym Politechniki Warszawskiej, zgodny z obowiązującymi wytycznymi, w tym Zarządzeniem JM Rektora 4/2022 z późniejszymi zmianami. |
 | **Harbin Institute of Technology**<br>*哈尔滨工业大学* | [hitszosa/universal-hit-thesis] | ![63][hitszosa/universal-hit-thesis/stars]<br>![12][hitszosa/universal-hit-thesis/forks]<br>![2026-09-24][hitszosa/universal-hit-thesis/last-commit] | 哈尔滨工业大学 Typst 论文模板 |
+| **Chongqing University of Posts and Telecommunications**<br>*重庆邮电大学* | [coding-tan/CQUPTtex] | ![62][coding-tan/CQUPTtex/stars]<br>![8][coding-tan/CQUPTtex/forks]<br>![2022-07-21][coding-tan/CQUPTtex/last-commit] | 依据重庆邮电大学本科生毕业论文格式要求整理，2022年7月更新 |
 | **Shanghai University of Technology**<br>*上海理工大学* | [FrankSFLYS/usstthesis] | ![62][FrankSFLYS/usstthesis/stars]<br>![5][FrankSFLYS/usstthesis/forks]<br>![2026-05-15][FrankSFLYS/usstthesis/last-commit] | 上海理工大学本科毕业设计（论文）LaTeX 模板 |
 | **Stanford University** | [dcroote/stanford-thesis-example] | ![61][dcroote/stanford-thesis-example/stars]<br>![22][dcroote/stanford-thesis-example/forks]<br>![2026-11-25][dcroote/stanford-thesis-example/last-commit] | Stanford LaTeX thesis template |
 | **Beijing University of Science and Technology**<br>*北京科技大学* | [Jeff-Hugh/USTBThesis] | ![61][Jeff-Hugh/USTBThesis/stars]<br>![14][Jeff-Hugh/USTBThesis/forks]<br>![2022-12-01][Jeff-Hugh/USTBThesis/last-commit] | Thesis Tex model for USTB |
-| **Chongqing University of Posts and Telecommunications**<br>*重庆邮电大学* | [coding-tan/CQUPTtex] | ![61][coding-tan/CQUPTtex/stars]<br>![8][coding-tan/CQUPTtex/forks]<br>![2022-07-21][coding-tan/CQUPTtex/last-commit] | 依据重庆邮电大学本科生毕业论文格式要求整理，2022年7月更新 |
 | **Nanyang Technological University (NTU)** | [doem97/NTU-EEE-MSc-Dissertation-Template] | ![61][doem97/NTU-EEE-MSc-Dissertation-Template/stars]<br>![4][doem97/NTU-EEE-MSc-Dissertation-Template/forks]<br>![2022-07-15][doem97/NTU-EEE-MSc-Dissertation-Template/last-commit] | EEE Latex Dissertation Template, Nanyang Technological University (NTU), re-defined in 2021 |
 | **Wuhan University**<br>*武汉大学* | [AaronComo/WHU-Bachelor-Thesis-Template] | ![59][AaronComo/WHU-Bachelor-Thesis-Template/stars]<br>![7][AaronComo/WHU-Bachelor-Thesis-Template/forks]<br>![2025-05-07][AaronComo/WHU-Bachelor-Thesis-Template/last-commit] | 武汉大学本科生毕业设计（论文）LaTeX 模板，2025 网安院版 |
 | **University of Edinburgh**<br>*Oilthigh Dhùn Èideann* | [james-d-h/quarto-phd-thesis] | ![58][james-d-h/quarto-phd-thesis/stars]<br>![17][james-d-h/quarto-phd-thesis/forks]<br>![2023-05-03][james-d-h/quarto-phd-thesis/last-commit] | Quarto Template PhD Thesis - The University of Edinburgh |
@@ -249,23 +248,23 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 | **Shanghai Maritime University**<br>*上海海事大学* | [hellckt/SHMTUThesis] | ![56][hellckt/SHMTUThesis/stars]<br>![16][hellckt/SHMTUThesis/forks]<br>![2022-05-29][hellckt/SHMTUThesis/last-commit] | 上海海事大学 LaTeX 学位论文模板 |
 | **\[Common Templates\]**<br>*【通用模板】* | [ut-khanlab/master_thesis_template_for_typst] | ![56][ut-khanlab/master_thesis_template_for_typst/stars]<br>![5][ut-khanlab/master_thesis_template_for_typst/forks]<br>![2024-12-30][ut-khanlab/master_thesis_template_for_typst/last-commit] | Writing in typst, thesis template |
 | **Sun Yat-sen University**<br>*中山大学* | [howardlau1999/sysu-thesis-typst] | ![56][howardlau1999/sysu-thesis-typst/stars]<br>![4][howardlau1999/sysu-thesis-typst/forks]<br>![2024-09-27][howardlau1999/sysu-thesis-typst/last-commit] | ![archived]<br>中山大学学位论文 Typst 模板 |
+| **\[Common Templates\]**<br>*【通用模板】* | [danielvartan/abnt] | ![56][danielvartan/abnt/stars]<br>![3][danielvartan/abnt/forks]<br>![2026-01-28][danielvartan/abnt/last-commit] | 📓 Quarto Format for ABNT Theses and Dissertations |
 | **UiT The Arctic University of Norway**<br>*Universitetet i Tromsø – Norges arktiske universitet* | [egraff/uit-thesis] | ![55][egraff/uit-thesis/stars]<br>![55][egraff/uit-thesis/forks]<br>![2026-12-05][egraff/uit-thesis/last-commit] | LaTeX document class for writing theses |
+| **Zhejiang University of Technology**<br>*浙江工业大学* | [zjutjh/zjutthesis] | ![55][zjutjh/zjutthesis/stars]<br>![31][zjutjh/zjutthesis/forks]<br>![2023-01-30][zjutjh/zjutthesis/last-commit] | ZJUT XeLaTeX template of graduation project |
 | **Beijing Jiaotong University**<br>*北京交通大学* | [paulzhn/bjtu-bachelor-thesis] | ![55][paulzhn/bjtu-bachelor-thesis/stars]<br>![6][paulzhn/bjtu-bachelor-thesis/forks]<br>![2022-06-28][paulzhn/bjtu-bachelor-thesis/last-commit] | 北京交通大学本科毕设latex模板（非官方） |
-| **Beijing University of Chemical Technology**<br>*北京化工大学* | [the-ccsn/BUCTthesis] | ![55][the-ccsn/BUCTthesis/stars]<br>![5][the-ccsn/BUCTthesis/forks]<br>![2024-07-10][the-ccsn/BUCTthesis/last-commit] | 📝A LaTeX writting template for BUCT thesis. |
-| **\[Common Templates\]**<br>*【通用模板】* | [danielvartan/abnt] | ![55][danielvartan/abnt/stars]<br>![3][danielvartan/abnt/forks]<br>![2026-01-28][danielvartan/abnt/last-commit] | 📓 Quarto Format for ABNT Theses and Dissertations |
-| **Zhejiang University of Technology**<br>*浙江工业大学* | [zjutjh/zjutthesis] | ![54][zjutjh/zjutthesis/stars]<br>![31][zjutjh/zjutthesis/forks]<br>![2023-01-30][zjutjh/zjutthesis/last-commit] | ZJUT XeLaTeX template of graduation project |
 | **Nanjing University of Science and Technology**<br>*南京理工大学* | [pasteller/njusttt] | ![54][pasteller/njusttt/stars]<br>![6][pasteller/njusttt/forks]<br>![2026-04-12][pasteller/njusttt/last-commit] | 南京理工大学学位论文LaTeX模板。A LaTeX thesis template for Nanjing University of Science & Technology (NJUST). |
+| **Beijing University of Chemical Technology**<br>*北京化工大学* | [the-ccsn/BUCTthesis] | ![54][the-ccsn/BUCTthesis/stars]<br>![5][the-ccsn/BUCTthesis/forks]<br>![2024-07-10][the-ccsn/BUCTthesis/last-commit] | 📝A LaTeX writting template for BUCT thesis. |
 | **National Yang Ming Chiao Tung University (NYCU)**<br>*國立陽明交通大學* | [Po-haoHuang/nctu-thesis] | ![53][Po-haoHuang/nctu-thesis/stars]<br>![20][Po-haoHuang/nctu-thesis/forks]<br>![2023-02-19][Po-haoHuang/nctu-thesis/last-commit] | ![fork]<br>NCTU thesis template for XeLaTeX |
 | **South China University of Technology**<br>*华南理工大学* | [OChicken/SCUT-Bachelor-Thesis-Template] | ![53][OChicken/SCUT-Bachelor-Thesis-Template/stars]<br>![11][OChicken/SCUT-Bachelor-Thesis-Template/forks]<br>![2024-04-13][OChicken/SCUT-Bachelor-Thesis-Template/last-commit] | Latex template for the bachelor graduation thesis of South China University of Technology (SCUT) 华南理工大学 本科毕业论文LaTeX模板 |
+| **Southwestern University of Finance and Economics**<br>*西南财经大学* | [sierxue/ThesisSWUFE] | ![53][sierxue/ThesisSWUFE/stars]<br>![11][sierxue/ThesisSWUFE/forks]<br>![2023-01-01][sierxue/ThesisSWUFE/last-commit] | 西南财经大学毕业论文模板 |
 | **University of Minnesota** | [agude/UMN-PhD-Thesis-Template] | ![52][agude/UMN-PhD-Thesis-Template/stars]<br>![45][agude/UMN-PhD-Thesis-Template/forks]<br>![2026-09-19][agude/UMN-PhD-Thesis-Template/last-commit] | The LaTeX thesis template provided by the University of Minnesota, with various improvements. |
 | **Chang'an University**<br>*长安大学* | [xiaoleeza/chdthesis] | ![52][xiaoleeza/chdthesis/stars]<br>![11][xiaoleeza/chdthesis/forks]<br>![2025-07-29][xiaoleeza/chdthesis/last-commit] | 长安大学研究生学位论文LaTeX模板 |
-| **Southwestern University of Finance and Economics**<br>*西南财经大学* | [sierxue/ThesisSWUFE] | ![52][sierxue/ThesisSWUFE/stars]<br>![11][sierxue/ThesisSWUFE/forks]<br>![2023-01-01][sierxue/ThesisSWUFE/last-commit] | 西南财经大学毕业论文模板 |
 | **Hong Kong University Of Science And Technology (HUST)**<br>*香港科技大學* | [onlytailei/HKUST_latex_thesis_2019] | ![51][onlytailei/HKUST_latex_thesis_2019/stars]<br>![16][onlytailei/HKUST_latex_thesis_2019/forks]<br>![2023-01-02][onlytailei/HKUST_latex_thesis_2019/last-commit] | HKUST thesis latex template for PhD and MPhil, especially for ECE, 2019 |
 | **Jinan University**<br>*暨南大学* | [ytZhou/JNUMasterThesis] | ![51][ytZhou/JNUMasterThesis/stars]<br>![15][ytZhou/JNUMasterThesis/forks]<br>![2023-06-16][ytZhou/JNUMasterThesis/last-commit] | 暨南大学硕士学位论文LaTex模板 |
+| **Silesian University of Technology**<br>*Politechnika Śląska* | [ksiminski/polsl-aei-theses] | ![51][ksiminski/polsl-aei-theses/stars]<br>![8][ksiminski/polsl-aei-theses/forks]<br>![2026-09-26][ksiminski/polsl-aei-theses/last-commit] | LaTeXowe szablony prac na Politechnice Śląskiej \| LaTeX thesis templates at Silesian University of Technology |
 | **Shanghai University of Engineering and Technology**<br>*上海工程技术大学* | [MobtgZhang/sues-thesis] | ![51][MobtgZhang/sues-thesis/stars]<br>![8][MobtgZhang/sues-thesis/forks]<br>![2025-03-17][MobtgZhang/sues-thesis/last-commit] | 上海工程技术大学硕士学位论文模板 |
 | **Ocean University of China**<br>*中国海洋大学* | [OSOUC/UndergraduateThesisLaTeXTemplate] | ![50][OSOUC/UndergraduateThesisLaTeXTemplate/stars]<br>![9][OSOUC/UndergraduateThesisLaTeXTemplate/forks]<br>![2022-05-01][OSOUC/UndergraduateThesisLaTeXTemplate/last-commit] | 中国海洋大学本科毕业论文LaTeX模版 OUC Undergraduate Thesis LaTeX Template |
 | **Beijing Normal University**<br>*北京师范大学* | [jinyiliu/bnu-thesis-template] | ![50][jinyiliu/bnu-thesis-template/stars]<br>![8][jinyiliu/bnu-thesis-template/forks]<br>![2025-03-03][jinyiliu/bnu-thesis-template/last-commit] | Beijing Normal University bachelor, master and doctor thesis templates. |
-| **Silesian University of Technology**<br>*Politechnika Śląska* | [ksiminski/polsl-aei-theses] | ![50][ksiminski/polsl-aei-theses/stars]<br>![7][ksiminski/polsl-aei-theses/forks]<br>![2026-09-26][ksiminski/polsl-aei-theses/last-commit] | LaTeXowe szablony prac na Politechnice Śląskiej \| LaTeX thesis templates at Silesian University of Technology |
 | **Zurich University of Applied Sciences**<br>*Zürcher Hochschule für Angewandte Wissenschaften (ZHAW)* | [matteodelucchi/ZHAW_thesis-template] | ![46][matteodelucchi/ZHAW_thesis-template/stars]<br>![93][matteodelucchi/ZHAW_thesis-template/forks]<br>![2024-10-28][matteodelucchi/ZHAW_thesis-template/last-commit] | LaTeX thesis template for ZHAW, Zurich University of Applied Sciences. |
 | **University of Oxford** | [maurovm/thesis_template] | ![30][maurovm/thesis_template/stars]<br>![44][maurovm/thesis_template/forks]<br>![2026-05-28][maurovm/thesis_template/last-commit] | LaTeX class for an undergraduate 4th year project (4YP) report or a DPhil / PhD doctoral thesis for a student of the Department of Engineering Science at the University of Oxford |
 | **University of Padua**<br>*Università degli Studi di Padova (UNIPD)* | [FIUP/Thesis-template] | ![25][FIUP/Thesis-template/stars]<br>![56][FIUP/Thesis-template/forks]<br>![2024-02-11][FIUP/Thesis-template/last-commit] | A simple Thesis template for the Bachelor's Degree in Computer Science @Unipadova |
@@ -373,14 +372,14 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [CasperVector/pkuthss/stars]: https://img.shields.io/github/stars/CasperVector/pkuthss?style=flat-square
 [CasperVector/pkuthss/forks]: https://img.shields.io/github/forks/CasperVector/pkuthss?style=flat-square
 [CasperVector/pkuthss/last-commit]: https://img.shields.io/github/last-commit/CasperVector/pkuthss?style=flat-square
-[CheckBoxStudio/BUAAThesis]: https://github.com/CheckBoxStudio/BUAAThesis
-[CheckBoxStudio/BUAAThesis/stars]: https://img.shields.io/github/stars/CheckBoxStudio/BUAAThesis?style=flat-square
-[CheckBoxStudio/BUAAThesis/forks]: https://img.shields.io/github/forks/CheckBoxStudio/BUAAThesis?style=flat-square
-[CheckBoxStudio/BUAAThesis/last-commit]: https://img.shields.io/github/last-commit/CheckBoxStudio/BUAAThesis?style=flat-square
 [mengchaoheng/SCUT_thesis]: https://github.com/mengchaoheng/SCUT_thesis
 [mengchaoheng/SCUT_thesis/stars]: https://img.shields.io/github/stars/mengchaoheng/SCUT_thesis?style=flat-square
 [mengchaoheng/SCUT_thesis/forks]: https://img.shields.io/github/forks/mengchaoheng/SCUT_thesis?style=flat-square
 [mengchaoheng/SCUT_thesis/last-commit]: https://img.shields.io/github/last-commit/mengchaoheng/SCUT_thesis?style=flat-square
+[CheckBoxStudio/BUAAThesis]: https://github.com/CheckBoxStudio/BUAAThesis
+[CheckBoxStudio/BUAAThesis/stars]: https://img.shields.io/github/stars/CheckBoxStudio/BUAAThesis?style=flat-square
+[CheckBoxStudio/BUAAThesis/forks]: https://img.shields.io/github/forks/CheckBoxStudio/BUAAThesis?style=flat-square
+[CheckBoxStudio/BUAAThesis/last-commit]: https://img.shields.io/github/last-commit/CheckBoxStudio/BUAAThesis?style=flat-square
 [liubenyuan/nudtpaper]: https://github.com/liubenyuan/nudtpaper
 [liubenyuan/nudtpaper/stars]: https://img.shields.io/github/stars/liubenyuan/nudtpaper?style=flat-square
 [liubenyuan/nudtpaper/forks]: https://img.shields.io/github/forks/liubenyuan/nudtpaper?style=flat-square
@@ -417,14 +416,14 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [obster-y/XJTU-thesis/stars]: https://img.shields.io/github/stars/obster-y/XJTU-thesis?style=flat-square
 [obster-y/XJTU-thesis/forks]: https://img.shields.io/github/forks/obster-y/XJTU-thesis?style=flat-square
 [obster-y/XJTU-thesis/last-commit]: https://img.shields.io/github/last-commit/obster-y/XJTU-thesis?style=flat-square
-[BIT-thesis/LaTeX-template]: https://github.com/BIT-thesis/LaTeX-template
-[BIT-thesis/LaTeX-template/stars]: https://img.shields.io/github/stars/BIT-thesis/LaTeX-template?style=flat-square
-[BIT-thesis/LaTeX-template/forks]: https://img.shields.io/github/forks/BIT-thesis/LaTeX-template?style=flat-square
-[BIT-thesis/LaTeX-template/last-commit]: https://img.shields.io/github/last-commit/BIT-thesis/LaTeX-template?style=flat-square
 [latextemplates/scientific-thesis-template]: https://github.com/latextemplates/scientific-thesis-template
 [latextemplates/scientific-thesis-template/stars]: https://img.shields.io/github/stars/latextemplates/scientific-thesis-template?style=flat-square
 [latextemplates/scientific-thesis-template/forks]: https://img.shields.io/github/forks/latextemplates/scientific-thesis-template?style=flat-square
 [latextemplates/scientific-thesis-template/last-commit]: https://img.shields.io/github/last-commit/latextemplates/scientific-thesis-template?style=flat-square
+[BIT-thesis/LaTeX-template]: https://github.com/BIT-thesis/LaTeX-template
+[BIT-thesis/LaTeX-template/stars]: https://img.shields.io/github/stars/BIT-thesis/LaTeX-template?style=flat-square
+[BIT-thesis/LaTeX-template/forks]: https://img.shields.io/github/forks/BIT-thesis/LaTeX-template?style=flat-square
+[BIT-thesis/LaTeX-template/last-commit]: https://img.shields.io/github/last-commit/BIT-thesis/LaTeX-template?style=flat-square
 [njuhan/njuthesis-nju-thesis-template]: https://github.com/njuhan/njuthesis-nju-thesis-template
 [njuhan/njuthesis-nju-thesis-template/stars]: https://img.shields.io/github/stars/njuhan/njuthesis-nju-thesis-template?style=flat-square
 [njuhan/njuthesis-nju-thesis-template/forks]: https://img.shields.io/github/forks/njuhan/njuthesis-nju-thesis-template?style=flat-square
@@ -529,14 +528,14 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [Digital-Media/HagenbergThesis/stars]: https://img.shields.io/github/stars/Digital-Media/HagenbergThesis?style=flat-square
 [Digital-Media/HagenbergThesis/forks]: https://img.shields.io/github/forks/Digital-Media/HagenbergThesis?style=flat-square
 [Digital-Media/HagenbergThesis/last-commit]: https://img.shields.io/github/last-commit/Digital-Media/HagenbergThesis?style=flat-square
-[cambridge/thesis]: https://github.com/cambridge/thesis
-[cambridge/thesis/stars]: https://img.shields.io/github/stars/cambridge/thesis?style=flat-square
-[cambridge/thesis/forks]: https://img.shields.io/github/forks/cambridge/thesis?style=flat-square
-[cambridge/thesis/last-commit]: https://img.shields.io/github/last-commit/cambridge/thesis?style=flat-square
 [fatalerror-i/ThuWordThesis]: https://github.com/fatalerror-i/ThuWordThesis
 [fatalerror-i/ThuWordThesis/stars]: https://img.shields.io/github/stars/fatalerror-i/ThuWordThesis?style=flat-square
 [fatalerror-i/ThuWordThesis/forks]: https://img.shields.io/github/forks/fatalerror-i/ThuWordThesis?style=flat-square
 [fatalerror-i/ThuWordThesis/last-commit]: https://img.shields.io/github/last-commit/fatalerror-i/ThuWordThesis?style=flat-square
+[cambridge/thesis]: https://github.com/cambridge/thesis
+[cambridge/thesis/stars]: https://img.shields.io/github/stars/cambridge/thesis?style=flat-square
+[cambridge/thesis/forks]: https://img.shields.io/github/forks/cambridge/thesis?style=flat-square
+[cambridge/thesis/last-commit]: https://img.shields.io/github/last-commit/cambridge/thesis?style=flat-square
 [wyqy/TongjiThesis_Proto]: https://github.com/wyqy/TongjiThesis_Proto
 [wyqy/TongjiThesis_Proto/stars]: https://img.shields.io/github/stars/wyqy/TongjiThesis_Proto?style=flat-square
 [wyqy/TongjiThesis_Proto/forks]: https://img.shields.io/github/forks/wyqy/TongjiThesis_Proto?style=flat-square
@@ -553,14 +552,14 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [ulyngs/oxforddown/stars]: https://img.shields.io/github/stars/ulyngs/oxforddown?style=flat-square
 [ulyngs/oxforddown/forks]: https://img.shields.io/github/forks/ulyngs/oxforddown?style=flat-square
 [ulyngs/oxforddown/last-commit]: https://img.shields.io/github/last-commit/ulyngs/oxforddown?style=flat-square
-[TomHeaven/nudt_thesis]: https://github.com/TomHeaven/nudt_thesis
-[TomHeaven/nudt_thesis/stars]: https://img.shields.io/github/stars/TomHeaven/nudt_thesis?style=flat-square
-[TomHeaven/nudt_thesis/forks]: https://img.shields.io/github/forks/TomHeaven/nudt_thesis?style=flat-square
-[TomHeaven/nudt_thesis/last-commit]: https://img.shields.io/github/last-commit/TomHeaven/nudt_thesis?style=flat-square
 [shuosc/SHU-Bachelor-Thesis-OSC]: https://github.com/shuosc/SHU-Bachelor-Thesis-OSC
 [shuosc/SHU-Bachelor-Thesis-OSC/stars]: https://img.shields.io/github/stars/shuosc/SHU-Bachelor-Thesis-OSC?style=flat-square
 [shuosc/SHU-Bachelor-Thesis-OSC/forks]: https://img.shields.io/github/forks/shuosc/SHU-Bachelor-Thesis-OSC?style=flat-square
 [shuosc/SHU-Bachelor-Thesis-OSC/last-commit]: https://img.shields.io/github/last-commit/shuosc/SHU-Bachelor-Thesis-OSC?style=flat-square
+[TomHeaven/nudt_thesis]: https://github.com/TomHeaven/nudt_thesis
+[TomHeaven/nudt_thesis/stars]: https://img.shields.io/github/stars/TomHeaven/nudt_thesis?style=flat-square
+[TomHeaven/nudt_thesis/forks]: https://img.shields.io/github/forks/TomHeaven/nudt_thesis?style=flat-square
+[TomHeaven/nudt_thesis/last-commit]: https://img.shields.io/github/last-commit/TomHeaven/nudt_thesis?style=flat-square
 [mcmanigle/OxThesis]: https://github.com/mcmanigle/OxThesis
 [mcmanigle/OxThesis/stars]: https://img.shields.io/github/stars/mcmanigle/OxThesis?style=flat-square
 [mcmanigle/OxThesis/forks]: https://img.shields.io/github/forks/mcmanigle/OxThesis?style=flat-square
@@ -613,14 +612,14 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [pku-typst/pkuthss-typst/stars]: https://img.shields.io/github/stars/pku-typst/pkuthss-typst?style=flat-square
 [pku-typst/pkuthss-typst/forks]: https://img.shields.io/github/forks/pku-typst/pkuthss-typst?style=flat-square
 [pku-typst/pkuthss-typst/last-commit]: https://img.shields.io/github/last-commit/pku-typst/pkuthss-typst?style=flat-square
-[twtstudio/TJUThesisLatexTemplate]: https://github.com/twtstudio/TJUThesisLatexTemplate
-[twtstudio/TJUThesisLatexTemplate/stars]: https://img.shields.io/github/stars/twtstudio/TJUThesisLatexTemplate?style=flat-square
-[twtstudio/TJUThesisLatexTemplate/forks]: https://img.shields.io/github/forks/twtstudio/TJUThesisLatexTemplate?style=flat-square
-[twtstudio/TJUThesisLatexTemplate/last-commit]: https://img.shields.io/github/last-commit/twtstudio/TJUThesisLatexTemplate?style=flat-square
 [Cao-Wuhui/SZU_Latex_Master_Template]: https://github.com/Cao-Wuhui/SZU_Latex_Master_Template
 [Cao-Wuhui/SZU_Latex_Master_Template/stars]: https://img.shields.io/github/stars/Cao-Wuhui/SZU_Latex_Master_Template?style=flat-square
 [Cao-Wuhui/SZU_Latex_Master_Template/forks]: https://img.shields.io/github/forks/Cao-Wuhui/SZU_Latex_Master_Template?style=flat-square
 [Cao-Wuhui/SZU_Latex_Master_Template/last-commit]: https://img.shields.io/github/last-commit/Cao-Wuhui/SZU_Latex_Master_Template?style=flat-square
+[twtstudio/TJUThesisLatexTemplate]: https://github.com/twtstudio/TJUThesisLatexTemplate
+[twtstudio/TJUThesisLatexTemplate/stars]: https://img.shields.io/github/stars/twtstudio/TJUThesisLatexTemplate?style=flat-square
+[twtstudio/TJUThesisLatexTemplate/forks]: https://img.shields.io/github/forks/twtstudio/TJUThesisLatexTemplate?style=flat-square
+[twtstudio/TJUThesisLatexTemplate/last-commit]: https://img.shields.io/github/last-commit/twtstudio/TJUThesisLatexTemplate?style=flat-square
 [wengan-li/ncku-thesis-template-latex]: https://github.com/wengan-li/ncku-thesis-template-latex
 [wengan-li/ncku-thesis-template-latex/stars]: https://img.shields.io/github/stars/wengan-li/ncku-thesis-template-latex?style=flat-square
 [wengan-li/ncku-thesis-template-latex/forks]: https://img.shields.io/github/forks/wengan-li/ncku-thesis-template-latex?style=flat-square
@@ -629,34 +628,26 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [ShevonKuan/SCUT-thesis/stars]: https://img.shields.io/github/stars/ShevonKuan/SCUT-thesis?style=flat-square
 [ShevonKuan/SCUT-thesis/forks]: https://img.shields.io/github/forks/ShevonKuan/SCUT-thesis?style=flat-square
 [ShevonKuan/SCUT-thesis/last-commit]: https://img.shields.io/github/last-commit/ShevonKuan/SCUT-thesis?style=flat-square
-[hnuthesis/hnuthesis]: https://github.com/hnuthesis/hnuthesis
-[hnuthesis/hnuthesis/stars]: https://img.shields.io/github/stars/hnuthesis/hnuthesis?style=flat-square
-[hnuthesis/hnuthesis/forks]: https://img.shields.io/github/forks/hnuthesis/hnuthesis?style=flat-square
-[hnuthesis/hnuthesis/last-commit]: https://img.shields.io/github/last-commit/hnuthesis/hnuthesis?style=flat-square
 [tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template]: https://github.com/tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template
 [tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template/stars]: https://img.shields.io/github/stars/tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template?style=flat-square
 [tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template/forks]: https://img.shields.io/github/forks/tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template?style=flat-square
 [tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template/last-commit]: https://img.shields.io/github/last-commit/tianhaoo/Soochow-University-Thesis-Overleaf-LaTeX-Template?style=flat-square
-[F5Soft/xmu-template]: https://github.com/F5Soft/xmu-template
-[F5Soft/xmu-template/stars]: https://img.shields.io/github/stars/F5Soft/xmu-template?style=flat-square
-[F5Soft/xmu-template/forks]: https://img.shields.io/github/forks/F5Soft/xmu-template?style=flat-square
-[F5Soft/xmu-template/last-commit]: https://img.shields.io/github/last-commit/F5Soft/xmu-template?style=flat-square
+[hnuthesis/hnuthesis]: https://github.com/hnuthesis/hnuthesis
+[hnuthesis/hnuthesis/stars]: https://img.shields.io/github/stars/hnuthesis/hnuthesis?style=flat-square
+[hnuthesis/hnuthesis/forks]: https://img.shields.io/github/forks/hnuthesis/hnuthesis?style=flat-square
+[hnuthesis/hnuthesis/last-commit]: https://img.shields.io/github/last-commit/hnuthesis/hnuthesis?style=flat-square
 [cnDelbert/SDU_thesis_template_for_postgraduate]: https://github.com/cnDelbert/SDU_thesis_template_for_postgraduate
 [cnDelbert/SDU_thesis_template_for_postgraduate/stars]: https://img.shields.io/github/stars/cnDelbert/SDU_thesis_template_for_postgraduate?style=flat-square
 [cnDelbert/SDU_thesis_template_for_postgraduate/forks]: https://img.shields.io/github/forks/cnDelbert/SDU_thesis_template_for_postgraduate?style=flat-square
 [cnDelbert/SDU_thesis_template_for_postgraduate/last-commit]: https://img.shields.io/github/last-commit/cnDelbert/SDU_thesis_template_for_postgraduate?style=flat-square
-[ZebinWang/ructhesis]: https://github.com/ZebinWang/ructhesis
-[ZebinWang/ructhesis/stars]: https://img.shields.io/github/stars/ZebinWang/ructhesis?style=flat-square
-[ZebinWang/ructhesis/forks]: https://img.shields.io/github/forks/ZebinWang/ructhesis?style=flat-square
-[ZebinWang/ructhesis/last-commit]: https://img.shields.io/github/last-commit/ZebinWang/ructhesis?style=flat-square
+[F5Soft/xmu-template]: https://github.com/F5Soft/xmu-template
+[F5Soft/xmu-template/stars]: https://img.shields.io/github/stars/F5Soft/xmu-template?style=flat-square
+[F5Soft/xmu-template/forks]: https://img.shields.io/github/forks/F5Soft/xmu-template?style=flat-square
+[F5Soft/xmu-template/last-commit]: https://img.shields.io/github/last-commit/F5Soft/xmu-template?style=flat-square
 [seuthesis-word/seuthesis-word.github.io]: https://github.com/seuthesis-word/seuthesis-word.github.io
 [seuthesis-word/seuthesis-word.github.io/stars]: https://img.shields.io/github/stars/seuthesis-word/seuthesis-word.github.io?style=flat-square
 [seuthesis-word/seuthesis-word.github.io/forks]: https://img.shields.io/github/forks/seuthesis-word/seuthesis-word.github.io?style=flat-square
 [seuthesis-word/seuthesis-word.github.io/last-commit]: https://img.shields.io/github/last-commit/seuthesis-word/seuthesis-word.github.io?style=flat-square
-[sokolovgit/kpi-thesis]: https://github.com/sokolovgit/kpi-thesis
-[sokolovgit/kpi-thesis/stars]: https://img.shields.io/github/stars/sokolovgit/kpi-thesis?style=flat-square
-[sokolovgit/kpi-thesis/forks]: https://img.shields.io/github/forks/sokolovgit/kpi-thesis?style=flat-square
-[sokolovgit/kpi-thesis/last-commit]: https://img.shields.io/github/last-commit/sokolovgit/kpi-thesis?style=flat-square
 [JiayiYan2001/modern-npu-thesis]: https://github.com/JiayiYan2001/modern-npu-thesis
 [JiayiYan2001/modern-npu-thesis/stars]: https://img.shields.io/github/stars/JiayiYan2001/modern-npu-thesis?style=flat-square
 [JiayiYan2001/modern-npu-thesis/forks]: https://img.shields.io/github/forks/JiayiYan2001/modern-npu-thesis?style=flat-square
@@ -665,18 +656,30 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [YanMing-lxb/GUET_Thesis_LaTeX/stars]: https://img.shields.io/github/stars/YanMing-lxb/GUET_Thesis_LaTeX?style=flat-square
 [YanMing-lxb/GUET_Thesis_LaTeX/forks]: https://img.shields.io/github/forks/YanMing-lxb/GUET_Thesis_LaTeX?style=flat-square
 [YanMing-lxb/GUET_Thesis_LaTeX/last-commit]: https://img.shields.io/github/last-commit/YanMing-lxb/GUET_Thesis_LaTeX?style=flat-square
+[ZebinWang/ructhesis]: https://github.com/ZebinWang/ructhesis
+[ZebinWang/ructhesis/stars]: https://img.shields.io/github/stars/ZebinWang/ructhesis?style=flat-square
+[ZebinWang/ructhesis/forks]: https://img.shields.io/github/forks/ZebinWang/ructhesis?style=flat-square
+[ZebinWang/ructhesis/last-commit]: https://img.shields.io/github/last-commit/ZebinWang/ructhesis?style=flat-square
+[sokolovgit/kpi-thesis]: https://github.com/sokolovgit/kpi-thesis
+[sokolovgit/kpi-thesis/stars]: https://img.shields.io/github/stars/sokolovgit/kpi-thesis?style=flat-square
+[sokolovgit/kpi-thesis/forks]: https://img.shields.io/github/forks/sokolovgit/kpi-thesis?style=flat-square
+[sokolovgit/kpi-thesis/last-commit]: https://img.shields.io/github/last-commit/sokolovgit/kpi-thesis?style=flat-square
 [BlueFisher/shuthesis]: https://github.com/BlueFisher/shuthesis
 [BlueFisher/shuthesis/stars]: https://img.shields.io/github/stars/BlueFisher/shuthesis?style=flat-square
 [BlueFisher/shuthesis/forks]: https://img.shields.io/github/forks/BlueFisher/shuthesis?style=flat-square
 [BlueFisher/shuthesis/last-commit]: https://img.shields.io/github/last-commit/BlueFisher/shuthesis?style=flat-square
-[jonzhaocn/szu-thesis-master]: https://github.com/jonzhaocn/szu-thesis-master
-[jonzhaocn/szu-thesis-master/stars]: https://img.shields.io/github/stars/jonzhaocn/szu-thesis-master?style=flat-square
-[jonzhaocn/szu-thesis-master/forks]: https://img.shields.io/github/forks/jonzhaocn/szu-thesis-master?style=flat-square
-[jonzhaocn/szu-thesis-master/last-commit]: https://img.shields.io/github/last-commit/jonzhaocn/szu-thesis-master?style=flat-square
+[sci-m-wang/NEU-Thesis]: https://github.com/sci-m-wang/NEU-Thesis
+[sci-m-wang/NEU-Thesis/stars]: https://img.shields.io/github/stars/sci-m-wang/NEU-Thesis?style=flat-square
+[sci-m-wang/NEU-Thesis/forks]: https://img.shields.io/github/forks/sci-m-wang/NEU-Thesis?style=flat-square
+[sci-m-wang/NEU-Thesis/last-commit]: https://img.shields.io/github/last-commit/sci-m-wang/NEU-Thesis?style=flat-square
 [Tr0py/NKU-thesis-template-2020]: https://github.com/Tr0py/NKU-thesis-template-2020
 [Tr0py/NKU-thesis-template-2020/stars]: https://img.shields.io/github/stars/Tr0py/NKU-thesis-template-2020?style=flat-square
 [Tr0py/NKU-thesis-template-2020/forks]: https://img.shields.io/github/forks/Tr0py/NKU-thesis-template-2020?style=flat-square
 [Tr0py/NKU-thesis-template-2020/last-commit]: https://img.shields.io/github/last-commit/Tr0py/NKU-thesis-template-2020?style=flat-square
+[jonzhaocn/szu-thesis-master]: https://github.com/jonzhaocn/szu-thesis-master
+[jonzhaocn/szu-thesis-master/stars]: https://img.shields.io/github/stars/jonzhaocn/szu-thesis-master?style=flat-square
+[jonzhaocn/szu-thesis-master/forks]: https://img.shields.io/github/forks/jonzhaocn/szu-thesis-master?style=flat-square
+[jonzhaocn/szu-thesis-master/last-commit]: https://img.shields.io/github/last-commit/jonzhaocn/szu-thesis-master?style=flat-square
 [ls1intum/thesis-template-typst]: https://github.com/ls1intum/thesis-template-typst
 [ls1intum/thesis-template-typst/stars]: https://img.shields.io/github/stars/ls1intum/thesis-template-typst?style=flat-square
 [ls1intum/thesis-template-typst/forks]: https://img.shields.io/github/forks/ls1intum/thesis-template-typst?style=flat-square
@@ -685,10 +688,6 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [streamjoin/nusthesis/stars]: https://img.shields.io/github/stars/streamjoin/nusthesis?style=flat-square
 [streamjoin/nusthesis/forks]: https://img.shields.io/github/forks/streamjoin/nusthesis?style=flat-square
 [streamjoin/nusthesis/last-commit]: https://img.shields.io/github/last-commit/streamjoin/nusthesis?style=flat-square
-[sci-m-wang/NEU-Thesis]: https://github.com/sci-m-wang/NEU-Thesis
-[sci-m-wang/NEU-Thesis/stars]: https://img.shields.io/github/stars/sci-m-wang/NEU-Thesis?style=flat-square
-[sci-m-wang/NEU-Thesis/forks]: https://img.shields.io/github/forks/sci-m-wang/NEU-Thesis?style=flat-square
-[sci-m-wang/NEU-Thesis/last-commit]: https://img.shields.io/github/last-commit/sci-m-wang/NEU-Thesis?style=flat-square
 [lirundong/shtthesis]: https://github.com/lirundong/shtthesis
 [lirundong/shtthesis/stars]: https://img.shields.io/github/stars/lirundong/shtthesis?style=flat-square
 [lirundong/shtthesis/forks]: https://img.shields.io/github/forks/lirundong/shtthesis?style=flat-square
@@ -709,14 +708,14 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [Inventitech/phd-thesis-template/stars]: https://img.shields.io/github/stars/Inventitech/phd-thesis-template?style=flat-square
 [Inventitech/phd-thesis-template/forks]: https://img.shields.io/github/forks/Inventitech/phd-thesis-template?style=flat-square
 [Inventitech/phd-thesis-template/last-commit]: https://img.shields.io/github/last-commit/Inventitech/phd-thesis-template?style=flat-square
-[briandealwis/ubcdiss]: https://github.com/briandealwis/ubcdiss
-[briandealwis/ubcdiss/stars]: https://img.shields.io/github/stars/briandealwis/ubcdiss?style=flat-square
-[briandealwis/ubcdiss/forks]: https://img.shields.io/github/forks/briandealwis/ubcdiss?style=flat-square
-[briandealwis/ubcdiss/last-commit]: https://img.shields.io/github/last-commit/briandealwis/ubcdiss?style=flat-square
 [shuosc/SHU-Bachelor-Thesis-Typst]: https://github.com/shuosc/SHU-Bachelor-Thesis-Typst
 [shuosc/SHU-Bachelor-Thesis-Typst/stars]: https://img.shields.io/github/stars/shuosc/SHU-Bachelor-Thesis-Typst?style=flat-square
 [shuosc/SHU-Bachelor-Thesis-Typst/forks]: https://img.shields.io/github/forks/shuosc/SHU-Bachelor-Thesis-Typst?style=flat-square
 [shuosc/SHU-Bachelor-Thesis-Typst/last-commit]: https://img.shields.io/github/last-commit/shuosc/SHU-Bachelor-Thesis-Typst?style=flat-square
+[briandealwis/ubcdiss]: https://github.com/briandealwis/ubcdiss
+[briandealwis/ubcdiss/stars]: https://img.shields.io/github/stars/briandealwis/ubcdiss?style=flat-square
+[briandealwis/ubcdiss/forks]: https://img.shields.io/github/forks/briandealwis/ubcdiss?style=flat-square
+[briandealwis/ubcdiss/last-commit]: https://img.shields.io/github/last-commit/briandealwis/ubcdiss?style=flat-square
 [summitgao/OUC-LaTex-bachelor]: https://github.com/summitgao/OUC-LaTex-bachelor
 [summitgao/OUC-LaTex-bachelor/stars]: https://img.shields.io/github/stars/summitgao/OUC-LaTex-bachelor?style=flat-square
 [summitgao/OUC-LaTex-bachelor/forks]: https://img.shields.io/github/forks/summitgao/OUC-LaTex-bachelor?style=flat-square
@@ -729,14 +728,14 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [mirea-ninja/Latex-Template-for-Report-Diploma-Thesis/stars]: https://img.shields.io/github/stars/mirea-ninja/Latex-Template-for-Report-Diploma-Thesis?style=flat-square
 [mirea-ninja/Latex-Template-for-Report-Diploma-Thesis/forks]: https://img.shields.io/github/forks/mirea-ninja/Latex-Template-for-Report-Diploma-Thesis?style=flat-square
 [mirea-ninja/Latex-Template-for-Report-Diploma-Thesis/last-commit]: https://img.shields.io/github/last-commit/mirea-ninja/Latex-Template-for-Report-Diploma-Thesis?style=flat-square
-[akira-okumura/MasterThesisTemplate]: https://github.com/akira-okumura/MasterThesisTemplate
-[akira-okumura/MasterThesisTemplate/stars]: https://img.shields.io/github/stars/akira-okumura/MasterThesisTemplate?style=flat-square
-[akira-okumura/MasterThesisTemplate/forks]: https://img.shields.io/github/forks/akira-okumura/MasterThesisTemplate?style=flat-square
-[akira-okumura/MasterThesisTemplate/last-commit]: https://img.shields.io/github/last-commit/akira-okumura/MasterThesisTemplate?style=flat-square
 [xelmirage/pku_thesis_docx]: https://github.com/xelmirage/pku_thesis_docx
 [xelmirage/pku_thesis_docx/stars]: https://img.shields.io/github/stars/xelmirage/pku_thesis_docx?style=flat-square
 [xelmirage/pku_thesis_docx/forks]: https://img.shields.io/github/forks/xelmirage/pku_thesis_docx?style=flat-square
 [xelmirage/pku_thesis_docx/last-commit]: https://img.shields.io/github/last-commit/xelmirage/pku_thesis_docx?style=flat-square
+[akira-okumura/MasterThesisTemplate]: https://github.com/akira-okumura/MasterThesisTemplate
+[akira-okumura/MasterThesisTemplate/stars]: https://img.shields.io/github/stars/akira-okumura/MasterThesisTemplate?style=flat-square
+[akira-okumura/MasterThesisTemplate/forks]: https://img.shields.io/github/forks/akira-okumura/MasterThesisTemplate?style=flat-square
+[akira-okumura/MasterThesisTemplate/last-commit]: https://img.shields.io/github/last-commit/akira-okumura/MasterThesisTemplate?style=flat-square
 [COPCSE-NTNU/thesis-NTNU]: https://github.com/COPCSE-NTNU/thesis-NTNU
 [COPCSE-NTNU/thesis-NTNU/stars]: https://img.shields.io/github/stars/COPCSE-NTNU/thesis-NTNU?style=flat-square
 [COPCSE-NTNU/thesis-NTNU/forks]: https://img.shields.io/github/forks/COPCSE-NTNU/thesis-NTNU?style=flat-square
@@ -793,6 +792,10 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [QQKdeGit/bupt-typst/stars]: https://img.shields.io/github/stars/QQKdeGit/bupt-typst?style=flat-square
 [QQKdeGit/bupt-typst/forks]: https://img.shields.io/github/forks/QQKdeGit/bupt-typst?style=flat-square
 [QQKdeGit/bupt-typst/last-commit]: https://img.shields.io/github/last-commit/QQKdeGit/bupt-typst?style=flat-square
+[yzbrlan/fudan-thesis-latex-template]: https://github.com/yzbrlan/fudan-thesis-latex-template
+[yzbrlan/fudan-thesis-latex-template/stars]: https://img.shields.io/github/stars/yzbrlan/fudan-thesis-latex-template?style=flat-square
+[yzbrlan/fudan-thesis-latex-template/forks]: https://img.shields.io/github/forks/yzbrlan/fudan-thesis-latex-template?style=flat-square
+[yzbrlan/fudan-thesis-latex-template/last-commit]: https://img.shields.io/github/last-commit/yzbrlan/fudan-thesis-latex-template?style=flat-square
 [SZTU-ACM/SZTU-Thesis]: https://github.com/SZTU-ACM/SZTU-Thesis
 [SZTU-ACM/SZTU-Thesis/stars]: https://img.shields.io/github/stars/SZTU-ACM/SZTU-Thesis?style=flat-square
 [SZTU-ACM/SZTU-Thesis/forks]: https://img.shields.io/github/forks/SZTU-ACM/SZTU-Thesis?style=flat-square
@@ -801,14 +804,14 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [sikouhjw/gdutthesis-Word/stars]: https://img.shields.io/github/stars/sikouhjw/gdutthesis-Word?style=flat-square
 [sikouhjw/gdutthesis-Word/forks]: https://img.shields.io/github/forks/sikouhjw/gdutthesis-Word?style=flat-square
 [sikouhjw/gdutthesis-Word/last-commit]: https://img.shields.io/github/last-commit/sikouhjw/gdutthesis-Word?style=flat-square
-[yzbrlan/fudan-thesis-latex-template]: https://github.com/yzbrlan/fudan-thesis-latex-template
-[yzbrlan/fudan-thesis-latex-template/stars]: https://img.shields.io/github/stars/yzbrlan/fudan-thesis-latex-template?style=flat-square
-[yzbrlan/fudan-thesis-latex-template/forks]: https://img.shields.io/github/forks/yzbrlan/fudan-thesis-latex-template?style=flat-square
-[yzbrlan/fudan-thesis-latex-template/last-commit]: https://img.shields.io/github/last-commit/yzbrlan/fudan-thesis-latex-template?style=flat-square
 [haimingz/tjuthesis]: https://github.com/haimingz/tjuthesis
 [haimingz/tjuthesis/stars]: https://img.shields.io/github/stars/haimingz/tjuthesis?style=flat-square
 [haimingz/tjuthesis/forks]: https://img.shields.io/github/forks/haimingz/tjuthesis?style=flat-square
 [haimingz/tjuthesis/last-commit]: https://img.shields.io/github/last-commit/haimingz/tjuthesis?style=flat-square
+[alumik/nkthesis]: https://github.com/alumik/nkthesis
+[alumik/nkthesis/stars]: https://img.shields.io/github/stars/alumik/nkthesis?style=flat-square
+[alumik/nkthesis/forks]: https://img.shields.io/github/forks/alumik/nkthesis?style=flat-square
+[alumik/nkthesis/last-commit]: https://img.shields.io/github/last-commit/alumik/nkthesis?style=flat-square
 [neumason/DLNU]: https://github.com/neumason/DLNU
 [neumason/DLNU/stars]: https://img.shields.io/github/stars/neumason/DLNU?style=flat-square
 [neumason/DLNU/forks]: https://img.shields.io/github/forks/neumason/DLNU?style=flat-square
@@ -825,10 +828,6 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [yl3dy/mipt-thesis/stars]: https://img.shields.io/github/stars/yl3dy/mipt-thesis?style=flat-square
 [yl3dy/mipt-thesis/forks]: https://img.shields.io/github/forks/yl3dy/mipt-thesis?style=flat-square
 [yl3dy/mipt-thesis/last-commit]: https://img.shields.io/github/last-commit/yl3dy/mipt-thesis?style=flat-square
-[sjtug/modern-sjtu-thesis]: https://github.com/sjtug/modern-sjtu-thesis
-[sjtug/modern-sjtu-thesis/stars]: https://img.shields.io/github/stars/sjtug/modern-sjtu-thesis?style=flat-square
-[sjtug/modern-sjtu-thesis/forks]: https://img.shields.io/github/forks/sjtug/modern-sjtu-thesis?style=flat-square
-[sjtug/modern-sjtu-thesis/last-commit]: https://img.shields.io/github/last-commit/sjtug/modern-sjtu-thesis?style=flat-square
 [Koyamin/ecnuthesis]: https://github.com/Koyamin/ecnuthesis
 [Koyamin/ecnuthesis/stars]: https://img.shields.io/github/stars/Koyamin/ecnuthesis?style=flat-square
 [Koyamin/ecnuthesis/forks]: https://img.shields.io/github/forks/Koyamin/ecnuthesis?style=flat-square
@@ -837,14 +836,14 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [Hubert9982/typst_xdutemplate/stars]: https://img.shields.io/github/stars/Hubert9982/typst_xdutemplate?style=flat-square
 [Hubert9982/typst_xdutemplate/forks]: https://img.shields.io/github/forks/Hubert9982/typst_xdutemplate?style=flat-square
 [Hubert9982/typst_xdutemplate/last-commit]: https://img.shields.io/github/last-commit/Hubert9982/typst_xdutemplate?style=flat-square
+[sjtug/modern-sjtu-thesis]: https://github.com/sjtug/modern-sjtu-thesis
+[sjtug/modern-sjtu-thesis/stars]: https://img.shields.io/github/stars/sjtug/modern-sjtu-thesis?style=flat-square
+[sjtug/modern-sjtu-thesis/forks]: https://img.shields.io/github/forks/sjtug/modern-sjtu-thesis?style=flat-square
+[sjtug/modern-sjtu-thesis/last-commit]: https://img.shields.io/github/last-commit/sjtug/modern-sjtu-thesis?style=flat-square
 [summitgao/OUC-LaTex-master]: https://github.com/summitgao/OUC-LaTex-master
 [summitgao/OUC-LaTex-master/stars]: https://img.shields.io/github/stars/summitgao/OUC-LaTex-master?style=flat-square
 [summitgao/OUC-LaTex-master/forks]: https://img.shields.io/github/forks/summitgao/OUC-LaTex-master?style=flat-square
 [summitgao/OUC-LaTex-master/last-commit]: https://img.shields.io/github/last-commit/summitgao/OUC-LaTex-master?style=flat-square
-[alumik/nkthesis]: https://github.com/alumik/nkthesis
-[alumik/nkthesis/stars]: https://img.shields.io/github/stars/alumik/nkthesis?style=flat-square
-[alumik/nkthesis/forks]: https://img.shields.io/github/forks/alumik/nkthesis?style=flat-square
-[alumik/nkthesis/last-commit]: https://img.shields.io/github/last-commit/alumik/nkthesis?style=flat-square
 [jessexknight/ut-thesis]: https://github.com/jessexknight/ut-thesis
 [jessexknight/ut-thesis/stars]: https://img.shields.io/github/stars/jessexknight/ut-thesis?style=flat-square
 [jessexknight/ut-thesis/forks]: https://img.shields.io/github/forks/jessexknight/ut-thesis?style=flat-square
@@ -869,22 +868,18 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [XayahSuSuSu/Latex-HNUThesisTemplate/stars]: https://img.shields.io/github/stars/XayahSuSuSu/Latex-HNUThesisTemplate?style=flat-square
 [XayahSuSuSu/Latex-HNUThesisTemplate/forks]: https://img.shields.io/github/forks/XayahSuSuSu/Latex-HNUThesisTemplate?style=flat-square
 [XayahSuSuSu/Latex-HNUThesisTemplate/last-commit]: https://img.shields.io/github/last-commit/XayahSuSuSu/Latex-HNUThesisTemplate?style=flat-square
-[maxuewei2/JLUThesis2020]: https://github.com/maxuewei2/JLUThesis2020
-[maxuewei2/JLUThesis2020/stars]: https://img.shields.io/github/stars/maxuewei2/JLUThesis2020?style=flat-square
-[maxuewei2/JLUThesis2020/forks]: https://img.shields.io/github/forks/maxuewei2/JLUThesis2020?style=flat-square
-[maxuewei2/JLUThesis2020/last-commit]: https://img.shields.io/github/last-commit/maxuewei2/JLUThesis2020?style=flat-square
 [Sophie10001b/swjtuThesisV3.0]: https://github.com/Sophie10001b/swjtuThesisV3.0
 [Sophie10001b/swjtuThesisV3.0/stars]: https://img.shields.io/github/stars/Sophie10001b/swjtuThesisV3.0?style=flat-square
 [Sophie10001b/swjtuThesisV3.0/forks]: https://img.shields.io/github/forks/Sophie10001b/swjtuThesisV3.0?style=flat-square
 [Sophie10001b/swjtuThesisV3.0/last-commit]: https://img.shields.io/github/last-commit/Sophie10001b/swjtuThesisV3.0?style=flat-square
+[maxuewei2/JLUThesis2020]: https://github.com/maxuewei2/JLUThesis2020
+[maxuewei2/JLUThesis2020/stars]: https://img.shields.io/github/stars/maxuewei2/JLUThesis2020?style=flat-square
+[maxuewei2/JLUThesis2020/forks]: https://img.shields.io/github/forks/maxuewei2/JLUThesis2020?style=flat-square
+[maxuewei2/JLUThesis2020/last-commit]: https://img.shields.io/github/last-commit/maxuewei2/JLUThesis2020?style=flat-square
 [TJ-CSCCG/Tongji-Beamer]: https://github.com/TJ-CSCCG/Tongji-Beamer
 [TJ-CSCCG/Tongji-Beamer/stars]: https://img.shields.io/github/stars/TJ-CSCCG/Tongji-Beamer?style=flat-square
 [TJ-CSCCG/Tongji-Beamer/forks]: https://img.shields.io/github/forks/TJ-CSCCG/Tongji-Beamer?style=flat-square
 [TJ-CSCCG/Tongji-Beamer/last-commit]: https://img.shields.io/github/last-commit/TJ-CSCCG/Tongji-Beamer?style=flat-square
-[jp-um/university_of_malta_LaTeX_dissertation_template]: https://github.com/jp-um/university_of_malta_LaTeX_dissertation_template
-[jp-um/university_of_malta_LaTeX_dissertation_template/stars]: https://img.shields.io/github/stars/jp-um/university_of_malta_LaTeX_dissertation_template?style=flat-square
-[jp-um/university_of_malta_LaTeX_dissertation_template/forks]: https://img.shields.io/github/forks/jp-um/university_of_malta_LaTeX_dissertation_template?style=flat-square
-[jp-um/university_of_malta_LaTeX_dissertation_template/last-commit]: https://img.shields.io/github/last-commit/jp-um/university_of_malta_LaTeX_dissertation_template?style=flat-square
 [caowenhan/hhuthesis]: https://github.com/caowenhan/hhuthesis
 [caowenhan/hhuthesis/stars]: https://img.shields.io/github/stars/caowenhan/hhuthesis?style=flat-square
 [caowenhan/hhuthesis/forks]: https://img.shields.io/github/forks/caowenhan/hhuthesis?style=flat-square
@@ -893,10 +888,18 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [SunnyHaze/scu-thesis-template/stars]: https://img.shields.io/github/stars/SunnyHaze/scu-thesis-template?style=flat-square
 [SunnyHaze/scu-thesis-template/forks]: https://img.shields.io/github/forks/SunnyHaze/scu-thesis-template?style=flat-square
 [SunnyHaze/scu-thesis-template/last-commit]: https://img.shields.io/github/last-commit/SunnyHaze/scu-thesis-template?style=flat-square
+[jp-um/university_of_malta_LaTeX_dissertation_template]: https://github.com/jp-um/university_of_malta_LaTeX_dissertation_template
+[jp-um/university_of_malta_LaTeX_dissertation_template/stars]: https://img.shields.io/github/stars/jp-um/university_of_malta_LaTeX_dissertation_template?style=flat-square
+[jp-um/university_of_malta_LaTeX_dissertation_template/forks]: https://img.shields.io/github/forks/jp-um/university_of_malta_LaTeX_dissertation_template?style=flat-square
+[jp-um/university_of_malta_LaTeX_dissertation_template/last-commit]: https://img.shields.io/github/last-commit/jp-um/university_of_malta_LaTeX_dissertation_template?style=flat-square
 [neardws/My-Doctoral-Dissertation]: https://github.com/neardws/My-Doctoral-Dissertation
 [neardws/My-Doctoral-Dissertation/stars]: https://img.shields.io/github/stars/neardws/My-Doctoral-Dissertation?style=flat-square
 [neardws/My-Doctoral-Dissertation/forks]: https://img.shields.io/github/forks/neardws/My-Doctoral-Dissertation?style=flat-square
 [neardws/My-Doctoral-Dissertation/last-commit]: https://img.shields.io/github/last-commit/neardws/My-Doctoral-Dissertation?style=flat-square
+[sakronos/NUIST_Bachelor_Thesis_LaTeX_Template]: https://github.com/sakronos/NUIST_Bachelor_Thesis_LaTeX_Template
+[sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/stars]: https://img.shields.io/github/stars/sakronos/NUIST_Bachelor_Thesis_LaTeX_Template?style=flat-square
+[sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/forks]: https://img.shields.io/github/forks/sakronos/NUIST_Bachelor_Thesis_LaTeX_Template?style=flat-square
+[sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/last-commit]: https://img.shields.io/github/last-commit/sakronos/NUIST_Bachelor_Thesis_LaTeX_Template?style=flat-square
 [Latiyas/JNUThesis]: https://github.com/Latiyas/JNUThesis
 [Latiyas/JNUThesis/stars]: https://img.shields.io/github/stars/Latiyas/JNUThesis?style=flat-square
 [Latiyas/JNUThesis/forks]: https://img.shields.io/github/forks/Latiyas/JNUThesis?style=flat-square
@@ -917,10 +920,6 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [lihanshu/NWPU-Thesis-Template/stars]: https://img.shields.io/github/stars/lihanshu/NWPU-Thesis-Template?style=flat-square
 [lihanshu/NWPU-Thesis-Template/forks]: https://img.shields.io/github/forks/lihanshu/NWPU-Thesis-Template?style=flat-square
 [lihanshu/NWPU-Thesis-Template/last-commit]: https://img.shields.io/github/last-commit/lihanshu/NWPU-Thesis-Template?style=flat-square
-[sakronos/NUIST_Bachelor_Thesis_LaTeX_Template]: https://github.com/sakronos/NUIST_Bachelor_Thesis_LaTeX_Template
-[sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/stars]: https://img.shields.io/github/stars/sakronos/NUIST_Bachelor_Thesis_LaTeX_Template?style=flat-square
-[sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/forks]: https://img.shields.io/github/forks/sakronos/NUIST_Bachelor_Thesis_LaTeX_Template?style=flat-square
-[sakronos/NUIST_Bachelor_Thesis_LaTeX_Template/last-commit]: https://img.shields.io/github/last-commit/sakronos/NUIST_Bachelor_Thesis_LaTeX_Template?style=flat-square
 [ucsd-thesis/ucsd-thesis]: https://github.com/ucsd-thesis/ucsd-thesis
 [ucsd-thesis/ucsd-thesis/stars]: https://img.shields.io/github/stars/ucsd-thesis/ucsd-thesis?style=flat-square
 [ucsd-thesis/ucsd-thesis/forks]: https://img.shields.io/github/forks/ucsd-thesis/ucsd-thesis?style=flat-square
@@ -949,10 +948,6 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [ondes/Template-Latex-ITU-Thesis/stars]: https://img.shields.io/github/stars/ondes/Template-Latex-ITU-Thesis?style=flat-square
 [ondes/Template-Latex-ITU-Thesis/forks]: https://img.shields.io/github/forks/ondes/Template-Latex-ITU-Thesis?style=flat-square
 [ondes/Template-Latex-ITU-Thesis/last-commit]: https://img.shields.io/github/last-commit/ondes/Template-Latex-ITU-Thesis?style=flat-square
-[robjhyndman/MonashThesis]: https://github.com/robjhyndman/MonashThesis
-[robjhyndman/MonashThesis/stars]: https://img.shields.io/github/stars/robjhyndman/MonashThesis?style=flat-square
-[robjhyndman/MonashThesis/forks]: https://img.shields.io/github/forks/robjhyndman/MonashThesis?style=flat-square
-[robjhyndman/MonashThesis/last-commit]: https://img.shields.io/github/last-commit/robjhyndman/MonashThesis?style=flat-square
 [markushaug/iu-latex-template]: https://github.com/markushaug/iu-latex-template
 [markushaug/iu-latex-template/stars]: https://img.shields.io/github/stars/markushaug/iu-latex-template?style=flat-square
 [markushaug/iu-latex-template/forks]: https://img.shields.io/github/forks/markushaug/iu-latex-template?style=flat-square
@@ -1009,6 +1004,10 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [hitszosa/universal-hit-thesis/stars]: https://img.shields.io/github/stars/hitszosa/universal-hit-thesis?style=flat-square
 [hitszosa/universal-hit-thesis/forks]: https://img.shields.io/github/forks/hitszosa/universal-hit-thesis?style=flat-square
 [hitszosa/universal-hit-thesis/last-commit]: https://img.shields.io/github/last-commit/hitszosa/universal-hit-thesis?style=flat-square
+[coding-tan/CQUPTtex]: https://github.com/coding-tan/CQUPTtex
+[coding-tan/CQUPTtex/stars]: https://img.shields.io/github/stars/coding-tan/CQUPTtex?style=flat-square
+[coding-tan/CQUPTtex/forks]: https://img.shields.io/github/forks/coding-tan/CQUPTtex?style=flat-square
+[coding-tan/CQUPTtex/last-commit]: https://img.shields.io/github/last-commit/coding-tan/CQUPTtex?style=flat-square
 [FrankSFLYS/usstthesis]: https://github.com/FrankSFLYS/usstthesis
 [FrankSFLYS/usstthesis/stars]: https://img.shields.io/github/stars/FrankSFLYS/usstthesis?style=flat-square
 [FrankSFLYS/usstthesis/forks]: https://img.shields.io/github/forks/FrankSFLYS/usstthesis?style=flat-square
@@ -1021,10 +1020,6 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [Jeff-Hugh/USTBThesis/stars]: https://img.shields.io/github/stars/Jeff-Hugh/USTBThesis?style=flat-square
 [Jeff-Hugh/USTBThesis/forks]: https://img.shields.io/github/forks/Jeff-Hugh/USTBThesis?style=flat-square
 [Jeff-Hugh/USTBThesis/last-commit]: https://img.shields.io/github/last-commit/Jeff-Hugh/USTBThesis?style=flat-square
-[coding-tan/CQUPTtex]: https://github.com/coding-tan/CQUPTtex
-[coding-tan/CQUPTtex/stars]: https://img.shields.io/github/stars/coding-tan/CQUPTtex?style=flat-square
-[coding-tan/CQUPTtex/forks]: https://img.shields.io/github/forks/coding-tan/CQUPTtex?style=flat-square
-[coding-tan/CQUPTtex/last-commit]: https://img.shields.io/github/last-commit/coding-tan/CQUPTtex?style=flat-square
 [doem97/NTU-EEE-MSc-Dissertation-Template]: https://github.com/doem97/NTU-EEE-MSc-Dissertation-Template
 [doem97/NTU-EEE-MSc-Dissertation-Template/stars]: https://img.shields.io/github/stars/doem97/NTU-EEE-MSc-Dissertation-Template?style=flat-square
 [doem97/NTU-EEE-MSc-Dissertation-Template/forks]: https://img.shields.io/github/forks/doem97/NTU-EEE-MSc-Dissertation-Template?style=flat-square
@@ -1061,30 +1056,30 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [howardlau1999/sysu-thesis-typst/stars]: https://img.shields.io/github/stars/howardlau1999/sysu-thesis-typst?style=flat-square
 [howardlau1999/sysu-thesis-typst/forks]: https://img.shields.io/github/forks/howardlau1999/sysu-thesis-typst?style=flat-square
 [howardlau1999/sysu-thesis-typst/last-commit]: https://img.shields.io/github/last-commit/howardlau1999/sysu-thesis-typst?style=flat-square
-[egraff/uit-thesis]: https://github.com/egraff/uit-thesis
-[egraff/uit-thesis/stars]: https://img.shields.io/github/stars/egraff/uit-thesis?style=flat-square
-[egraff/uit-thesis/forks]: https://img.shields.io/github/forks/egraff/uit-thesis?style=flat-square
-[egraff/uit-thesis/last-commit]: https://img.shields.io/github/last-commit/egraff/uit-thesis?style=flat-square
-[paulzhn/bjtu-bachelor-thesis]: https://github.com/paulzhn/bjtu-bachelor-thesis
-[paulzhn/bjtu-bachelor-thesis/stars]: https://img.shields.io/github/stars/paulzhn/bjtu-bachelor-thesis?style=flat-square
-[paulzhn/bjtu-bachelor-thesis/forks]: https://img.shields.io/github/forks/paulzhn/bjtu-bachelor-thesis?style=flat-square
-[paulzhn/bjtu-bachelor-thesis/last-commit]: https://img.shields.io/github/last-commit/paulzhn/bjtu-bachelor-thesis?style=flat-square
-[the-ccsn/BUCTthesis]: https://github.com/the-ccsn/BUCTthesis
-[the-ccsn/BUCTthesis/stars]: https://img.shields.io/github/stars/the-ccsn/BUCTthesis?style=flat-square
-[the-ccsn/BUCTthesis/forks]: https://img.shields.io/github/forks/the-ccsn/BUCTthesis?style=flat-square
-[the-ccsn/BUCTthesis/last-commit]: https://img.shields.io/github/last-commit/the-ccsn/BUCTthesis?style=flat-square
 [danielvartan/abnt]: https://github.com/danielvartan/abnt
 [danielvartan/abnt/stars]: https://img.shields.io/github/stars/danielvartan/abnt?style=flat-square
 [danielvartan/abnt/forks]: https://img.shields.io/github/forks/danielvartan/abnt?style=flat-square
 [danielvartan/abnt/last-commit]: https://img.shields.io/github/last-commit/danielvartan/abnt?style=flat-square
+[egraff/uit-thesis]: https://github.com/egraff/uit-thesis
+[egraff/uit-thesis/stars]: https://img.shields.io/github/stars/egraff/uit-thesis?style=flat-square
+[egraff/uit-thesis/forks]: https://img.shields.io/github/forks/egraff/uit-thesis?style=flat-square
+[egraff/uit-thesis/last-commit]: https://img.shields.io/github/last-commit/egraff/uit-thesis?style=flat-square
 [zjutjh/zjutthesis]: https://github.com/zjutjh/zjutthesis
 [zjutjh/zjutthesis/stars]: https://img.shields.io/github/stars/zjutjh/zjutthesis?style=flat-square
 [zjutjh/zjutthesis/forks]: https://img.shields.io/github/forks/zjutjh/zjutthesis?style=flat-square
 [zjutjh/zjutthesis/last-commit]: https://img.shields.io/github/last-commit/zjutjh/zjutthesis?style=flat-square
+[paulzhn/bjtu-bachelor-thesis]: https://github.com/paulzhn/bjtu-bachelor-thesis
+[paulzhn/bjtu-bachelor-thesis/stars]: https://img.shields.io/github/stars/paulzhn/bjtu-bachelor-thesis?style=flat-square
+[paulzhn/bjtu-bachelor-thesis/forks]: https://img.shields.io/github/forks/paulzhn/bjtu-bachelor-thesis?style=flat-square
+[paulzhn/bjtu-bachelor-thesis/last-commit]: https://img.shields.io/github/last-commit/paulzhn/bjtu-bachelor-thesis?style=flat-square
 [pasteller/njusttt]: https://github.com/pasteller/njusttt
 [pasteller/njusttt/stars]: https://img.shields.io/github/stars/pasteller/njusttt?style=flat-square
 [pasteller/njusttt/forks]: https://img.shields.io/github/forks/pasteller/njusttt?style=flat-square
 [pasteller/njusttt/last-commit]: https://img.shields.io/github/last-commit/pasteller/njusttt?style=flat-square
+[the-ccsn/BUCTthesis]: https://github.com/the-ccsn/BUCTthesis
+[the-ccsn/BUCTthesis/stars]: https://img.shields.io/github/stars/the-ccsn/BUCTthesis?style=flat-square
+[the-ccsn/BUCTthesis/forks]: https://img.shields.io/github/forks/the-ccsn/BUCTthesis?style=flat-square
+[the-ccsn/BUCTthesis/last-commit]: https://img.shields.io/github/last-commit/the-ccsn/BUCTthesis?style=flat-square
 [Po-haoHuang/nctu-thesis]: https://github.com/Po-haoHuang/nctu-thesis
 [Po-haoHuang/nctu-thesis/stars]: https://img.shields.io/github/stars/Po-haoHuang/nctu-thesis?style=flat-square
 [Po-haoHuang/nctu-thesis/forks]: https://img.shields.io/github/forks/Po-haoHuang/nctu-thesis?style=flat-square
@@ -1093,6 +1088,10 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [OChicken/SCUT-Bachelor-Thesis-Template/stars]: https://img.shields.io/github/stars/OChicken/SCUT-Bachelor-Thesis-Template?style=flat-square
 [OChicken/SCUT-Bachelor-Thesis-Template/forks]: https://img.shields.io/github/forks/OChicken/SCUT-Bachelor-Thesis-Template?style=flat-square
 [OChicken/SCUT-Bachelor-Thesis-Template/last-commit]: https://img.shields.io/github/last-commit/OChicken/SCUT-Bachelor-Thesis-Template?style=flat-square
+[sierxue/ThesisSWUFE]: https://github.com/sierxue/ThesisSWUFE
+[sierxue/ThesisSWUFE/stars]: https://img.shields.io/github/stars/sierxue/ThesisSWUFE?style=flat-square
+[sierxue/ThesisSWUFE/forks]: https://img.shields.io/github/forks/sierxue/ThesisSWUFE?style=flat-square
+[sierxue/ThesisSWUFE/last-commit]: https://img.shields.io/github/last-commit/sierxue/ThesisSWUFE?style=flat-square
 [agude/UMN-PhD-Thesis-Template]: https://github.com/agude/UMN-PhD-Thesis-Template
 [agude/UMN-PhD-Thesis-Template/stars]: https://img.shields.io/github/stars/agude/UMN-PhD-Thesis-Template?style=flat-square
 [agude/UMN-PhD-Thesis-Template/forks]: https://img.shields.io/github/forks/agude/UMN-PhD-Thesis-Template?style=flat-square
@@ -1101,10 +1100,6 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [xiaoleeza/chdthesis/stars]: https://img.shields.io/github/stars/xiaoleeza/chdthesis?style=flat-square
 [xiaoleeza/chdthesis/forks]: https://img.shields.io/github/forks/xiaoleeza/chdthesis?style=flat-square
 [xiaoleeza/chdthesis/last-commit]: https://img.shields.io/github/last-commit/xiaoleeza/chdthesis?style=flat-square
-[sierxue/ThesisSWUFE]: https://github.com/sierxue/ThesisSWUFE
-[sierxue/ThesisSWUFE/stars]: https://img.shields.io/github/stars/sierxue/ThesisSWUFE?style=flat-square
-[sierxue/ThesisSWUFE/forks]: https://img.shields.io/github/forks/sierxue/ThesisSWUFE?style=flat-square
-[sierxue/ThesisSWUFE/last-commit]: https://img.shields.io/github/last-commit/sierxue/ThesisSWUFE?style=flat-square
 [onlytailei/HKUST_latex_thesis_2019]: https://github.com/onlytailei/HKUST_latex_thesis_2019
 [onlytailei/HKUST_latex_thesis_2019/stars]: https://img.shields.io/github/stars/onlytailei/HKUST_latex_thesis_2019?style=flat-square
 [onlytailei/HKUST_latex_thesis_2019/forks]: https://img.shields.io/github/forks/onlytailei/HKUST_latex_thesis_2019?style=flat-square
@@ -1113,6 +1108,10 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [ytZhou/JNUMasterThesis/stars]: https://img.shields.io/github/stars/ytZhou/JNUMasterThesis?style=flat-square
 [ytZhou/JNUMasterThesis/forks]: https://img.shields.io/github/forks/ytZhou/JNUMasterThesis?style=flat-square
 [ytZhou/JNUMasterThesis/last-commit]: https://img.shields.io/github/last-commit/ytZhou/JNUMasterThesis?style=flat-square
+[ksiminski/polsl-aei-theses]: https://github.com/ksiminski/polsl-aei-theses
+[ksiminski/polsl-aei-theses/stars]: https://img.shields.io/github/stars/ksiminski/polsl-aei-theses?style=flat-square
+[ksiminski/polsl-aei-theses/forks]: https://img.shields.io/github/forks/ksiminski/polsl-aei-theses?style=flat-square
+[ksiminski/polsl-aei-theses/last-commit]: https://img.shields.io/github/last-commit/ksiminski/polsl-aei-theses?style=flat-square
 [MobtgZhang/sues-thesis]: https://github.com/MobtgZhang/sues-thesis
 [MobtgZhang/sues-thesis/stars]: https://img.shields.io/github/stars/MobtgZhang/sues-thesis?style=flat-square
 [MobtgZhang/sues-thesis/forks]: https://img.shields.io/github/forks/MobtgZhang/sues-thesis?style=flat-square
@@ -1125,10 +1124,6 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [jinyiliu/bnu-thesis-template/stars]: https://img.shields.io/github/stars/jinyiliu/bnu-thesis-template?style=flat-square
 [jinyiliu/bnu-thesis-template/forks]: https://img.shields.io/github/forks/jinyiliu/bnu-thesis-template?style=flat-square
 [jinyiliu/bnu-thesis-template/last-commit]: https://img.shields.io/github/last-commit/jinyiliu/bnu-thesis-template?style=flat-square
-[ksiminski/polsl-aei-theses]: https://github.com/ksiminski/polsl-aei-theses
-[ksiminski/polsl-aei-theses/stars]: https://img.shields.io/github/stars/ksiminski/polsl-aei-theses?style=flat-square
-[ksiminski/polsl-aei-theses/forks]: https://img.shields.io/github/forks/ksiminski/polsl-aei-theses?style=flat-square
-[ksiminski/polsl-aei-theses/last-commit]: https://img.shields.io/github/last-commit/ksiminski/polsl-aei-theses?style=flat-square
 [matteodelucchi/ZHAW_thesis-template]: https://github.com/matteodelucchi/ZHAW_thesis-template
 [matteodelucchi/ZHAW_thesis-template/stars]: https://img.shields.io/github/stars/matteodelucchi/ZHAW_thesis-template?style=flat-square
 [matteodelucchi/ZHAW_thesis-template/forks]: https://img.shields.io/github/forks/matteodelucchi/ZHAW_thesis-template?style=flat-square
@@ -1158,62 +1153,62 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 
 | University (College) | GitHub Repo | Statistics | Comment |
 | --- | --- | --- | --- |
-| **Résumé/CV Templates**<br>*简历模板* | [reactive-resume/reactive-resume] | ![46823][reactive-resume/reactive-resume/stars]<br>![5058][reactive-resume/reactive-resume/forks]<br>![2026-12-19][reactive-resume/reactive-resume/last-commit] | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! |
-| **Résumé/CV Templates**<br>*简历模板* | [posquit0/Awesome-CV] | ![29149][posquit0/Awesome-CV/stars]<br>![5277][posquit0/Awesome-CV/forks]<br>![2026-10-30][posquit0/Awesome-CV/last-commit] | :page_facing_up: Awesome CV is LaTeX template for your outstanding job application |
-| **Résumé/CV Templates**<br>*简历模板* | [rendercv/rendercv] | ![18174][rendercv/rendercv/stars]<br>![1409][rendercv/rendercv/forks]<br>![2026-12-14][rendercv/rendercv/last-commit] | Resume builder for academics and engineers |
-| **Résumé/CV Templates**<br>*简历模板* | [salomonelli/best-resume-ever] | ![16477][salomonelli/best-resume-ever/stars]<br>![2248][salomonelli/best-resume-ever/forks]<br>![2024-06-11][salomonelli/best-resume-ever/last-commit] | :necktie: :briefcase: Build fast :rocket: and easy multiple beautiful resumes and create your best CV ever! Made with Vue and LESS. |
-| **Résumé/CV Templates**<br>*简历模板* | [billryan/resume] | ![11620][billryan/resume/stars]<br>![2863][billryan/resume/forks]<br>![2024-03-15][billryan/resume/last-commit] | An elegant \\LaTeX\\ résumé template. 大陆镜像 https://gods.coding.net/p/resume/git |
-| **Résumé/CV Templates**<br>*简历模板* | [xitanggg/open-resume] | ![9030][xitanggg/open-resume/stars]<br>![1045][xitanggg/open-resume/forks]<br>![2024-10-29][xitanggg/open-resume/last-commit] | OpenResume is a powerful open-source resume builder and resume parser. https://open-resume.com/ |
-| **Résumé/CV Templates**<br>*简历模板* | [sb2nov/resume] | ![7108][sb2nov/resume/stars]<br>![1891][sb2nov/resume/forks]<br>![2026-05-17][sb2nov/resume/last-commit] | Software developer resume in Latex |
-| **Résumé/CV Templates**<br>*简历模板* | [BingyanStudio/LapisCV] | ![5176][BingyanStudio/LapisCV/stars]<br>![321][BingyanStudio/LapisCV/forks]<br>![2026-07-16][BingyanStudio/LapisCV/last-commit] | 📄 Easily create your resume with Markdown on VSCode / Typora / Obsidian |
-| **Résumé/CV Templates**<br>*简历模板* | [HugoBlox/hugo-theme-academic-cv] | ![5106][HugoBlox/hugo-theme-academic-cv/stars]<br>![6392][HugoBlox/hugo-theme-academic-cv/forks]<br>![2026-12-20][HugoBlox/hugo-theme-academic-cv/last-commit] | 🎓 Academic portfolio that boosts citations. AI generates pages, you own as Markdown. BibTeX auto-import, Jupyter, LaTeX, slides, visual block editor — free to host forever. 学术主页，AI 生成，Markdown 拥有 👇 |
-| **Résumé/CV Templates**<br>*简历模板* | [deedy/Deedy-Resume] | ![5068][deedy/Deedy-Resume/stars]<br>![1287][deedy/Deedy-Resume/forks]<br>![2022-09-18][deedy/Deedy-Resume/last-commit] | A one page , two asymmetric column resume template in XeTeX that caters to an undergraduate Computer Science student |
-| **Résumé/CV Templates**<br>*简历模板* | [jsonresume/resume-cli] | ![4700][jsonresume/resume-cli/stars]<br>![390][jsonresume/resume-cli/forks]<br>![2026-12-02][jsonresume/resume-cli/last-commit] | ![archived]<br>MOVED to jsonresume/jsonresume.org (packages/cli) — npm 'resume-cli' unchanged, revived for Node 18+ |
-| **Résumé/CV Templates**<br>*简历模板* | [hijiangtao/resume] | ![3812][hijiangtao/resume/stars]<br>![745][hijiangtao/resume/forks]<br>![2024-09-04][hijiangtao/resume/last-commit] | 个人中文简历 Latex 源码 https://hijiangtao.github.io/ |
-| **Résumé/CV Templates**<br>*简历模板* | [saadq/resumake.io] | ![3597][saadq/resumake.io/stars]<br>![521][saadq/resumake.io/forks]<br>![2026-11-15][saadq/resumake.io/last-commit] | 📝 A website for automatically generating elegant LaTeX resumes. |
-| **Résumé/CV Templates**<br>*简历模板* | [jankapunkt/latexcv] | ![3378][jankapunkt/latexcv/stars]<br>![635][jankapunkt/latexcv/forks]<br>![2026-10-30][jankapunkt/latexcv/last-commit] | :necktie: A collection of cv and resume templates written in LaTeX. Leave an issue if your language is not supported! |
-| **Résumé/CV Templates**<br>*简历模板* | [visiky/resume] | ![3246][visiky/resume/stars]<br>![772][visiky/resume/forks]<br>![2026-12-17][visiky/resume/last-commit] | 🚀 在线简历生成器 |
-| **Résumé/CV Templates**<br>*简历模板* | [jakegut/resume] | ![2830][jakegut/resume/stars]<br>![753][jakegut/resume/forks]<br>![2024-08-10][jakegut/resume/last-commit] | ![archived]<br>LaTeX template for my personal resume |
+| **Résumé/CV Templates**<br>*简历模板* | [reactive-resume/reactive-resume] | ![47070][reactive-resume/reactive-resume/stars]<br>![5084][reactive-resume/reactive-resume/forks]<br>![2026-12-29][reactive-resume/reactive-resume/last-commit] | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! |
+| **Résumé/CV Templates**<br>*简历模板* | [posquit0/Awesome-CV] | ![29163][posquit0/Awesome-CV/stars]<br>![5275][posquit0/Awesome-CV/forks]<br>![2026-10-30][posquit0/Awesome-CV/last-commit] | :page_facing_up: Awesome CV is LaTeX template for your outstanding job application |
+| **Résumé/CV Templates**<br>*简历模板* | [rendercv/rendercv] | ![18194][rendercv/rendercv/stars]<br>![1410][rendercv/rendercv/forks]<br>![2026-12-14][rendercv/rendercv/last-commit] | Resume builder for academics and engineers |
+| **Résumé/CV Templates**<br>*简历模板* | [salomonelli/best-resume-ever] | ![16472][salomonelli/best-resume-ever/stars]<br>![2249][salomonelli/best-resume-ever/forks]<br>![2024-06-11][salomonelli/best-resume-ever/last-commit] | :necktie: :briefcase: Build fast :rocket: and easy multiple beautiful resumes and create your best CV ever! Made with Vue and LESS. |
+| **Résumé/CV Templates**<br>*简历模板* | [billryan/resume] | ![11623][billryan/resume/stars]<br>![2858][billryan/resume/forks]<br>![2024-03-15][billryan/resume/last-commit] | An elegant \\LaTeX\\ résumé template. 大陆镜像 https://gods.coding.net/p/resume/git |
+| **Résumé/CV Templates**<br>*简历模板* | [xitanggg/open-resume] | ![9043][xitanggg/open-resume/stars]<br>![1044][xitanggg/open-resume/forks]<br>![2024-10-29][xitanggg/open-resume/last-commit] | OpenResume is a powerful open-source resume builder and resume parser. https://open-resume.com/ |
+| **Résumé/CV Templates**<br>*简历模板* | [sb2nov/resume] | ![7113][sb2nov/resume/stars]<br>![1889][sb2nov/resume/forks]<br>![2026-05-17][sb2nov/resume/last-commit] | Software developer resume in Latex |
+| **Résumé/CV Templates**<br>*简历模板* | [BingyanStudio/LapisCV] | ![5178][BingyanStudio/LapisCV/stars]<br>![319][BingyanStudio/LapisCV/forks]<br>![2026-07-16][BingyanStudio/LapisCV/last-commit] | 📄 Easily create your resume with Markdown on VSCode / Typora / Obsidian |
+| **Résumé/CV Templates**<br>*简历模板* | [HugoBlox/hugo-theme-academic-cv] | ![5106][HugoBlox/hugo-theme-academic-cv/stars]<br>![6384][HugoBlox/hugo-theme-academic-cv/forks]<br>![2026-12-27][HugoBlox/hugo-theme-academic-cv/last-commit] | 🎓 Academic portfolio that boosts citations. AI generates pages, you own as Markdown. BibTeX auto-import, Jupyter, LaTeX, slides, visual block editor — free to host forever. 学术主页，AI 生成，Markdown 拥有 👇 |
+| **Résumé/CV Templates**<br>*简历模板* | [deedy/Deedy-Resume] | ![5067][deedy/Deedy-Resume/stars]<br>![1287][deedy/Deedy-Resume/forks]<br>![2022-09-18][deedy/Deedy-Resume/last-commit] | A one page , two asymmetric column resume template in XeTeX that caters to an undergraduate Computer Science student |
+| **Résumé/CV Templates**<br>*简历模板* | [jsonresume/resume-cli] | ![4698][jsonresume/resume-cli/stars]<br>![390][jsonresume/resume-cli/forks]<br>![2026-12-02][jsonresume/resume-cli/last-commit] | ![archived]<br>MOVED to jsonresume/jsonresume.org (packages/cli) — npm 'resume-cli' unchanged, revived for Node 18+ |
+| **Résumé/CV Templates**<br>*简历模板* | [hijiangtao/resume] | ![3826][hijiangtao/resume/stars]<br>![743][hijiangtao/resume/forks]<br>![2024-09-04][hijiangtao/resume/last-commit] | 个人中文简历 Latex 源码 https://hijiangtao.github.io/ |
+| **Résumé/CV Templates**<br>*简历模板* | [saadq/resumake.io] | ![3601][saadq/resumake.io/stars]<br>![520][saadq/resumake.io/forks]<br>![2026-11-15][saadq/resumake.io/last-commit] | 📝 A website for automatically generating elegant LaTeX resumes. |
+| **Résumé/CV Templates**<br>*简历模板* | [jankapunkt/latexcv] | ![3380][jankapunkt/latexcv/stars]<br>![636][jankapunkt/latexcv/forks]<br>![2026-10-30][jankapunkt/latexcv/last-commit] | :necktie: A collection of cv and resume templates written in LaTeX. Leave an issue if your language is not supported! |
+| **Résumé/CV Templates**<br>*简历模板* | [visiky/resume] | ![3251][visiky/resume/stars]<br>![774][visiky/resume/forks]<br>![2026-12-17][visiky/resume/last-commit] | 🚀 在线简历生成器 |
+| **Résumé/CV Templates**<br>*简历模板* | [jakegut/resume] | ![2831][jakegut/resume/stars]<br>![753][jakegut/resume/forks]<br>![2024-08-10][jakegut/resume/last-commit] | ![archived]<br>LaTeX template for my personal resume |
 | **Résumé/CV Templates**<br>*简历模板* | [dnl-blkv/mcdowell-cv] | ![2723][dnl-blkv/mcdowell-cv/stars]<br>![848][dnl-blkv/mcdowell-cv/forks]<br>![2024-05-10][dnl-blkv/mcdowell-cv/last-commit] | A Nice-looking CV template made into LaTeX |
-| **Résumé/CV Templates**<br>*简历模板* | [sproogen/modern-resume-theme] | ![2312][sproogen/modern-resume-theme/stars]<br>![1559][sproogen/modern-resume-theme/forks]<br>![2024-06-15][sproogen/modern-resume-theme/last-commit] | A modern static resume template and theme. Powered by Jekyll and GitHub pages. |
+| **Résumé/CV Templates**<br>*简历模板* | [sproogen/modern-resume-theme] | ![2311][sproogen/modern-resume-theme/stars]<br>![1558][sproogen/modern-resume-theme/forks]<br>![2024-06-15][sproogen/modern-resume-theme/last-commit] | A modern static resume template and theme. Powered by Jekyll and GitHub pages. |
 | **Résumé/CV Templates**<br>*简历模板* | [WebPraktikos/universal-resume] | ![1807][WebPraktikos/universal-resume/stars]<br>![205][WebPraktikos/universal-resume/forks]<br>![2026-07-13][WebPraktikos/universal-resume/last-commit] | Minimal and formal résumé (CV) website template for print, mobile, and desktop. |
-| **Résumé/CV Templates**<br>*简历模板* | [mszep/pandoc_resume] | ![1780][mszep/pandoc_resume/stars]<br>![752][mszep/pandoc_resume/forks]<br>![2024-02-28][mszep/pandoc_resume/last-commit] | The Markdown Resume |
+| **Résumé/CV Templates**<br>*简历模板* | [mszep/pandoc_resume] | ![1781][mszep/pandoc_resume/stars]<br>![752][mszep/pandoc_resume/forks]<br>![2024-02-28][mszep/pandoc_resume/last-commit] | The Markdown Resume |
 | **Résumé/CV Templates**<br>*简历模板* | [yamlresume/yamlresume] | ![1582][yamlresume/yamlresume/stars]<br>![80][yamlresume/yamlresume/forks]<br>![2026-12-12][yamlresume/yamlresume/last-commit] | Resumes as code in YAML, brought to you with ❤️ by PPResume. |
-| **Résumé/CV Templates**<br>*简历模板* | [elipapa/markdown-cv] | ![1500][elipapa/markdown-cv/stars]<br>![3239][elipapa/markdown-cv/forks]<br>![2024-06-27][elipapa/markdown-cv/last-commit] | a simple template to write your CV in a readable markdown file and use CSS to publish/print it. |
-| **Résumé/CV Templates**<br>*简历模板* | [mmmlllnnn/ResumeCollection] | ![1475][mmmlllnnn/ResumeCollection/stars]<br>![203][mmmlllnnn/ResumeCollection/forks]<br>![2026-04-11][mmmlllnnn/ResumeCollection/last-commit] | 求职/升学/程序员找工作简历模板大全，全网最全的简历模板收集 \| Free collection of resume templates for job/education \|中文简历\|英文简历\|程序员简历模板\|简历大全\|简历模板\|工作简历\|简历封面 |
-| **Résumé/CV Templates**<br>*简历模板* | [Arman19941113/dnd-resume] | ![1414][Arman19941113/dnd-resume/stars]<br>![127][Arman19941113/dnd-resume/forks]<br>![2026-11-26][Arman19941113/dnd-resume/last-commit] | 🚀 Resume Builder 在线简历生成工具 |
-| **Résumé/CV Templates**<br>*简历模板* | [mitchelloharawild/vitae] | ![1274][mitchelloharawild/vitae/stars]<br>![242][mitchelloharawild/vitae/forks]<br>![2026-12-18][mitchelloharawild/vitae/last-commit] | R Markdown Résumés and CVs |
-| **Résumé/CV Templates**<br>*简历模板* | [Renovamen/oh-my-cv] | ![1116][Renovamen/oh-my-cv/stars]<br>![213][Renovamen/oh-my-cv/forks]<br>![2024-07-11][Renovamen/oh-my-cv/last-commit] | An in-browser, local-first Markdown resume builder. |
+| **Résumé/CV Templates**<br>*简历模板* | [elipapa/markdown-cv] | ![1499][elipapa/markdown-cv/stars]<br>![3234][elipapa/markdown-cv/forks]<br>![2024-06-27][elipapa/markdown-cv/last-commit] | a simple template to write your CV in a readable markdown file and use CSS to publish/print it. |
+| **Résumé/CV Templates**<br>*简历模板* | [mmmlllnnn/ResumeCollection] | ![1495][mmmlllnnn/ResumeCollection/stars]<br>![205][mmmlllnnn/ResumeCollection/forks]<br>![2026-04-11][mmmlllnnn/ResumeCollection/last-commit] | 求职/升学/程序员找工作简历模板大全，全网最全的简历模板收集 \| Free collection of resume templates for job/education \|中文简历\|英文简历\|程序员简历模板\|简历大全\|简历模板\|工作简历\|简历封面 |
+| **Résumé/CV Templates**<br>*简历模板* | [Arman19941113/dnd-resume] | ![1415][Arman19941113/dnd-resume/stars]<br>![126][Arman19941113/dnd-resume/forks]<br>![2026-12-27][Arman19941113/dnd-resume/last-commit] | 🚀 Resume Builder 在线简历生成工具 |
+| **Résumé/CV Templates**<br>*简历模板* | [mitchelloharawild/vitae] | ![1275][mitchelloharawild/vitae/stars]<br>![242][mitchelloharawild/vitae/forks]<br>![2026-12-18][mitchelloharawild/vitae/last-commit] | R Markdown Résumés and CVs |
+| **Résumé/CV Templates**<br>*简历模板* | [Renovamen/oh-my-cv] | ![1117][Renovamen/oh-my-cv/stars]<br>![213][Renovamen/oh-my-cv/forks]<br>![2024-07-11][Renovamen/oh-my-cv/last-commit] | An in-browser, local-first Markdown resume builder. |
 | **Résumé/CV Templates**<br>*简历模板* | [darwiin/yaac-another-awesome-cv] | ![1057][darwiin/yaac-another-awesome-cv/stars]<br>![287][darwiin/yaac-another-awesome-cv/forks]<br>![2022-11-14][darwiin/yaac-another-awesome-cv/last-commit] | YAAC: Another Awesome CV is a template using Font Awesome and Adobe Source Font. |
-| **Résumé/CV Templates**<br>*简历模板* | [moderncv/moderncv] | ![1015][moderncv/moderncv/stars]<br>![221][moderncv/moderncv/forks]<br>![2026-11-16][moderncv/moderncv/last-commit] | ![fork]<br>A modern curriculum vitae class for LaTeX |
-| **Résumé/CV Templates**<br>*简历模板* | [OrangeX4/Chinese-Resume-in-Typst] | ![1005][OrangeX4/Chinese-Resume-in-Typst/stars]<br>![99][OrangeX4/Chinese-Resume-in-Typst/forks]<br>![2026-12-10][OrangeX4/Chinese-Resume-in-Typst/last-commit] | 使用 Typst 编写的中文简历, 语法简洁, 样式美观, 开箱即用, 可选是否显示照片 |
+| **Résumé/CV Templates**<br>*简历模板* | [moderncv/moderncv] | ![1016][moderncv/moderncv/stars]<br>![221][moderncv/moderncv/forks]<br>![2026-11-16][moderncv/moderncv/last-commit] | ![fork]<br>A modern curriculum vitae class for LaTeX |
+| **Résumé/CV Templates**<br>*简历模板* | [OrangeX4/Chinese-Resume-in-Typst] | ![1007][OrangeX4/Chinese-Resume-in-Typst/stars]<br>![99][OrangeX4/Chinese-Resume-in-Typst/forks]<br>![2026-12-10][OrangeX4/Chinese-Resume-in-Typst/last-commit] | 使用 Typst 编写的中文简历, 语法简洁, 样式美观, 开箱即用, 可选是否显示照片 |
+| **Résumé/CV Templates**<br>*简历模板* | [fky2015/resume-ng] | ![967][fky2015/resume-ng/stars]<br>![92][fky2015/resume-ng/forks]<br>![2024-06-26][fky2015/resume-ng/last-commit] | A LaTeX resume template designed for optimal information density and aesthetic appeal. |
 | **Résumé/CV Templates**<br>*简历模板* | [arasgungore/arasgungore-CV] | ![965][arasgungore/arasgungore-CV/stars]<br>![272][arasgungore/arasgungore-CV/forks]<br>![2024-09-11][arasgungore/arasgungore-CV/last-commit] | My curriculum vitae (CV) written using LaTeX. |
-| **Résumé/CV Templates**<br>*简历模板* | [fky2015/resume-ng] | ![954][fky2015/resume-ng/stars]<br>![92][fky2015/resume-ng/forks]<br>![2024-06-26][fky2015/resume-ng/last-commit] | A LaTeX resume template designed for optimal information density and aesthetic appeal. |
-| **Résumé/CV Templates**<br>*简历模板* | [liweitianux/resume] | ![864][liweitianux/resume/stars]<br>![155][liweitianux/resume/forks]<br>![2025-08-03][liweitianux/resume/last-commit] | My resume in LaTeX (template suited for new graduates; 应届生简历模板) |
-| **Résumé/CV Templates**<br>*简历模板* | [subidit/rover-resume] | ![864][subidit/rover-resume/stars]<br>![150][subidit/rover-resume/forks]<br>![2026-08-06][subidit/rover-resume/last-commit] | ATS friendly LaTeX resume template. Create a unique looking CV from scratch. |
+| **Résumé/CV Templates**<br>*简历模板* | [subidit/rover-resume] | ![866][subidit/rover-resume/stars]<br>![150][subidit/rover-resume/forks]<br>![2026-08-06][subidit/rover-resume/last-commit] | ATS friendly LaTeX resume template. Create a unique looking CV from scratch. |
+| **Résumé/CV Templates**<br>*简历模板* | [liweitianux/resume] | ![863][liweitianux/resume/stars]<br>![155][liweitianux/resume/forks]<br>![2025-08-03][liweitianux/resume/last-commit] | My resume in LaTeX (template suited for new graduates; 应届生简历模板) |
 | **Résumé/CV Templates**<br>*简历模板* | [yunanwg/brilliant-CV] | ![857][yunanwg/brilliant-CV/stars]<br>![103][yunanwg/brilliant-CV/forks]<br>![2026-12-21][yunanwg/brilliant-CV/last-commit] | 💼 another CV template for your job application, yet powered by Typst and more |
 | **Résumé/CV Templates**<br>*简历模板* | [skyzh/chicv] | ![731][skyzh/chicv/stars]<br>![53][skyzh/chicv/forks]<br>![2025-04-06][skyzh/chicv/last-commit] | A minimal and fully-customizable CV template for Typst. |
-| **Résumé/CV Templates**<br>*简历模板* | [nordicgiant2/react-nice-resume] | ![681][nordicgiant2/react-nice-resume/stars]<br>![453][nordicgiant2/react-nice-resume/forks]<br>![2024-06-16][nordicgiant2/react-nice-resume/last-commit] | A React.js Nice Resume Template |
-| **Résumé/CV Templates**<br>*简历模板* | [ptsouchlos/modern-cv] | ![642][ptsouchlos/modern-cv/stars]<br>![133][ptsouchlos/modern-cv/forks]<br>![2026-12-21][ptsouchlos/modern-cv/last-commit] | A modern resume template written in Typst, inspired by Awesome-CV |
+| **Résumé/CV Templates**<br>*简历模板* | [nordicgiant2/react-nice-resume] | ![681][nordicgiant2/react-nice-resume/stars]<br>![452][nordicgiant2/react-nice-resume/forks]<br>![2024-06-16][nordicgiant2/react-nice-resume/last-commit] | A React.js Nice Resume Template |
+| **Résumé/CV Templates**<br>*简历模板* | [ptsouchlos/modern-cv] | ![645][ptsouchlos/modern-cv/stars]<br>![133][ptsouchlos/modern-cv/forks]<br>![2026-12-24][ptsouchlos/modern-cv/last-commit] | A modern resume template written in Typst, inspired by Awesome-CV |
 | **Résumé/CV Templates**<br>*简历模板* | [tbaltrushaitis/cv] | ![638][tbaltrushaitis/cv/stars]<br>![205][tbaltrushaitis/cv/forks]<br>![2023-03-31][tbaltrushaitis/cv/last-commit] | :mortar_board: Best in Class modern CV, Resume and Portfolio website template. All-in-One-Page site with simply customizable builder. |
-| **Résumé/CV Templates**<br>*简历模板* | [changh95/latex_resume_template_kor] | ![577][changh95/latex_resume_template_kor/stars]<br>![72][changh95/latex_resume_template_kor/forks]<br>![2026-07-22][changh95/latex_resume_template_kor/last-commit] | \[이력서/경력기술서\] Beautiful CV/resume template for Koreans, in LaTeX |
+| **Résumé/CV Templates**<br>*简历模板* | [changh95/latex_resume_template_kor] | ![577][changh95/latex_resume_template_kor/stars]<br>![71][changh95/latex_resume_template_kor/forks]<br>![2026-07-22][changh95/latex_resume_template_kor/last-commit] | \[이력서/경력기술서\] Beautiful CV/resume template for Koreans, in LaTeX |
 | **Résumé/CV Templates**<br>*简历模板* | [mmacneil/devfolio] | ![558][mmacneil/devfolio/stars]<br>![174][mmacneil/devfolio/forks]<br>![2024-07-23][mmacneil/devfolio/last-commit] | A simple, responsive, single-page portfolio and resume for developers built with Bulma, Sass, Font Awesome and Flickity. |
 | **Résumé/CV Templates**<br>*简历模板* | [zachscrivena/simple-resume-cv] | ![558][zachscrivena/simple-resume-cv/stars]<br>![149][zachscrivena/simple-resume-cv/forks]<br>![2024-02-11][zachscrivena/simple-resume-cv/last-commit] | Template for a simple resume or curriculum vitae (CV), in XeLaTeX. |
 | **Résumé/CV Templates**<br>*简历模板* | [geekplux/cv_resume] | ![549][geekplux/cv_resume/stars]<br>![161][geekplux/cv_resume/forks]<br>![2025-12-11][geekplux/cv_resume/last-commit] | A latex cv/resume template. |
-| **Résumé/CV Templates**<br>*简历模板* | [byoungd/Resume-template-for-Coder] | ![532][byoungd/Resume-template-for-Coder/stars]<br>![88][byoungd/Resume-template-for-Coder/forks]<br>![2022-02-22][byoungd/Resume-template-for-Coder/last-commit] | Resume template for Coder 适合程序员的简历模板 🎉 |
-| **Résumé/CV Templates**<br>*简历模板* | [huajh/awesome-latex-cv] | ![531][huajh/awesome-latex-cv/stars]<br>![144][huajh/awesome-latex-cv/forks]<br>![2026-07-14][huajh/awesome-latex-cv/last-commit] | Latex CV template built with Font Awesome. |
+| **Résumé/CV Templates**<br>*简历模板* | [huajh/awesome-latex-cv] | ![532][huajh/awesome-latex-cv/stars]<br>![144][huajh/awesome-latex-cv/forks]<br>![2026-07-14][huajh/awesome-latex-cv/last-commit] | Latex CV template built with Font Awesome. |
+| **Résumé/CV Templates**<br>*简历模板* | [byoungd/Resume-template-for-Coder] | ![531][byoungd/Resume-template-for-Coder/stars]<br>![88][byoungd/Resume-template-for-Coder/forks]<br>![2022-02-22][byoungd/Resume-template-for-Coder/last-commit] | Resume template for Coder 适合程序员的简历模板 🎉 |
 | **Résumé/CV Templates**<br>*简历模板* | [sc932/resume] | ![529][sc932/resume/stars]<br>![126][sc932/resume/forks]<br>![2026-07-24][sc932/resume/last-commit] | My CV/resume in LaTeX. |
 | **Résumé/CV Templates**<br>*简历模板* | [jskherman/imprecv] | ![518][jskherman/imprecv/stars]<br>![80][jskherman/imprecv/forks]<br>![2024-12-31][jskherman/imprecv/last-commit] | A no-frills curriculum vitae (CV) template using Typst and YAML to version control CV data. |
 | **Résumé/CV Templates**<br>*简历模板* | [sramezani/resume-builder] | ![502][sramezani/resume-builder/stars]<br>![101][sramezani/resume-builder/forks]<br>![2025-09-08][sramezani/resume-builder/last-commit] | Modern real-time design and 100% free resume builder. |
 | **Résumé/CV Templates**<br>*简历模板* | [IvanIsCoding/ResuLLMe] | ![476][IvanIsCoding/ResuLLMe/stars]<br>![131][IvanIsCoding/ResuLLMe/forks]<br>![2026-07-17][IvanIsCoding/ResuLLMe/last-commit] | Enhance your résumé with Large Language Models |
-| **Résumé/CV Templates**<br>*简历模板* | [thehale/expressive-resume] | ![447][thehale/expressive-resume/stars]<br>![197][thehale/expressive-resume/forks]<br>![2026-09-10][thehale/expressive-resume/last-commit] | A beautiful resume/cover letter LaTeX template pair that are extraordinarily easy to use. |
-| **Résumé/CV Templates**<br>*简历模板* | [bamos/cv] | ![423][bamos/cv/stars]<br>![150][bamos/cv/forks]<br>![2026-12-16][bamos/cv/last-commit] |  |
+| **Résumé/CV Templates**<br>*简历模板* | [thehale/expressive-resume] | ![447][thehale/expressive-resume/stars]<br>![196][thehale/expressive-resume/forks]<br>![2026-09-10][thehale/expressive-resume/last-commit] | A beautiful resume/cover letter LaTeX template pair that are extraordinarily easy to use. |
+| **Résumé/CV Templates**<br>*简历模板* | [bamos/cv] | ![422][bamos/cv/stars]<br>![150][bamos/cv/forks]<br>![2026-12-16][bamos/cv/last-commit] |  |
 | **Résumé/CV Templates**<br>*简历模板* | [claudiabdm/cvfy] | ![415][claudiabdm/cvfy/stars]<br>![120][claudiabdm/cvfy/forks]<br>![2026-02-26][claudiabdm/cvfy/last-commit] | CV generator built with Nuxt.js, TailwindCSS, deployed on Cloudflare Pages. |
-| **Résumé/CV Templates**<br>*简历模板* | [gboeing/cv] | ![370][gboeing/cv/stars]<br>![120][gboeing/cv/forks]<br>![2026-12-16][gboeing/cv/last-commit] | Geoff Boeing's academic CV in LaTeX |
-| **Résumé/CV Templates**<br>*简历模板* | [uyu423/resume-nextjs] | ![357][uyu423/resume-nextjs/stars]<br>![229][uyu423/resume-nextjs/forks]<br>![2026-11-02][uyu423/resume-nextjs/last-commit] | Next.js 로 누구나 쉽게 만드는 Static HTML 이력서 |
-| **Résumé/CV Templates**<br>*简历模板* | [ryanbalieiro/react-portfolio-template] | ![307][ryanbalieiro/react-portfolio-template/stars]<br>![132][ryanbalieiro/react-portfolio-template/forks]<br>![2026-09-05][ryanbalieiro/react-portfolio-template/last-commit] | 💻 A sleek and simple portfolio template developed with ReactJS. |
+| **Résumé/CV Templates**<br>*简历模板* | [gboeing/cv] | ![372][gboeing/cv/stars]<br>![120][gboeing/cv/forks]<br>![2026-12-27][gboeing/cv/last-commit] | Geoff Boeing's academic CV in LaTeX |
+| **Résumé/CV Templates**<br>*简历模板* | [uyu423/resume-nextjs] | ![357][uyu423/resume-nextjs/stars]<br>![228][uyu423/resume-nextjs/forks]<br>![2026-11-02][uyu423/resume-nextjs/last-commit] | Next.js 로 누구나 쉽게 만드는 Static HTML 이력서 |
+| **Résumé/CV Templates**<br>*简历模板* | [ryanbalieiro/react-portfolio-template] | ![308][ryanbalieiro/react-portfolio-template/stars]<br>![132][ryanbalieiro/react-portfolio-template/forks]<br>![2026-09-05][ryanbalieiro/react-portfolio-template/last-commit] | 💻 A sleek and simple portfolio template developed with ReactJS. |
 | **Résumé/CV Templates**<br>*简历模板* | [bedimcode/responsive-resume-cv-smith] | ![305][bedimcode/responsive-resume-cv-smith/stars]<br>![170][bedimcode/responsive-resume-cv-smith/forks]<br>![2024-03-31][bedimcode/responsive-resume-cv-smith/last-commit] | Responsive Resume Cv Website Using HTML CSS And JavaScript |
-| **Résumé/CV Templates**<br>*简历模板* | [stuxf/basic-typst-resume-template] | ![263][stuxf/basic-typst-resume-template/stars]<br>![100][stuxf/basic-typst-resume-template/forks]<br>![2026-11-27][stuxf/basic-typst-resume-template/last-commit] | A basic resume for typst, designed to work well with ATS systems. |
+| **Résumé/CV Templates**<br>*简历模板* | [stuxf/basic-typst-resume-template] | ![264][stuxf/basic-typst-resume-template/stars]<br>![101][stuxf/basic-typst-resume-template/forks]<br>![2026-11-27][stuxf/basic-typst-resume-template/last-commit] | A basic resume for typst, designed to work well with ATS systems. |
 | **Résumé/CV Templates**<br>*简历模板* | [afnizarnur/draco] | ![218][afnizarnur/draco/stars]<br>![126][afnizarnur/draco/forks]<br>![2023-11-16][afnizarnur/draco/last-commit] | Draco is a free PSD & HTML resume template |
 | **Résumé/CV Templates**<br>*简历模板* | [Stavrospanakakis/jekyll-cv] | ![215][Stavrospanakakis/jekyll-cv/stars]<br>![262][Stavrospanakakis/jekyll-cv/forks]<br>![2024-08-10][Stavrospanakakis/jekyll-cv/last-commit] | Lightweight jekyll theme for your CV with dark mode support |
 | **Résumé/CV Templates**<br>*简历模板* | [izzydoesizzy/resumetemplate] | ![214][izzydoesizzy/resumetemplate/stars]<br>![189][izzydoesizzy/resumetemplate/forks]<br>![2022-07-13][izzydoesizzy/resumetemplate/last-commit] | Creative: Personal website/landing page template. |
@@ -1337,22 +1332,22 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [OrangeX4/Chinese-Resume-in-Typst/stars]: https://img.shields.io/github/stars/OrangeX4/Chinese-Resume-in-Typst?style=flat-square
 [OrangeX4/Chinese-Resume-in-Typst/forks]: https://img.shields.io/github/forks/OrangeX4/Chinese-Resume-in-Typst?style=flat-square
 [OrangeX4/Chinese-Resume-in-Typst/last-commit]: https://img.shields.io/github/last-commit/OrangeX4/Chinese-Resume-in-Typst?style=flat-square
-[arasgungore/arasgungore-CV]: https://github.com/arasgungore/arasgungore-CV
-[arasgungore/arasgungore-CV/stars]: https://img.shields.io/github/stars/arasgungore/arasgungore-CV?style=flat-square
-[arasgungore/arasgungore-CV/forks]: https://img.shields.io/github/forks/arasgungore/arasgungore-CV?style=flat-square
-[arasgungore/arasgungore-CV/last-commit]: https://img.shields.io/github/last-commit/arasgungore/arasgungore-CV?style=flat-square
 [fky2015/resume-ng]: https://github.com/fky2015/resume-ng
 [fky2015/resume-ng/stars]: https://img.shields.io/github/stars/fky2015/resume-ng?style=flat-square
 [fky2015/resume-ng/forks]: https://img.shields.io/github/forks/fky2015/resume-ng?style=flat-square
 [fky2015/resume-ng/last-commit]: https://img.shields.io/github/last-commit/fky2015/resume-ng?style=flat-square
-[liweitianux/resume]: https://github.com/liweitianux/resume
-[liweitianux/resume/stars]: https://img.shields.io/github/stars/liweitianux/resume?style=flat-square
-[liweitianux/resume/forks]: https://img.shields.io/github/forks/liweitianux/resume?style=flat-square
-[liweitianux/resume/last-commit]: https://img.shields.io/github/last-commit/liweitianux/resume?style=flat-square
+[arasgungore/arasgungore-CV]: https://github.com/arasgungore/arasgungore-CV
+[arasgungore/arasgungore-CV/stars]: https://img.shields.io/github/stars/arasgungore/arasgungore-CV?style=flat-square
+[arasgungore/arasgungore-CV/forks]: https://img.shields.io/github/forks/arasgungore/arasgungore-CV?style=flat-square
+[arasgungore/arasgungore-CV/last-commit]: https://img.shields.io/github/last-commit/arasgungore/arasgungore-CV?style=flat-square
 [subidit/rover-resume]: https://github.com/subidit/rover-resume
 [subidit/rover-resume/stars]: https://img.shields.io/github/stars/subidit/rover-resume?style=flat-square
 [subidit/rover-resume/forks]: https://img.shields.io/github/forks/subidit/rover-resume?style=flat-square
 [subidit/rover-resume/last-commit]: https://img.shields.io/github/last-commit/subidit/rover-resume?style=flat-square
+[liweitianux/resume]: https://github.com/liweitianux/resume
+[liweitianux/resume/stars]: https://img.shields.io/github/stars/liweitianux/resume?style=flat-square
+[liweitianux/resume/forks]: https://img.shields.io/github/forks/liweitianux/resume?style=flat-square
+[liweitianux/resume/last-commit]: https://img.shields.io/github/last-commit/liweitianux/resume?style=flat-square
 [yunanwg/brilliant-CV]: https://github.com/yunanwg/brilliant-CV
 [yunanwg/brilliant-CV/stars]: https://img.shields.io/github/stars/yunanwg/brilliant-CV?style=flat-square
 [yunanwg/brilliant-CV/forks]: https://img.shields.io/github/forks/yunanwg/brilliant-CV?style=flat-square
@@ -1389,14 +1384,14 @@ as well as other format, include  Microsoft Word, Typst, Markdown ...
 [geekplux/cv_resume/stars]: https://img.shields.io/github/stars/geekplux/cv_resume?style=flat-square
 [geekplux/cv_resume/forks]: https://img.shields.io/github/forks/geekplux/cv_resume?style=flat-square
 [geekplux/cv_resume/last-commit]: https://img.shields.io/github/last-commit/geekplux/cv_resume?style=flat-square
-[byoungd/Resume-template-for-Coder]: https://github.com/byoungd/Resume-template-for-Coder
-[byoungd/Resume-template-for-Coder/stars]: https://img.shields.io/github/stars/byoungd/Resume-template-for-Coder?style=flat-square
-[byoungd/Resume-template-for-Coder/forks]: https://img.shields.io/github/forks/byoungd/Resume-template-for-Coder?style=flat-square
-[byoungd/Resume-template-for-Coder/last-commit]: https://img.shields.io/github/last-commit/byoungd/Resume-template-for-Coder?style=flat-square
 [huajh/awesome-latex-cv]: https://github.com/huajh/awesome-latex-cv
 [huajh/awesome-latex-cv/stars]: https://img.shields.io/github/stars/huajh/awesome-latex-cv?style=flat-square
 [huajh/awesome-latex-cv/forks]: https://img.shields.io/github/forks/huajh/awesome-latex-cv?style=flat-square
 [huajh/awesome-latex-cv/last-commit]: https://img.shields.io/github/last-commit/huajh/awesome-latex-cv?style=flat-square
+[byoungd/Resume-template-for-Coder]: https://github.com/byoungd/Resume-template-for-Coder
+[byoungd/Resume-template-for-Coder/stars]: https://img.shields.io/github/stars/byoungd/Resume-template-for-Coder?style=flat-square
+[byoungd/Resume-template-for-Coder/forks]: https://img.shields.io/github/forks/byoungd/Resume-template-for-Coder?style=flat-square
+[byoungd/Resume-template-for-Coder/last-commit]: https://img.shields.io/github/last-commit/byoungd/Resume-template-for-Coder?style=flat-square
 [sc932/resume]: https://github.com/sc932/resume
 [sc932/resume/stars]: https://img.shields.io/github/stars/sc932/resume?style=flat-square
 [sc932/resume/forks]: https://img.shields.io/github/forks/sc932/resume?style=flat-square
